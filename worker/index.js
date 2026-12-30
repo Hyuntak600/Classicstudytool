@@ -18,7 +18,7 @@ const PULL_LIMIT = 500;         // 한 번에 내려주는 행 수 (MAX_ITEMS �
 // rows = 계정당 행 수(삭제 표시 포함), bytes = 값의 UTF-8 바이트 합, daily = 하루(UTC)에 올릴 수 있는 행 수
 // 값의 근거·요금 계산은 BUSINESS.md 4.4. 올리기 한 행은 D1 쓰기 2행으로 셈하므로 daily 6,000 = 무료 하루 쓰기의 약 12%다.
 // Workers Paid 로 옮기면 daily 는 wrangler.jsonc vars 의 SYNC_LIMIT_DAILY 로 올린다(ROWS·BYTES 도 같은 방식)
-const LIMITS = { rows: 50000, bytes: 10 * 1024 * 1024, daily: 6000 };
+const LIMITS = { rows: 300000, bytes: 50 * 1024 * 1024, daily: 6000 };
 const limit = (env, n) => Number(env['SYNC_LIMIT_' + n.toUpperCase()]) || LIMITS[n];   // 시험에서 작게 바꿀 수 있게(vars)
 const TOMB_KEEP = 30 * DAY;    // 한도에 닿았을 때만, 이보다 오래된 삭제 표시를 지워 자리를 비운다
 const RECOUNT_GAP = 3600000;   // 한도에 닿았을 때 정확히 다시 세는 것은 한 시간에 한 번까지(전체 행을 읽으므로)
@@ -291,6 +291,9 @@ async function me(request, env) {
   if (!u) return json({ error: 'auth' }, 401);
   const pro = isPro(u);
   return json({ userId: u.id, rev: u.rev, mig: u.mig, canPush: canPush(u), trialEndsAt: u.trialEndsAt, termsVer: u.termsVer || null, nickname: u.nickname, idSet: u.idSet || u.dev, dev: u.dev, payTag: await payTag(env, u.id),
+    studyLang: await studyLang(env, u.id),
+    // 내 계정의 '내 저장 공간'(세션 조회에서 이미 읽은 값이라 D1 읽기 추가 없음)
+    store: { bytes: u.kvBytes, rows: u.kvRows, maxBytes: limit(env, 'bytes'), maxRows: limit(env, 'rows') },
     plan: pro ? 'pro' : (u.trialEndsAt > Date.now() ? 'trial' : 'free'), sub: pro && u.sub && !u.dev ? { status: u.sub.status, periodEnd: u.sub.periodEnd, cancelAt: u.sub.cancelAt } : null });
 }
 
@@ -331,8 +334,13 @@ async function setNickname(request, env) {
   return json({ nickname: n });
 }
 
-// 처음 안내에서 고른 공부 언어(2026-12-29). 0009 를 아직 적용하지 않은 DB 에서는 저장만 건너뛴다(로그인·me 는 이 칸을 읽지 않는다)
-const STUDY_LANGS = new Set(['he', 'grc', 'la', 'es', 'pt', 'zh']);
+// 처음 안내에서 고른 공부 언어(2026-12-29). 'none' = 고르지 않고 안내를 닫음(다시 띄우지 않는다). 0009 를 아직 적용하지 않은 DB 에서는 저장만 건너뛰고 me 에서도 빠진다
+const STUDY_LANGS = new Set(['he', 'grc', 'la', 'es', 'pt', 'zh', 'none']);
+// null = 고른 적 없음, undefined = 칸이 아직 없음(안내를 띄우지 않는다)
+async function studyLang(env, uid) {
+  try { const r = await env.DB.prepare('SELECT study_lang FROM users WHERE id = ?').bind(uid).first(); return r ? r.study_lang : undefined; }
+  catch (e) { return undefined; }
+}
 async function setStudyLang(request, env) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
@@ -357,6 +365,7 @@ async function logout(request, env) {
 export async function pull(request, env, url) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
+  if (!u.idSet && !u.dev) return json({ error: 'nickname' }, 403);
   if (!await allow(env.RL_USER, 'u:' + u.id)) return tooMany();
   if (url.searchParams.get('head') === '1') {
     const c = await env.DB.prepare('SELECT COUNT(*) AS n FROM user_kv WHERE user_id = ? AND deleted = 0').bind(u.id).first();
@@ -385,6 +394,7 @@ async function changesSince(env, uid, since, curRev, skipRev) {
 export async function push(request, env) {
   const u = await getUser(request, env);
   if (!u) return json({ error: 'auth' }, 401);
+  if (!u.idSet && !u.dev) return json({ error: 'nickname' }, 403);   // 닉네임을 정해야 쓸 수 있다(2026-12-30 운영자)
   if (!canPush(u)) return json({ error: 'plan' }, 402);
   if (!await allow(env.RL_USER, 'u:' + u.id)) return tooMany();
   const len = parseInt(request.headers.get('content-length') || '0', 10);

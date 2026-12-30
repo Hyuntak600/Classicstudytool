@@ -5306,7 +5306,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
   <div class="vocab-work-list" id="vocabWorkList"></div>
   <p class="st-warn" id="stWarn" hidden></p>
   <details class="vh-more" id="vhMore">
-    <summary>백업 · 저장 공간</summary>
+    <summary>백업 · 이 기기 저장 공간</summary>
     <div class="vocab-backup-row">
       <button class="vocab-backup-btn" id="vocabExportBtn" type="button">백업 파일로 내보내기</button>
       <button class="vocab-backup-btn" id="vocabImportBtn" type="button">백업 파일 가져오기</button>
@@ -21221,6 +21221,7 @@ function merged(localV, serverV, v) {
   function pull() {
     var st = state(), since = st.cursor || 0;
     return api('GET', '/api/sync?since=' + since).then(function (j) {
+      if (j.__status === 403 && j.error === 'nickname') { stopped = 'nickname'; nickStep(); }
       if (j.__status !== 200) return j;
       return loadShadow().then(function () {
         absorb(j.items || []);
@@ -21389,6 +21390,7 @@ function merged(localV, serverV, v) {
           else if (j.__status === 402) stopped = 'plan';          // 체험·구독이 끝남: 서버는 읽기 전용. 로컬은 그대로
           else if (j.__status === 409) stopped = 'upgrade';  // 이 기기가 아직 안 거친 ref 이동이 서버에 있음 → 새로 고침 필요
           else if (j.__status === 401) stopped = 'auth';
+          else if (j.__status === 403 && j.error === 'nickname') { stopped = 'nickname'; nickStep(); }
           console.warn('[sync] 올리기 멈춤', j.__status, j.error || '');
           return { error: j.__status };
         });
@@ -21602,6 +21604,7 @@ function merged(localV, serverV, v) {
   var asking = false;
   function maybeAskUpload() {   // 로그인 뒤 처음 서버와 맞춘 다음, 이 기기 자료가 있으면 한 번만 묻는다
     if (asking || LS.getItem('sjAskUpload') !== '1' || !on() || !LS.getItem('sjLastSync')) return Promise.resolve();
+    if (document.getElementById('sjNickGate') || document.getElementById('sjTour')) return Promise.resolve();   // 첫 안내가 끝나면 stop 이 다시 부른다
     asking = true;
     return deviceRows().then(function (rows) {
       if (!rows.length) { rawRemove.call(LS, 'sjAskUpload'); asking = false; return; }
@@ -21633,6 +21636,7 @@ function merged(localV, serverV, v) {
       }, function () { notify('로그아웃하지 못했어요. 잠시 뒤 다시 해 주세요.'); return { error: true }; });
     }
     if (!on()) return go();
+    if (document.getElementById('sjNickGate') && !LS.getItem('sjLastSync')) return go();   // 닉네임 전이라 한 번도 동기화한 적 없는 새 계정: 잃을 것이 없다
     return sync().then(function (r) {
       var pending = Object.keys(dirty).length || changedIdb();
       if (!pending && !(r && (r.error || r.stopped))) return go();
@@ -21659,7 +21663,7 @@ function merged(localV, serverV, v) {
     if (LS.getItem('sjSpaceFresh') === '1' && on()) {   // 방금 계정 공간으로 들어옴: 서버에서 계정 자료를 받는다(기기 자료는 따로 보관 중)
       rawRemove.call(LS, 'sjSpaceFresh'); shadow = {}; saveShadow(); stopped = '';
       setTimeout(function () {
-        sync().then(function (r) { if (r && (r.offline || r.error)) return; return api('GET', '/api/me').then(function (me) { if (me.__status === 200 && !me.idSet) nickStep(); }); });
+        sync().then(function (r) { if (r && r.offline) return; nickStep(); });   // 닉네임이 없으면 동기화가 403 이다: 오류여도 묻는다
       }, 700);
     }
     setTimeout(offBar, 1500); if (typeof addEventListener === 'function') { addEventListener('offline', offBar); addEventListener('online', offBar); }
@@ -21855,7 +21859,51 @@ function merged(localV, serverV, v) {
     });
   }
   // 처음 가입한 뒤 한 번: 닉네임 정하기(추천 이름을 채워 두고, 건너뛰면 비워 둠). 나중에 내 계정에서 바꿀 수 있다
-  function nickStep() { open(); }   // 열면 아이디가 없는 계정은 idStep 이 나온다
+  function nickStep(n) {
+    n = n || 0;
+    function again() { if (n < 5 && on()) setTimeout(function () { nickStep(n + 1); }, 3000 * (n + 1)); }
+    api('GET', '/api/me').then(function (me) {
+      if (me.__status === 200) { if (!me.idSet && !me.dev) nickGate(me); }
+      else if (me.__status !== 401) again();
+    }, again);
+  }
+  // 닉네임 막음(2026-12-30 운영자): 로그인했는데 닉네임이 없으면 정하기 전까지 앱을 쓸 수 없다. 나가는 길은 로그아웃·계정 삭제뿐(개인정보 처리방침)
+  function nickGate(me) {
+    if (document.getElementById('sjNickGate')) return;
+    if (window.SJ_tour) SJ_tour.stop(true);
+    var g = el('div'); g.id = 'sjNickGate'; g.setAttribute('role', 'dialog'); g.setAttribute('aria-modal', 'true'); g.setAttribute('aria-labelledby', 'sjNickGateH');
+    var box = el('div', 'ng-col'); g.appendChild(box);
+    var h = el('h2', '', '닉네임 정하기'); h.id = 'sjNickGateH'; box.appendChild(h);
+    box.appendChild(el('p', '', '닉네임을 정해야 계속 쓸 수 있어요.'));
+    box.appendChild(el('p', '', '다른 사람과 겹칠 수 없고, 나중에 바꿀 수 없어요.'));
+    var f = document.createElement('form');
+    var i = document.createElement('input'); i.type = 'text'; i.maxLength = 80; i.value = me.nickname || ''; i.setAttribute('aria-label', T('닉네임')); i.autocomplete = 'off'; i.spellcheck = false;
+    var b = el('button', 'ng-go', '정하기'); b.type = 'submit';
+    f.appendChild(i); f.appendChild(b); box.appendChild(f);
+    var msg = el('p', 'ng-err'); msg.setAttribute('role', 'status'); box.appendChild(msg);
+    accountFoot(box, me);
+    var held = [].filter.call(document.body.children, function (c) { return !c.inert; });
+    held.forEach(function (c) { c.inert = true; });
+    document.body.appendChild(g); document.documentElement.style.overflow = 'hidden';
+    f.onsubmit = function (e) {
+      e.preventDefault(); b.disabled = true; msg.textContent = '';
+      api('POST', '/api/me/nickname', { nickname: i.value }).then(function (j) {
+        b.disabled = false;
+        if (j.__status === 200 || j.error === 'already') {
+          g.remove(); held.forEach(function (c) { c.inert = false; }); document.documentElement.style.overflow = '';
+          meCache = null; stopped = ''; if (dlg && dlg.open) render(true);
+          if (on()) sync();
+          if (j.__status === 200 && !j.dev && window.SJ_tour) SJ_tour.start(j.nickname);
+          return;
+        }
+        if (j.__status === 401) { msg.textContent = T('로그인이 풀렸어요. 다시 로그인해 주세요.'); setTimeout(function () { rawRemove.call(LS, ON_KEY); location.reload(); }, 1800); return; }
+        msg.textContent = T(NICK_ERR[j.error] || '저장하지 못했어요. 잠시 뒤 다시 해 주세요.'); i.focus();
+      }, function () { b.disabled = false; msg.textContent = T('저장하지 못했어요. 잠시 뒤 다시 해 주세요.'); });
+    };
+    setTimeout(function () { i.focus(); i.select(); }, 50);
+  }
+  window.SJ_nickGate = nickGate;
+  window.SJ_askUpload = maybeAskUpload;
   // 계정: 로그아웃·삭제는 작은 글자, 삭제는 맨 끝. 닉네임을 정하기 전에도 지울 수 있어야 한다(2026-12-25)
   function accountFoot(box, me) {
     function small(text, fn, cls) { var b = el('button', 'sj-ac-link' + (cls ? ' ' + cls : ''), text); b.type = 'button'; b.onclick = fn; return b; }
@@ -21877,6 +21925,7 @@ function merged(localV, serverV, v) {
       });
     }); del.className = 'sj-ac-link danger'; foot.appendChild(del); box.appendChild(foot);
   }
+  var NICK_ERR = { taken: '이미 쓰는 닉네임이에요.', short: '두 글자 이상 써 주세요.', long: '닉네임은 20자까지 쓸 수 있어요.', reserved: '쓸 수 없는 닉네임이에요.' };
   // 가입 마무리: 닉네임 = 아이디. 처음 한 번만, 다른 사람과 겹칠 수 없다. 개발자 코드를 넣으면 서버가 개발자 계정으로 만든다(코드는 저장 안 함)
   function idStep(box, me) {
     box.classList.remove('sj-ac-grid');
@@ -21887,7 +21936,7 @@ function merged(localV, serverV, v) {
     var b = el('button', 'sj-acct-btn primary', '정하기'); b.type = 'submit';
     f.appendChild(i); f.appendChild(b); box.appendChild(f);
     var msg = el('p', 'sj-acct-sync err'); msg.setAttribute('role', 'status'); msg.hidden = true; box.appendChild(msg);
-    var ERR = { taken: '이미 쓰는 닉네임이에요.', short: '두 글자 이상 써 주세요.', long: '닉네임은 20자까지 쓸 수 있어요.', reserved: '쓸 수 없는 닉네임이에요.' };
+    var ERR = NICK_ERR;
     f.onsubmit = function (e) {
       e.preventDefault(); b.disabled = true; msg.hidden = true;
       api('POST', '/api/me/nickname', { nickname: i.value }).then(function (j) {
@@ -21998,12 +22047,22 @@ function merged(localV, serverV, v) {
         else {
           var last = 0; try { last = +LS.getItem('sjLastSync') || 0; } catch (e) {}
           var srow = el('div', 'sj-ac-syncrow'); ss.appendChild(srow);
-          var st = el('p', 'sj-ac-val sm'); st.textContent = !on() ? T('동기화 꺼짐') : stopped === 'upgrade' ? T('앱을 새로 고친 뒤 다시 동기화해 주세요.') : full ? T('서버 저장 공간이 가득 찼어요.') : capped ? T('오늘 올릴 수 있는 양을 다 올렸어요. 내일 이어서 올라가요.') : offline() ? T('인터넷에 연결되면 자동으로 동기화해요.') : last ? F('마지막 동기화: {0}', when(last)) : T('동기화 켜짐'); srow.appendChild(st);
-          if (!on()) {
+          var st = el('p', 'sj-ac-val sm'); st.textContent = !on() && !window.SJ_mockMe ? T('동기화 꺼짐') : stopped === 'upgrade' ? T('앱을 새로 고친 뒤 다시 동기화해 주세요.') : full ? T('서버 저장 공간이 가득 찼어요.') : capped ? T('오늘 올릴 수 있는 양을 다 올렸어요. 내일 이어서 올라가요.') : offline() ? T('인터넷에 연결되면 자동으로 동기화해요.') : last ? F('마지막 동기화: {0}', when(last)) : T('동기화 켜짐'); srow.appendChild(st);
+          if (!on() && !window.SJ_mockMe) {
             // 계정 공간 화면인데 켜짐이 꺼졌다 = 로그인이 풀린 상태. 다시 불러오면 기기 자료가 돌아온다(맨 앞 sj-space-boot). 무한 반복 방지로 한 번만
             if (window.__SJ_SPACE === 'acct' && !sessionStorage.getItem('sjAcctReload')) { try { sessionStorage.setItem('sjAcctReload', '1'); } catch (e) {} location.reload(); return; }
             var sb2 = el('button', 'sj-ac-pill', '동기화 켜기'); sb2.type = 'button'; sb2.onclick = function () { turnOn(false); }; srow.appendChild(sb2);
           }   // 로그인 때 이 기기 자료 합치기를 거절한 경우만. 켜져 있으면 누를 것 없음(자동)
+        }
+        // 내 저장 공간: 서버에 보관 중인 양 / 계정당 한도(모두 같음). 첫 안내의 마지막이 여기를 가리킨다
+        if (me.store && me.store.maxBytes) {
+          var sz = function (n) { return n < 1048576 ? Math.max(n > 0 ? 1 : 0, Math.round(n / 1024)) + ' KB' : (Math.round(n / 104857.6) / 10) + ' MB'; };
+          var us = sec('내 저장 공간'); us.id = 'sjStoreSec';
+          var uv = el('p', 'sj-ac-val sm'); uv.textContent = sz(me.store.bytes) + ' / ' + sz(me.store.maxBytes); us.appendChild(uv);
+          var um = el('div', 'sj-store-bar'); um.setAttribute('aria-hidden', 'true'); var uf = el('i'); uf.style.width = Math.min(100, Math.max(me.store.bytes > 0 ? 1 : 0, me.store.bytes / me.store.maxBytes * 100)) + '%'; um.appendChild(uf); us.appendChild(um);
+          us.appendChild(el('p', 'sj-ac-note', '메모·내 번역·단어장·복습 기록이 이 계정에 보관돼요.'));
+          // 크기 감각(운영자 2026-12-30): 한글 성경 한 권을 글자만 4MB 쯤으로 어림
+          if (me.store.maxBytes === 52428800) us.appendChild(el('p', 'sj-ac-note', '50MB면 글자로 성경 12권 반 분량이에요. 다 채우신다면 중세 수도원의 필경사가 되셔도 되겠어요.'));
         }
         // 두 기기에서 고쳐 덮인 메모·내 번역(동기화 규칙 2026-12-21): 있을 때만 보인다
         var oth = window.SJ_sync && SJ_sync.others ? SJ_sync.others() : [];
@@ -22026,7 +22085,7 @@ function merged(localV, serverV, v) {
         }
         // 이 기기 자료: 로그인 전 기기 공간 자료가 따로 보관돼 있으면 알리고 올릴 수 있게(올리기 전에는 계정에 들어가지 않는다)
         var dsec = sec('이 기기 자료'); dsec.hidden = true;
-        deviceRows().then(function (rows) {
+        if (!window.SJ_mockMe) deviceRows().then(function (rows) {
           if (!rows.length) return; dsec.hidden = false;
           dsec.appendChild(el('p', 'sj-ac-note', F('로그인 전 자료 {0}개. 올리면 이 기기에서는 지워져요.', rows.length)));
           var ub = el('button', 'sj-ac-act', '계정에 올리기'); ub.type = 'button';
@@ -22051,6 +22110,7 @@ function merged(localV, serverV, v) {
       if (window.SJ_acctLayout) SJ_acctLayout(dlg, box, me);   // 검은 판 하나로 배치(운영자 2026-12-29, sj-acct-slab-js)
       // 이용약관·개인정보·환불·가격 링크는 페이지 맨 아래 푸터와 결제 직전 동의 칸에 있어서 이 창에서는 뺐다(운영자 2026-12-22)
     }
+    if (window.SJ_mockMe) { billing = null; draw(window.SJ_mockMe(), { login: ['google'] }); return; }   // 확인용(?tour=1, 로그인 안 함): 서버에 묻지 않는다
     if (!fetchMe && meCache !== null) { draw(meCache.me, meCache.health); return; }
     box.classList.add('sj-ac-grid'); box.appendChild(window.SJ_skel ? SJ_skel('account', T('확인 중…')) : el('p', '', '확인 중…'));
     var pg = window.SJ_prog ? SJ_prog() : function () {};
@@ -23054,6 +23114,11 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
       if (!m || !m.plan) return;
       try { localStorage.setItem('sjPlan', m.plan); localStorage.setItem('sjTrialEnd', String(m.trialEndsAt || 0)); } catch (e) {}
       pillSet(m.plan, m.trialEndsAt); bandSet(m.plan, m.trialEndsAt);
+      if (!m.idSet && !m.dev && window.SJ_nickGate) SJ_nickGate(m);
+      else if (m.idSet && !m.dev && m.studyLang === null) {   // 첫 안내 스크립트는 이 파일 뒤쪽에 있다. 답이 그보다 먼저 오면 다 읽힌 뒤에 부른다
+        var due = function () { if (window.SJ_tour) SJ_tour.due(m.nickname); };
+        if (window.SJ_tour) due(); else document.addEventListener('DOMContentLoaded', due, { once: true });
+      }
     }).catch(function () {});
   }
   window.SJ_proPill = askPlan;   // 결제가 끝난 직후 등 요금제가 바뀐 뒤에 다시 부른다
@@ -23402,7 +23467,7 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
       box.innerHTML = '<h3></h3>';
       acct.appendChild(box);
     }
-    box.querySelector('h3').textContent = T('백업 · 저장 공간');
+    box.querySelector('h3').textContent = T('백업 · 이 기기 저장 공간');
     if (more.parentNode !== box) box.appendChild(more);
     more.open = true;
     var sb = document.getElementById('storageBox');
@@ -27408,7 +27473,24 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
   }
 })();
 </script>
+<style id="sj-nickgate-css">
+/* 닉네임을 정하기 전 막음(2026-12-30). 먹색 한 가지, 다른 화면은 눌리지 않는다 */
+#sjNickGate{position:fixed;inset:0;z-index:8500;display:flex;overflow-y:auto;padding:32px 24px;box-sizing:border-box;background:#1b1a18;color:#EDE9E2;font:15px/1.6 var(--sans);word-break:keep-all;overflow-wrap:break-word}
+#sjNickGate .ng-col{display:flex;flex-direction:column;gap:12px;width:100%;max-width:360px;margin:auto}
+#sjNickGate h2{margin:0 0 4px;font:500 30px/1.3 var(--serif)}
+#sjNickGate p{margin:0;color:#CFC9BE}
+#sjNickGate form{display:flex;flex-direction:column;gap:10px;margin-top:8px}
+#sjNickGate input{min-height:48px;padding:0 14px;border:1px solid #8B857A;border-radius:6px;background:#26241f;color:#EDE9E2;font:16px var(--sans)}
+#sjNickGate .ng-go{min-height:48px;border:0;border-radius:6px;background:#EDE9E2;color:#1b1a18;font:700 16px var(--sans);cursor:pointer}
+#sjNickGate .ng-go:disabled{opacity:.5}
+#sjNickGate .ng-err{min-height:1.6em;color:#F0A89A}
+#sjNickGate .sj-ac-foot{display:flex;justify-content:center;gap:16px}
+#sjNickGate .sj-ac-foot button{min-height:44px;padding:0 8px;border:0;background:none;color:#A8A299;font:14px var(--sans);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+#sjNickGate :focus-visible{outline:2px solid #EDE9E2!important;outline-offset:3px}
+</style>
 <style id="sj-tour-css">
+#sjAcct .sj-store-bar{height:6px;margin:8px 0 10px;border-radius:3px;background:var(--border-soft,#efe9d8);overflow:hidden}
+#sjAcct .sj-store-bar i{display:block;height:100%;background:var(--text-main,#2b2119)}
 /* ===== 첫 안내(2026-12-29 운영자): 닉네임을 정한 직후 축하 한 장면 → 언어 고르기 → 책 → 1장 → 단어 → 직접 쓰기 → 저장. 색은 단어장(먹색·청금)과 같게, 금색 없음 ===== */
 #sjTour{--tr-ink:#1b1a18;--tr-on:#EDE9E2;--tr-on2:#A8A299;--tr-lap:139,164,224}
 #sjGreet{position:fixed;inset:0;z-index:8001;width:100%;margin:0;padding:0 20px;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#1b1a18;cursor:pointer;--k:1.2;transition:opacity .45s}
@@ -27424,6 +27506,7 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 .tg-line{display:block;width:calc(340px * var(--k));max-width:92vw;height:2px;background:#EDE9E2;box-shadow:0 0 14px 1px rgba(139,164,224,.8);animation:trDraw .5s ease-out both}
 .tg-words{display:block;margin-top:calc(36px * var(--k));text-align:center;font:700 clamp(21px,5.6vw,34px)/1.5 var(--serif);color:#EDE9E2;word-break:keep-all;overflow-wrap:anywhere;text-shadow:0 0 22px rgba(139,164,224,.85);animation:trRise .7s ease-out 1.6s both}
 @media (min-width:700px){#sjGreet{--k:1.55}}
+@media (max-width:359px){#sjGreet{--k:1}}
 .tr-hole,.tr-ring{position:fixed;z-index:8000;box-sizing:border-box;pointer-events:none;border:2px solid rgb(139,164,224);border-radius:8px}
 .tr-hole{box-shadow:0 0 0 9999px rgba(14,13,11,.68),0 0 15px 2px rgba(139,164,224,.8)}
 .tr-ring{border-radius:6px;animation:trPulse 1.6s ease-in-out infinite}
@@ -27440,16 +27523,23 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 .tr-box .tr-p{display:block;font-size:12.5px;line-height:1.55;color:#A8A299;white-space:pre-line;word-break:keep-all}
 .tr-foot{display:flex;justify-content:flex-end;margin-top:6px}
 .tr-skip{min-height:32px;padding:0 4px;border:0;background:none;color:#A8A299;font:12px var(--sans);text-decoration:underline;cursor:pointer}
+.tr-box .tr-note{display:block;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.16);font-size:12px;line-height:1.6;color:#CFC9BE;white-space:pre-line;word-break:keep-all}
+.tr-foot.go{flex-direction:column;align-items:stretch;gap:2px;margin-top:12px}
+.tr-foot.go .tr-end{min-height:44px}
+.tr-foot.go .tr-skip{align-self:center}
+.tr-foot.two{justify-content:space-between;align-items:center}
 .tr-end{min-height:34px;padding:0 18px;border:0;border-radius:3px;background:#EDE9E2;color:#1b1a18;font:700 13px var(--sans);cursor:pointer}
 @keyframes trShelve{0%{opacity:0;transform:translateY(-70px)}65%{opacity:1;transform:translateY(3px)}82%{transform:translateY(-3px)}100%{opacity:1;transform:none}}
 @keyframes trDraw{from{transform:scaleX(0)}to{transform:none}}
 @keyframes trRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes trFade{from{opacity:0}to{opacity:1}}
 @keyframes trPulse{0%,100%{box-shadow:0 0 0 1px rgba(255,255,255,.55),0 0 10px 1px rgba(139,164,224,.6)}50%{box-shadow:0 0 0 1px rgba(255,255,255,.95),0 0 22px 5px rgba(139,164,224,.95)}}
+@media (max-height:560px){.tr-box{max-height:calc(100vh - 16px);overflow-y:auto}}
 @media print{#sjGreet,.tr-hole,.tr-ring,.tr-box{display:none!important}}
 </style>
 <script id="sj-tour-js">
-/* 첫 안내. 켜는 곳: 닉네임을 처음 정한 직후(idStep). 확인용: 주소에 ?tour=1 */
+/* 첫 안내. 켜는 곳: 닉네임을 처음 정한 직후(idStep), 그리고 이 안내가 생기기 전에 가입해 언어를 고른 적 없는 계정은 서재에서 한 번(SJ_tour.due).
+   끝: 단어장 → 내 계정 → 내 저장 공간 → Pro(2026-12-30 운영자: Pro 소개는 제일 마지막). 체험은 지금처럼 가입 때 시작되고, 마지막 단추는 그것을 알리고 마친다. 확인용: 주소에 ?tour=1 */
 (function () {
   function T(x) { return window.SJ_t ? SJ_t(x) : x; }
   function F(k, a) { return window.SJ_f ? SJ_f(k, a) : k.replace('{0}', a); }
@@ -27459,7 +27549,7 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
   var CODE = { langHe: 'he', langGrc: 'grc', langLa: 'la', langEs: 'es', langPt: 'pt', langZh: 'zh' };
   var BOOKS6 = [['א', 42, 160, '#3b342a', '217,203,174'], ['Ω', 46, 186, '#2c4d3d', '133,211,171'], ['L', 38, 170, '#66221d', '239,138,127'],
     ['Ñ', 44, 150, '#543b29', '227,173,116'], ['Ã', 40, 178, '#344f7c', '143,176,245'], ['文', 44, 164, '#413c4e', '191,176,240']];
-  var N = 8, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0;
+  var N = 11, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function visible(n) { if (!n || !n.isConnected) return false; var r = n.getBoundingClientRect(); return r.width > 2 && r.height > 2 && getComputedStyle(n).visibility !== 'hidden'; }
@@ -27474,15 +27564,46 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
       var inner = el('span', 'tg-in'); inner.appendChild(el('b', '', b[0])); s.appendChild(inner); shelf.appendChild(s);
     });
     g.appendChild(shelf); g.appendChild(el('span', 'tg-line'));
-    g.appendChild(el('span', 'tg-words', name ? F('{0}님, 가입을 축하해요', name) : T('가입을 축하해요')));
+    g.appendChild(el('span', 'tg-words', returning ? (name ? F('{0}님, 잠깐 둘러볼까요?', name) : T('잠깐 둘러볼까요?')) : name ? F('{0}님, 가입을 축하해요', name) : T('가입을 축하해요')));
     document.body.appendChild(g);
     var over = false, t = setTimeout(go, 3800);
     function go() { if (over) return; over = true; clearTimeout(t); done(); g.classList.add('out'); setTimeout(function () { g.remove(); }, 500); }
     g.onclick = go; g.focus({ preventScroll: true });
   }
 
+  function mock(name) {   // 확인용(?tour=1): 로그인하지 않은 채로 내 계정 화면을 보려고 가짜 계정을 쓴다. 로그인한 사람에게는 쓰지 않는다
+    try { if (!/[?&]tour=1(&|$)/.test(location.search) || localStorage.getItem('sjSyncOn') === '1') return; } catch (e) { return; }
+    var end = Date.now() + 14 * 86400000;
+    window.SJ_mockMe = function () { return { userId: 'preview', idSet: true, nickname: name, plan: 'trial', trialEndsAt: end, canPush: true, dev: false, sub: null, store: { bytes: 2048, rows: 3, maxBytes: 52428800, maxRows: 300000 } }; };
+    var pill = document.getElementById('sjProPill'); if (pill) { pill.textContent = F('체험 {0}일', 14); pill.classList.add('on'); }
+  }
+  function plan() { if (window.SJ_mockMe) return 'trial'; try { return localStorage.getItem('sjPlan') || 'trial'; } catch (e) { return 'trial'; } }
+  function trialEnd() {
+    var end = 0; try { end = +localStorage.getItem('sjTrialEnd') || 0; } catch (e) {}
+    if (window.SJ_mockMe) end = window.SJ_mockMe().trialEndsAt;
+    if (end <= Date.now()) return '';
+    var d = new Date(end);
+    try { return d.toLocaleDateString(window.UI_LANG || 'ko', { month: 'long', day: 'numeric' }); } catch (e) { return d.toDateString(); }
+  }
+  // 값: 내 계정의 구독 칸에 결제사가 알려 준 나라별 금액이 떠 있으면 그것을, 아니면 기본 금액을 적는다
+  function priceLine() {
+    var p = [].map.call(document.querySelectorAll('#sjAcct .sj-plan-p'), function (n) { return n.textContent.trim(); });
+    return p.length === 2 && p[0] && p[1] ? F('월 {0} · 연 {1}', p[0], p[1]) : T('월 US$5.99 · 연 US$55 (나라마다 달라요)');
+  }
+  // 예전 가입자: 이 기기에서 이미 봤거나 안내 중이면 넘어간다. 서재 화면이고 열린 창이 없을 때 시작한다(본문을 읽는 중에 끼어들지 않게)
+  function due(name) {
+    var seen = false; try { seen = localStorage.getItem('sjTourSeen') === String(name); } catch (e) {}
+    if (seen || root || waiting) return;
+    waiting = setInterval(function () {
+      var v = $('.view.active');
+      if (root) { clearInterval(waiting); waiting = 0; return; }
+      if (!v || v.id !== 'view-hub' || document.querySelector('dialog[open]') || document.documentElement.classList.contains('sj-boot')) return;
+      clearInterval(waiting); waiting = 0; returning = true; start(name);
+    }, 2500);
+  }
   function start(name) {
     if (root) return;
+    tried = false; who = String(name); mock(name);
     root = el('div'); root.id = 'sjTour'; root.setAttribute('data-noi18n', '');
     hole = el('div', 'tr-hole'); ring = el('div', 'tr-ring'); box = el('div', 'tr-box'); box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite');
     hole.hidden = ring.hidden = box.hidden = true;
@@ -27497,10 +27618,20 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
       step = 1; timer = setInterval(tick, 150);
     });
   }
-  function stop() {
+  function stop(quiet) {
+    // 한 번 보면 끝: 언어를 고르지 않고 닫았으면 'none' 을 남겨 다른 기기에서도 다시 띄우지 않는다
+    if (root && !window.SJ_mockMe && quiet !== true) {
+      try { localStorage.setItem('sjTourSeen', who); } catch (e) {}
+      if (!lang) try { fetch('/api/me/study-lang', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ lang: 'none' }) }).catch(function () {}); } catch (e) {}
+    }
+    returning = false;
     clearInterval(timer); timer = 0;
     var g = $('#sjGreet'); if (g) g.remove();
+    var was = !!root;
     if (root) root.remove(); root = null;
+    if (!was || quiet === true) return;
+    if (window.SJ_mockMe) { delete window.SJ_mockMe; var u = new URL(location.href); u.searchParams.delete('tour'); location.replace(u.href); return; }
+    if (window.SJ_askUpload) setTimeout(SJ_askUpload, 600);
   }
   function remember(id) {
     lang = id;
@@ -27548,6 +27679,7 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
       if (!pn) return { key: 'word', spot: [word], ring: word, title: T('첫 단어를 눌러 보세요'), lines: T('품사와 뜻이 열려요'), at: 4 };
       var swap = pn.querySelector('.sj-swap'), mine = pn.querySelector('.sj-mine-view'), save = pn.querySelector('.vocab-save-btn');
       if (step < 7 && !swap) { step = 7; return look(); }
+      var saved = function () { step = 8; if (typeof closeSheet === 'function') closeSheet(); return look(); };   // 폰은 시트가 머리줄 단추를 가린다
       if (step === 5) {
         if (mine && !mine.hidden) { step = 6; return look(); }
         return { key: 'try', spot: [swap], ring: swap, title: T('⇄ 를 눌러 직접 써 보세요'), lines: T('해설이 가려지고 빈칸이 나와요') };
@@ -27556,12 +27688,31 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
         if (!mine || mine.hidden) { step = 7; return look(); }
         return { key: 'check', spot: [pn], ring: swap, title: T('아는 만큼 써 보세요'), lines: T('⇄ 를 다시 누르면') + '\n' + T('해설과 비교할 수 있어요') };
       }
-      if (save.classList.contains('saved')) { step = 8; return look(); }
+      if (save.classList.contains('saved')) return saved();
       return { key: 'keep', spot: [save], ring: save, title: T('단어장에 저장해 보세요'), lines: T('☆ 단어장에 저장하기를 누르세요') };
     }
-    var vb = $('.site-header [onclick="openVocabHome()"]');
-    var act = $('.view.active'); if (act && /^view-vocab/.test(act.id)) { stop(); return null; }   // 단어장에 들어갔으면 끝
-    return { key: 'done', spot: [visible(vb) ? vb : null], end: true, title: T('잘하셨어요'), lines: T('저장한 단어는 위의') + '\n' + T('단어장에 모여요') };
+    var act = $('.view.active'), inAcct = !!(act && act.id === 'view-account');
+    if (step === 8) {
+      if (act && /^view-(vocab|account)/.test(act.id)) { step = 9; return look(); }
+      var vb = $('.site-header [onclick="openVocabHome()"]');
+      return { key: 'done', spot: [visible(vb) ? vb : null], btn: T('다음'), onBtn: function () { step = 9; }, title: T('잘하셨어요'), lines: T('저장한 단어는 위의') + '\n' + T('단어장에 모여요') };
+    }
+    if (step === 9) {
+      if (inAcct) { step = 10; return look(); }
+      var more = pick('#navMoreBtn'), to = pick('#sjAcctBtn') || pick('#sjProPill') || more;
+      return { key: 'acct' + (to && to.id), spot: [to], ring: to, title: T('마지막으로 내 계정을 볼게요'), lines: to === more ? T('⋯ 를 누르고 내 계정을 눌러 주세요') : T('여기를 눌러 주세요') };
+    }
+    if (!inAcct) { step = 9; return look(); }
+    var store = document.getElementById('sjStoreSec');
+    if (step === 10) return { key: 'store', spot: [store], ring: store, btn: T('다음'), onBtn: function () { step = 11; }, title: T('내 저장 공간이에요'), lines: T('공부하며 남긴 것이') + '\n' + T('여기에 쌓여요') };
+    var pl = plan(), title = T('Pro는 기기에 상관없이'), lines = T('PC·태블릿·폰 어디서든') + '\n' + T('모두 동기화해서 써요');
+    if (pl === 'pro') return { key: 'pro-has', spot: [store], end: true, title: title, lines: lines, note: T('지금 Pro를 쓰고 있어요') };
+    if (pl === 'free') return { key: 'pro-buy' + priceLine(), spot: [store], btn: T('구독 보기'), primary: true, title: title, lines: lines, note: priceLine() + '\n' + T('구독하면 해지할 때까지 자동 갱신돼요'),
+      onBtn: function () { var row = document.querySelector('#sjAcct .sj-plans'); stop(); if (row) row.scrollIntoView({ block: 'center' }); } };
+    var until = trialEnd(), free = until ? F('{0}까지 무료', until) : '';
+    if (!tried) return { key: 'pro' + priceLine(), spot: [store], btn: T('Pro 체험하기'), primary: true, onBtn: function () { tried = true; }, title: title, lines: lines,
+      note: (free ? free + '\n' : '') + T('카드 없음 · 자동 결제 없음') + '\n' + T('그 뒤 구독은 선택이에요') + '\n' + priceLine() + '\n' + T('구독하면 해지할 때까지 자동 갱신돼요') };
+    return { key: 'pro-on', spot: [store], end: true, title: T('Pro 체험 중이에요'), lines: free || T('카드 없음 · 자동 결제 없음') };
   }
 
   function union(list) {
@@ -27585,8 +27736,14 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
       for (var i = 1; i <= N; i++) bar.appendChild(el('i', i < at ? 'done' : i === at ? 'now' : ''));
       bar.appendChild(el('span', '', at + ' / ' + N)); box.appendChild(bar);
       box.appendChild(el('strong', 'tr-h', s.title)); box.appendChild(el('span', 'tr-p', s.lines));
-      var foot = el('div', 'tr-foot'), b = el('button', s.end ? 'tr-end' : 'tr-skip', T(s.end ? '끝내기' : '건너뛰기')); b.type = 'button'; b.onclick = stop;
-      foot.appendChild(b); box.appendChild(foot);
+      if (s.note) box.appendChild(el('span', 'tr-note', s.note));
+      var foot = el('div', 'tr-foot'), b = el('button', s.end ? 'tr-end' : 'tr-skip', T(s.end ? '끝내기' : '건너뛰기')); b.type = 'button';
+      foot.appendChild(b); b.onclick = function () { stop(); };
+      if (s.btn) {
+        var nx = el('button', 'tr-end', s.btn); nx.type = 'button'; nx.onclick = s.onBtn;
+        if (s.primary) { foot.classList.add('go'); foot.insertBefore(nx, b); } else { foot.classList.add('two'); foot.appendChild(nx); }
+      }
+      box.appendChild(foot);
       box.style.animation = 'none'; void box.offsetWidth; box.style.animation = '';
     }
   }
@@ -27615,7 +27772,8 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
       scrolled = first;
       var fr = first.getBoundingClientRect();
       var fixed = !!first.closest('.site-header, .word-sheet');
-      if (!fixed && s.key !== 'lang' && (fr.top < 70 || fr.bottom > vh - 190)) window.scrollBy(0, fr.top - Math.max(80, (vh - fr.height) / 3));
+      var short = vh < 560;   // 낮은 가로 화면은 고정 머리줄·도구줄이 대상을 가리지 않게 조금 아래에 둔다
+      if (!fixed && s.key !== 'lang' && (short || fr.top < 70 || fr.bottom > vh - 190)) window.scrollBy(0, fr.top - (short ? Math.min(170, vh - fr.height - 20) : Math.max(80, (vh - fr.height) / 3)));
       r = union(s.spot);
     }
     // 화면보다 큰 대상은 보이는 만큼만
@@ -27627,12 +27785,15 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
     var cx = (t.left + t.right) / 2, x = Math.max(10, Math.min(cx - w / 2, vw - w - 10)), y, arrow;
     if (r.bottom + h + 16 <= vh) { y = r.bottom + 15; arrow = 'up'; }
     else if (r.top - h - 16 >= 0) { y = r.top - h - 15; arrow = 'down'; }
-    else { y = vh - h - 10; arrow = ''; }
+    else if (vw - r.right - w - 16 >= 0) { x = r.right + 15; y = Math.max(8, Math.min((t.top + t.bottom - h) / 2, vh - h - 8)); arrow = ''; }   // 낮은 가로 화면: 옆에
+    else if (r.left - w - 16 >= 0) { x = r.left - w - 15; y = Math.max(8, Math.min((t.top + t.bottom - h) / 2, vh - h - 8)); arrow = ''; }
+    else { y = Math.max(8, vh - h - 10); arrow = ''; }
+    y = Math.max(8, Math.min(y, vh - h - 8));   // 대상이 화면 밖이어도 안내는 화면 안에
     box.style.left = x + 'px'; box.style.top = y + 'px';
     if (arrow) { box.setAttribute('data-arrow', arrow); box.style.setProperty('--ax', Math.max(16, Math.min(cx - x, w - 16)) + 'px'); } else box.removeAttribute('data-arrow');
   }
 
-  window.SJ_tour = { start: start, stop: stop };
+  window.SJ_tour = { start: start, stop: stop, due: due };   // stop(true): 본 것으로 치지 않는다
   try {
     if (new URLSearchParams(location.search).get('tour') === '1') {
       var run = function () { setTimeout(function () { start('책벌레'); }, 600); };

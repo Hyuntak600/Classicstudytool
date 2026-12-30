@@ -55,6 +55,7 @@ test('앱 로그인: 코드 → 토큰 → 받고 올리기 → 로그아웃', a
   assert.equal(me.headers.get('access-control-allow-origin'), APP);
   assert.equal((await me.json()).canPush, true);
 
+  e.DB.raw.exec("UPDATE users SET nickname = 'app', nick_key = 'app'");   // 닉네임 전에는 403(design/tour-pro)
   const push = await worker.fetch(appReq('POST', '/api/sync', { token, body: { mig: ['sjMig_m14ref1'], items: [{ k: 'memo::Iliad 1.1::0', v: '앱에서' }] } }), e);
   assert.equal(push.status, 200);
   const pull = await (await worker.fetch(appReq('GET', '/api/sync?since=0', { token }), e)).json();
