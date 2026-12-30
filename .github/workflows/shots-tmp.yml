@@ -1,0 +1,26 @@
+# 확인용 사진을 한 번 찍는 임시 작업. 확인이 끝나면 이 브랜치째 지운다.
+name: shots-tmp
+on:
+  push:
+    branches: [shots-tmp]
+permissions:
+  contents: write
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk fonts-noto-core
+      - run: pip install playwright pillow && python -m playwright install --with-deps chromium
+      - run: |
+          git worktree add ../before 0842ea72~1
+          python -m http.server 8001 --directory . >/dev/null 2>&1 &
+          python -m http.server 8002 --directory ../before >/dev/null 2>&1 &
+          sleep 3
+          python .shots/shoot.py
+      - if: always()
+        run: |
+          git config user.name shots && git config user.email shots@users.noreply.github.com
+          git add -f .shots/out && git commit -m "확인용 사진" && git push
