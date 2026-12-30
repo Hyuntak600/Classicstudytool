@@ -72,6 +72,7 @@ async function route(request, env, url) {
   if (!env.DB) return json({ error: 'no-db' }, 503);
   if (p === '/api/me' && m === 'GET') return me(request, env);
   if (p === '/api/me/nickname' && m === 'POST') return setNickname(request, env);
+  if (p === '/api/me/study-lang' && m === 'POST') return setStudyLang(request, env);
   if (p === '/api/auth/logout' && m === 'POST') return logout(request, env);
   if (p === '/api/account' && m === 'DELETE') return deleteAccount(request, env);
   if (p === '/api/billing/portal' && m === 'POST') { const u = await getUser(request, env); return u ? billingPortal(u, env) : json({ error: 'auth' }, 401); }
@@ -257,6 +258,20 @@ async function setNickname(request, env) {
     await env.DB.prepare('UPDATE users SET nickname = ?, nick_key = ? WHERE id = ? AND nick_key IS NULL').bind(n, key, u.id).run();
   } catch (e) { return json({ error: 'taken' }, 409); }   // 같은 순간 다른 사람이 먼저 정함(유일 색인)
   return json({ nickname: n });
+}
+
+// 처음 안내에서 고른 공부 언어(2026-12-29). 0009 를 아직 적용하지 않은 DB 에서는 저장만 건너뛴다(로그인·me 는 이 칸을 읽지 않는다)
+const STUDY_LANGS = new Set(['he', 'grc', 'la', 'es', 'pt', 'zh']);
+async function setStudyLang(request, env) {
+  const u = await getUser(request, env);
+  if (!u) return json({ error: 'auth' }, 401);
+  if (!await allow(env.RL_USER, 'u:' + u.id)) return tooMany();
+  let body; try { body = await request.json(); } catch (e) { return json({ error: 'bad-json' }, 400); }
+  const lang = body && body.lang;
+  if (!STUDY_LANGS.has(lang)) return json({ error: 'lang' }, 400);
+  try { await env.DB.prepare('UPDATE users SET study_lang = ? WHERE id = ?').bind(lang, u.id).run(); }
+  catch (e) { console.warn('study_lang', e && e.message || e); return json({ saved: false }); }
+  return json({ saved: true });
 }
 
 async function logout(request, env) {
