@@ -175,9 +175,9 @@ with sync_playwright() as pw:
                               ('고치기 전: 서재', old['library'])])
     sheet('2-account', [('고친 뒤: 내 계정 (검은 판 하나, 연속 공부 남김)', now['account']), ('고치기 전 (새 안내도 넣기 전): 내 계정', old['account'])])
     sheet('3-vocab', [('고친 뒤: 단어장 (학습 달력 없음, Anki 단추 원래 자리)', now['vocab']), ('고치기 전: 단어장', old['vocab']), ('main (지금 사이트): 단어장', main['vocab'])])
-    gate = {}; login = {}; consent = {}; card = {}; card2 = {}
+    gate = {}; login = {}; consent = {}; card = {}; card2 = {}; ALL = {}
     for w in SIZES:
-        frames = tour(br, w)
+        frames = tour(br, w); ALL[w] = frames
         try:
             c, p = open_page(br, NOW, w, seeded=False); p.evaluate("SJ_openAccount()"); p.wait_for_timeout(2500)
             login[w] = shot(p, 'login', w, True)
@@ -197,5 +197,27 @@ with sync_playwright() as pw:
         except Exception:
             report['errors'].append('card %d %s' % (w, traceback.format_exc()[-500:]))
     sheet('5-word-card', [('단어 카드: 정답 보기 전', card), ('단어 카드: 정답 본 뒤', card2)])
+    os.makedirs(OUT + '/raw', exist_ok=True); idx = []
+    def keep(group, key, label, files):
+        for w, f in files.items():
+            n = 'raw/%s-%d.jpg' % (key, w)
+            Image.open(f).convert('RGB').save(OUT + '/' + n, quality=85)
+            idx.append({'group': group, 'key': key, 'label': label, 'w': w, 'file': n})
+    keep('첫 화면과 서재', 'first', '처음 온 사람의 첫 화면', now['first'])
+    keep('첫 화면과 서재', 'library', '읽던 것이 있는 서재', now['library'])
+    keep('내 계정', 'account', '내 계정', now['account'])
+    keep('단어장과 단어 카드', 'vocab', '단어장', now['vocab'])
+    keep('단어장과 단어 카드', 'card', '단어 카드: 정답 보기 전', card)
+    keep('단어장과 단어 카드', 'card2', '단어 카드: 정답 본 뒤', card2)
+    G = '첫 로그인부터 Pro까지'
+    keep(G, 'login', '로그인 화면', login); keep(G, 'consent', '약관 동의', consent); keep(G, 'gate', '닉네임 정하기', gate)
+    order = []; rows = {}
+    for w in SIZES:
+        for label, f in ALL.get(w, []):
+            if label not in rows: rows[label] = {}; order.append(label)
+            rows[label].setdefault(w, f)
+    order.sort(key=lambda l: int(l.split('/')[0].split()[0]))
+    for i, label in enumerate(order): keep(G, 'tour%02d' % i, label, rows[label])
+    json.dump(idx, open(OUT + '/raw/index.json', 'w'), ensure_ascii=False)
     br.close()
 json.dump(report, open(OUT + '/report.json', 'w'), ensure_ascii=False, indent=1)
