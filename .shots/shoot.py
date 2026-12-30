@@ -42,7 +42,7 @@ def seed(logged):
     if logged:
         d.update({'sjSpaceActive': 'acct', 'sjDbA': 'classicsUserData', 'sjDbD': 'classicsUserData@d', 'sjSyncOn': '1',
                   'sjLastSync': str(int(time.time() * 1000)), 'sjTourSeen': '책벌레', 'sjPlan': 'trial'})
-    return "if(!sessionStorage.getItem('shotSeed')){sessionStorage.setItem('shotSeed','1');var d=%s;for(var k in d)localStorage.setItem(k,d[k]);}" % json.dumps(d)
+    return "if(!sessionStorage.getItem('shotSeed')){sessionStorage.setItem('shotSeed','1');var d=%s;for(var k in d)localStorage.setItem(k,d[k]);}" % json.dumps(d) + ("""if(!localStorage.getItem('vocabLog')){var L={};[0,1,2,6,9].forEach(function(i){var x=new Date(Date.now()-i*864e5);L[x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')]=[5,4];});localStorage.setItem('vocabLog',JSON.stringify(L));}""" if logged else '')
 
 def open_page(br, url, w, logged=False, idset=True, seeded=True):
     ctx = br.new_context(viewport={'width': w, 'height': SIZES[w]}, locale='ko-KR', timezone_id='Australia/Sydney',
