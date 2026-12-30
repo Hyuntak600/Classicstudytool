@@ -27259,6 +27259,7 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
 #view-account #sjAcctMe dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 20px;margin:0;font:13px/1.5 var(--sans)}
 #view-account #sjAcctMe dt{color:#A8A299}#view-account #sjAcctMe dd{margin:0;color:#EDE9E2;font-variant-numeric:tabular-nums}
 #view-account #sjAcctMe p{margin:0 0 10px;font:13px/1.5 var(--sans);color:#EDE9E2}
+#view-account #sjAcctMe p.sj-total-days{margin:10px 0 0;color:#A8A299}
 #view-account #sjAcctMe ul{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px;margin:0;padding:0;list-style:none}
 #view-account #sjAcctMe li{font:12px/1.4 var(--sans);text-align:center;color:#A8A299}
 #view-account #sjAcctMe li i{display:block;height:20px;margin-bottom:5px;box-sizing:border-box;border:1px solid rgba(255,255,255,.12);border-radius:3px;background:#252320}
@@ -27333,6 +27334,9 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
       li.appendChild(el('i')); li.appendChild(document.createTextNode(w)); ul.appendChild(li);
     }
     b.appendChild(ul);
+    // 지금까지 공부한 날: 날짜별 기록(vocabLog, 동기화 대상)에서 한 번이라도 푼 날 수(운영자 2026-12-31)
+    var all = Object.keys(log).filter(function (k) { return log[k] && log[k][0] > 0; }).length;
+    if (all) b.appendChild(el('p', 'sj-total-days', F('지금까지 공부한 날 {0}일', all)));
   }
   window.SJ_acctLayout = function (dlg, box, me) {
     var view = document.getElementById('view-account'), store = document.getElementById('sjAcctStore');
@@ -27489,8 +27493,13 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 #sjNickGate :focus-visible{outline:2px solid #EDE9E2!important;outline-offset:3px}
 </style>
 <style id="sj-tour-css">
-#sjAcct .sj-store-bar{height:6px;margin:8px 0 10px;border-radius:3px;background:var(--border-soft,#efe9d8);overflow:hidden}
-#sjAcct .sj-store-bar i{display:block;height:100%;background:var(--text-main,#2b2119)}
+#sjStoreSec .sj-store-bar{height:6px;margin:8px 0 10px;border-radius:3px;background:var(--border-soft,#efe9d8);overflow:hidden}
+#sjStoreSec .sj-store-bar i{display:block;height:100%;background:var(--text-main,#2b2119)}
+/* 내 계정 검은 판은 동기화 구획을 가로 한 줄로 배치한다. 저장 공간 칸만 세로로 쌓는다 */
+#view-account #sjAcctSync #sjStoreSec:not([hidden]){display:block;margin:4px -12px;padding:12px}
+#view-account #sjAcctSync #sjStoreSec .sj-ac-lbl{width:auto;margin:0 0 6px}
+#view-account #sjAcctSync #sjStoreSec .sj-ac-note{margin:4px 0 0;font:13px/1.6 var(--sans);color:#A8A299}
+#view-account #sjAcctSync #sjStoreSec .sj-ac-val{margin:0;font:600 15px/1.5 var(--sans);color:#EDE9E2;font-variant-numeric:tabular-nums}
 /* ===== 첫 안내(2026-12-29 운영자): 닉네임을 정한 직후 축하 한 장면 → 언어 고르기 → 책 → 1장 → 단어 → 직접 쓰기 → 저장. 색은 단어장(먹색·청금)과 같게, 금색 없음 ===== */
 #sjTour{--tr-ink:#1b1a18;--tr-on:#EDE9E2;--tr-on2:#A8A299;--tr-lap:139,164,224}
 #sjGreet{position:fixed;inset:0;z-index:8001;width:100%;margin:0;padding:0 20px;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#1b1a18;cursor:pointer;--k:1.2;transition:opacity .45s}

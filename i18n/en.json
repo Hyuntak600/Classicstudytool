@@ -2795,6 +2795,7 @@
   "연속 공부": "Study streak",
   "{0}일째 공부하고 있어요": "Studying {0} days in a row",
   "오늘 공부하면 {0}일째예요": "Study today to make it {0} days",
+  "지금까지 공부한 날 {0}일": "Total study days: {0}",
   "오늘부터 시작해 보세요": "Start your streak today",
   "자료는 계정에 저장돼요. 파일로도 받아 둘 수 있어요.": "Your data is saved in your account. You can also download a copy.",
   "새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.": "New data is saved only on this device. Back it up to a file.",
