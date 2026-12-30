@@ -134,7 +134,7 @@ def tour(br, w):
                 if same == 2 and info:
                     p.evaluate("window.scrollBy(0, %d)" % (info['y'] - SIZES[w] // 2)); p.wait_for_timeout(600); report['notes'].append('%d: %s 에서 손으로 스크롤해 넘어감 %s' % (w, key, info))
                 if same >= 6: report['notes'].append('%d: 안내가 %s 에서 안 넘어감 %s' % (w, key, info)); break
-            if p.locator('.tr-box .tr-end').count() and not p.locator('.tr-box .tr-foot.go').count(): break
+            if p.locator('.tr-box .tr-end', has_text='끝내기').count(): break
             n = step.split('/')[0].strip()
             btn = p.locator('.tr-box button:not(.tr-skip)')
             if n == '1': p.click('#langGrc > .lang-head')
@@ -175,14 +175,21 @@ with sync_playwright() as pw:
                               ('고치기 전: 서재', old['library'])])
     sheet('2-account', [('고친 뒤: 내 계정 (검은 판 하나, 연속 공부 남김)', now['account']), ('고치기 전 (새 안내도 넣기 전): 내 계정', old['account'])])
     sheet('3-vocab', [('고친 뒤: 단어장 (학습 달력 없음, Anki 단추 원래 자리)', now['vocab']), ('고치기 전: 단어장', old['vocab']), ('main (지금 사이트): 단어장', main['vocab'])])
-    gate = {}
+    gate = {}; login = {}; consent = {}
     for w in SIZES:
         frames = tour(br, w)
         grid('4-tour-%d' % w, '새 첫 안내 %dpx (확인용 가짜 계정)' % w, frames, w)
         try:
+            c, p = open_page(br, NOW, w, seeded=False); p.evaluate("SJ_openAccount()"); p.wait_for_timeout(2500)
+            login[w] = shot(p, 'login', w, True)
+            p.get_by_role('button', name='Google로 로그인').click(); p.wait_for_timeout(1500); consent[w] = shot(p, 'consent', w, True); c.close()
+        except Exception:
+            report['errors'].append('login %d %s' % (w, traceback.format_exc()[-500:]))
+        try:
             c, p = open_page(br, NOW, w, logged=True, idset=False); gate[w] = shot(p, 'gate', w); c.close()
         except Exception:
             report['errors'].append('gate %d %s' % (w, traceback.format_exc()[-500:]))
-    sheet('5-nickname', [('새 첫 안내: 로그인했는데 닉네임이 없는 분께만 뜨는 화면', gate)])
+    sheet('5-login', [('첫 로그인 흐름 1: 로그인 화면 (로그인 단추를 눌렀을 때)', login), ('첫 로그인 흐름 2: 약관 동의', consent),
+                      ('첫 로그인 흐름 3: 닉네임 정하기 (닉네임이 없는 분께만). 그다음이 4-tour', gate)])
     br.close()
 json.dump(report, open(OUT + '/report.json', 'w'), ensure_ascii=False, indent=1)
