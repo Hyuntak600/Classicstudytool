@@ -32,7 +32,7 @@
   "768 7 / 11단어장에 저장해 보세요 {'y': 161, 'h': 37, 'inside': True, 'hit': 'BUTTON vocab-save-btn 단어장에 저장하기'}",
   "768 8 / 11잘하셨어요 None",
   "768 9 / 11마지막으로 내 계정을 볼게요 {'y': 11, 'h': 34, 'inside': True, 'hit': 'BUTTON sj-pro-pill on 체험 14일'}",
-  "768 10 / 11내 저장 공간이에요 {'y': 749, 'h': 150, 'inside': True, 'hit': 'DIV sj-store-bar '}",
+  "768 10 / 11내 저장 공간이에요 {'y': 487, 'h': 150, 'inside': True, 'hit': 'DIV sj-store-bar '}",
   "768 11 / 11Pro는 기기에 상관없이 None",
   "768 11 / 11Pro 체험 중이에요 None",
   "360 1 / 11공부할 언어를 골라 주세요 None",
