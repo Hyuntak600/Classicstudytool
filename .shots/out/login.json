@@ -2,8 +2,8 @@
  "errors": [],
  "overflow": [],
  "facts": [
-  "1280 button 233x144 ratio 1.618 | columns 403:249 ratio 1.618 | stacked false",
-  "768 button 233x144 ratio 1.618 | columns 396:244 ratio 1.618 | stacked false",
-  "360 button 233x144 ratio 1.618 | columns 288:288 ratio 1.000 | stacked true"
+  "1280 button 233x144 ratio 1.618 | columns 403:249 ratio 1.618 | stacked false | side border left 1px top 0px",
+  "768 button 233x144 ratio 1.618 | columns 396:244 ratio 1.618 | stacked false | side border left 1px top 0px",
+  "360 button 233x144 ratio 1.618 | columns 288:288 ratio 1.000 | stacked true | side border left 0px top 1px"
  ]
 }
