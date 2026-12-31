@@ -163,6 +163,63 @@ def grid(name, title, frames, w):
         im = Image.open(f).convert('RGB'); im = im.resize((cw, round(im.height * cw / im.width))); out.paste(im.crop((0, 0, cw, min(ch, im.height))), (x, y + 30))
     out.save('%s/%s.jpg' % (OUT, name), quality=82)
 
+SPY = """window.__snd=0;window.__shake=0;var B=window.BaseAudioContext;if(B){var o=B.prototype.createOscillator;B.prototype.createOscillator=function(){window.__snd++;return o.apply(this,arguments)}}
+var an=Element.prototype.animate;Element.prototype.animate=function(k){if(k&&k[0]&&'translate' in k[0])window.__shake++;return an.apply(this,arguments)}"""
+
+def signed(br, w, plan='trial', motion=None):
+    ctx = br.new_context(viewport={'width': w, 'height': SIZES[w]}, locale='ko-KR', timezone_id='Australia/Sydney',
+                         service_workers='block', has_touch=w < 1000, reduced_motion=motion or 'no-preference', accept_downloads=True)
+    ctx.route('**/cdn.paddle.com/**', lambda r: r.fulfill(status=200, content_type='application/javascript', body=PADDLE))
+    base = route_api(True, True)
+    def h(route):
+        if '/api/me' in route.request.url and plan == 'free':
+            d = me(True); d['plan'] = 'free'; d['trialEndsAt'] = int(time.time() * 1000) - 86400000
+            return route.fulfill(status=200, content_type='application/json', body=json.dumps(d))
+        return base(route)
+    ctx.route('**/api/**', h)
+    ctx.add_init_script(seed(True).replace('"sjPlan": "trial"', '"sjPlan": "%s"' % plan))
+    ctx.add_init_script(SPY)
+    p = ctx.new_page()
+    p.on('pageerror', lambda e: report['errors'].append('signed %s %s: %s' % (plan, w, str(e)[:200])))
+    p.goto(NOW, wait_until='load')
+    p.wait_for_function("!document.documentElement.matches('.sj-boot, .sj-boot-out')", timeout=30000)
+    p.wait_for_timeout(2500)
+    return ctx, p
+
+ORDER = """()=>{const s=document.getElementById('sjAcctStore'); return [...s.children].map(e=>e.id||e.tagName).join(',')}"""
+VIS = """()=>['#sjAcctMe','#sjAcct .sj-ac-sub','#sjAcctFoot','#sjAcctStore','#sjStoreSec','#vhMore','#sjAcctSync'].map(q=>{const e=document.querySelector(q); return q+'='+(e&&e.getClientRects().length?1:0)}).join(' ')"""
+
+def checks(br, w, out):
+    facts = report.setdefault('facts', [])
+    for plan in ('trial', 'free'):
+        c, p = signed(br, w, plan); p.evaluate("SJ_openAccount()"); p.wait_for_timeout(3000)
+        k = 'account' if plan == 'trial' else 'accountfree'
+        if plan == 'free': out[k][w] = shot(p, k, w, True)
+        facts.append('%d %s tab1 %s' % (w, plan, p.evaluate(VIS)))
+        p.click('#view-account .sj-tabs button[data-tab="2"]'); p.wait_for_timeout(800)
+        out[k + '2'][w] = shot(p, k + '2', w, True)
+        facts.append('%d %s tab2 %s order %s' % (w, plan, p.evaluate(VIS), p.evaluate(ORDER)))
+        c.close()
+    def card(motion=None, mute=False, answer='분노'):
+        c, p = signed(br, w, motion=motion); p.evaluate("openVocabHome()"); p.wait_for_timeout(2000)
+        p.get_by_role('button', name='시작', exact=True).click(); p.wait_for_timeout(1500)
+        if mute: p.click('#fcSnd')
+        p.fill('#fcKbd .fc-in', answer); p.press('#fcKbd .fc-in', 'Enter'); p.wait_for_timeout(600)
+        return c, p
+    def fx(p, label): facts.append('%d %s verdict=%s sound=%s shake=%s btn=%s' % (w, label, p.locator('#fcV').inner_text().replace(chr(10), ' '), p.evaluate('__snd'), p.evaluate('__shake'), p.locator('#fcSnd').inner_text()))
+    c, p = card(); out['cardok'][w] = shot(p, 'cardok', w); fx(p, 'right'); c.close()
+    c, p = card(answer='바다'); p.wait_for_timeout(700); out['cardno'][w] = shot(p, 'cardno', w); fx(p, 'wrong'); c.close()
+    c, p = card(answer='바다', motion='reduce'); fx(p, 'wrong-reduced-motion'); c.close()
+    c, p = card(mute=True); fx(p, 'right-muted'); c.close()
+    c, p = signed(br, w); p.evaluate("openVocabHome()"); p.wait_for_timeout(2000)
+    facts.append('%d anki %s' % (w, p.evaluate("""()=>{const a=document.querySelector('#vFull .v12-tot .sj-anki'); if(!a) return 'missing'; const r=a.getBoundingClientRect(), t=a.parentNode.querySelector('span').getBoundingClientRect(); return 'w='+Math.round(r.width)+' right='+Math.round(r.right)+' sameRow='+(r.top<t.bottom)+' bars='+document.querySelectorAll('.sj-anki-bar').length}""")))
+    with p.expect_download(timeout=20000) as d: p.click('#vFull .v12-tot .sj-anki [data-k="tsv"]')
+    p.wait_for_timeout(500)
+    facts.append('%d anki download %s | %s' % (w, d.value.suggested_filename, p.locator('#vFull .sj-anki .sj-st').inner_text()))
+    p.evaluate("renderVocabHome()"); p.wait_for_timeout(800)
+    facts.append('%d anki after redraw %d' % (w, p.locator('#vFull .v12-tot .sj-anki').count()))
+    c.close()
+
 with sync_playwright() as pw:
     br = pw.chromium.launch()
     main = scenes(br, MAIN, 'main')
@@ -208,6 +265,11 @@ with sync_playwright() as pw:
             p.click('#fcSkip'); p.wait_for_timeout(2000); card2[w] = shot(p, 'card2', w); c.close()
         except Exception:
             report['errors'].append('card %d %s' % (w, traceback.format_exc()[-500:]))
+    more = {k: {} for k in ('account2', 'accountfree', 'accountfree2', 'cardok', 'cardno')}
+    for w in SIZES:
+        try: checks(br, w, more)
+        except Exception: report['errors'].append('checks %d %s' % (w, traceback.format_exc()[-700:]))
+    sheet('6-account-tabs', [('체험 중: 내 정보 탭', now['account']), ('체험 중: 저장 공간 탭', more['account2']), ('무료: 내 정보 탭', more['accountfree']), ('무료: 저장 공간 탭', more['accountfree2'])])
     sheet('5-word-card', [('단어 카드: 정답 보기 전', card), ('단어 카드: 정답 본 뒤', card2)])
     os.makedirs(OUT + '/raw', exist_ok=True); idx = []
     def keep(group, key, label, files):
@@ -234,6 +296,11 @@ with sync_playwright() as pw:
     keep(X, 'firstfull', '첫 화면을 끝까지 내렸을 때', full)
     keep(X, 'hover', '첫 안내 1단계: 언어 칸에 마우스를 올렸을 때', HOVER)
     keep(X, 'pricing', '가격 페이지', pricing)
+    keep(X, 'account2', '내 계정: 저장 공간 탭 (Pro·체험 중)', more['account2'])
+    keep(X, 'accountfree', '내 계정: 내 정보 탭 (무료)', more['accountfree'])
+    keep(X, 'accountfree2', '내 계정: 저장 공간 탭 (무료)', more['accountfree2'])
+    keep(X, 'cardok', '단어 카드: 맞았을 때 (딩동)', more['cardok'])
+    keep(X, 'cardno', '단어 카드: 틀렸을 때 (흔들림)', more['cardno'])
     json.dump(idx, open(OUT + '/raw/index.json', 'w'), ensure_ascii=False)
     br.close()
 json.dump(report, open(OUT + '/report.json', 'w'), ensure_ascii=False, indent=1)
