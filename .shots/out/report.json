@@ -1,9 +1,5 @@
 {
- "errors": [
-  "extra 1280 Traceback (most recent call last):\n  File \"/home/runner/work/Classicstudytool/Classicstudytool/.shots/shoot.py\", line 175, in <module>\n    c, p = open_page(br, NOW, w, seeded=False); full[w] = shot(p, 'firstfull', w, True); c.close()\n                                                ^^^^\nNameError: name 'full' is not defined\n",
-  "extra 768 Traceback (most recent call last):\n  File \"/home/runner/work/Classicstudytool/Classicstudytool/.shots/shoot.py\", line 175, in <module>\n    c, p = open_page(br, NOW, w, seeded=False); full[w] = shot(p, 'firstfull', w, True); c.close()\n                                                ^^^^\nNameError: name 'full' is not defined\n",
-  "extra 360 Traceback (most recent call last):\n  File \"/home/runner/work/Classicstudytool/Classicstudytool/.shots/shoot.py\", line 175, in <module>\n    c, p = open_page(br, NOW, w, seeded=False); full[w] = shot(p, 'firstfull', w, True); c.close()\n                                                ^^^^\nNameError: name 'full' is not defined\n"
- ],
+ "errors": [],
  "overflow": [],
  "notes": [],
  "steps": [
