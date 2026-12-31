@@ -9687,7 +9687,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "모임이",
     "gloss_en": "meeting",
-    "syntax": "[XP [HEAD δὲ] [DP συλλόγου]] δὲ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "",
     "etymology": "σύλλογος는 σύν과 λέγω('모으다')의 '모임'이다. PIE *leǵ-, 라틴어 lego와 같은 뿌리다(Beekes, EDG). 영어 syllogism과 관련된다."
    },
@@ -21913,7 +21913,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "어떤 이의",
     "gloss_en": "someone",
-    "syntax": "[XP [HEAD γάρ] [DP τευ]] γάρ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "",
     "etymology": "τις(어떤)와 의문사 τίς(누구)는 PIE *kʷi-(*kʷis, 중성 *kʷid)에서 온 같은 어근의 부정·의문 용법으로 설명되며, 악센트와 접어 여부가 둘을 가른다. 순설연구개음 *kʷ가 i와 e 앞에서 그리스어 τ로 바뀌었고, o 앞에서는 π가 되어 ποῦ·πῶς·πότερος 같은 다른 계열을 이룬다. 동계어로 라틴어 quis·quid, 히타이트어 kuiš, 산스크리트어 kím(중성)이 같은 의문·부정 어근의 대응형이다. 게르만어에서는 그림 법칙으로 *kʷ가 *hw가 되어 영어 who·what·which의 어두가 생겼다. 현대 그리스어 τι(무엇)와 τίποτα(아무것도)에 이 계열이 남아 있다. 이 재구는 Beekes(EDG)와 Chantraine(DELG)에서 확인할 수 있다."
    },
@@ -44190,7 +44190,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "거처의 (마련),",
     "gloss_en": "dwelling",
-    "syntax": "[XP [HEAD δὴ] [DP οἰκήσεως]] δὴ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "",
     "etymology": "οἴκησις는 οἰκέω('살다')의 '사는 곳'이다. οἶκος, 영어 ecology와 같은 뿌리다."
    },
@@ -48987,7 +48987,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "수입품들이",
     "gloss_en": "imported",
-    "syntax": "[XP [HEAD μὴ] [DP ἐπεισαγωγίμων]] μὴ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "",
     "etymology": "ἐπεισαγώγιμος는 ἐπί, εἰς, ἄγω의 '밖에서 들여오는'이다."
    },
@@ -49968,7 +49968,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "심부름꾼들이",
     "gloss_en": "servant, messenger",
-    "syntax": "[XP [HEAD δὴ] [DP διακόνων]] δὴ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "",
     "etymology": "διάκονος는 '시중드는 이'다. 영어 deacon이 여기서 왔다."
    },
@@ -58815,7 +58815,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "parse": "pl.gen.",
     "gloss_kr": "다른 것들의,",
     "gloss_en": "other",
-    "syntax": "[XP [HEAD τε] [DP ἄλλων]] τε에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "다음 줄에 이어진다.",
     "etymology": "PIE 재구형 *al-yo-('다른', e급 어근 *al-)에서 유래하였으며, 어중 자음군 *-ly-의 구구조적 이화 및 이중자음화(gemination)를 거쳐 그리스어 ἄλλος가 되었다. 라틴어 alius('다른'), 라틴어 alter('둘 중 다른 하나'), 고대 영어 elles(현대 영어 else), 고대 아일랜드어 aile 등과 완벽한 동계어 관계를 둔다. Frisk(GEW)와 Chantraine(DELG)은 이 형용사가 타자와의 대립 및 잔여 집단을 지칭하는 Indo-European 어휘층의 공통 형태라고 명시한다. 현대 그리스어 άλλο(allo, '다른 것') 및 현대 영어의 차용어(예: allergy-알레르기, allopathy)에 그 어원이 풍부하게 보존되어 있다."
    }
@@ -69612,7 +69612,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "천성의.",
     "gloss_en": "nature",
-    "syntax": "[XP [HEAD καὶ] [DP φύσεως]] καὶ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "",
     "etymology": "φύσις는 PIE *bʰew-('자라다, 되다')에서 왔다. 영어 physics, be와 같은 뿌리다(Beekes, EDG)."
    },

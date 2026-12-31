@@ -57630,7 +57630,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "시력을",
     "gloss_en": "sight",
-    "syntax": "[XP [HEAD καὶ] [DP ὄψεως]] καὶ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "눈이 필요로 하는 것이다.",
     "etymology": "ὄψις는 PIE *h₃ekʷ-('보다')에서 왔다(Beekes, EDG). 라틴어 oculus, 영어 optic, eye와 같은 뿌리다."
    },
@@ -57663,7 +57663,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "청력을(처럼),",
     "gloss_en": "hearing",
-    "syntax": "[XP [HEAD καὶ] [DP ἀκοῆς]] καὶ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "듣는 능력을 둘째 예로 든다.",
     "etymology": "ἀκοή는 ἀκούω('듣다')의 명사다. 영어 acoustic이 여기서 나왔다(Beekes, EDG)."
    },
@@ -59752,7 +59752,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.m. compar.",
     "gloss_kr": "더 약한 자의",
     "gloss_en": "weaker, inferior",
-    "syntax": "[XP [HEAD τε] [DP ἥττονός]] τε에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "다음 행의 '이익'에 이어진다.",
     "etymology": "ἥσσων(ἥττων)은 ἧκα('부드럽게, 조금')의 비교급에서 온 '더 못한, 약한'이다(Beekes, EDG)."
    },
@@ -59786,7 +59786,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "pres.ptc.mid. sg.gen.m.",
     "gloss_kr": "다스림받는 자의,",
     "gloss_en": "to begin, rule",
-    "syntax": "[XP [HEAD καὶ] [DP ἀρχομένου]] καὶ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "대상은 약자 쪽이다.",
     "etymology": "ἄρχω의 인도유럽 어원은 확정되지 않았다(Beekes, EDG). 영어 archon, monarch가 여기서 나왔다."
    }
@@ -71799,7 +71799,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "pres.ptc.mid. sg.dat.m.",
     "gloss_kr": "다스림받는",
     "gloss_en": "to begin, rule",
-    "syntax": "[XP [HEAD τε] [DP ἀρχομένῳ]] τε에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "다스림의 대상을 말한다.",
     "etymology": "ἄρχω의 인도유럽 어원은 확정되지 않았다(Beekes, EDG). 영어 archon, monarch가 여기서 나왔다."
    },
@@ -77524,7 +77524,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "명예 (때문에도).",
     "gloss_en": "honor, worth, portion",
-    "syntax": "[XP [HEAD οὔτε] [DP τιμῆς]] οὔτε에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "명예도 동기가 아니다.",
     "etymology": "τιμή는 τίνω('값을 치르다')와 같은 PIE *kʷey-에서 왔다(Beekes, EDG). 인명 Timothy가 여기서 나왔다."
    },
@@ -85226,7 +85226,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "행위보다는?\"",
     "gloss_en": "action",
-    "syntax": "[XP [HEAD οὐδὲ] [DP πράξεως]] οὐδὲ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "비교의 대상이 행위로 바뀐다.",
     "etymology": "πρᾶξις는 πράσσω('하다')의 명사다(Beekes, EDG). 영어 praxis가 여기서 나왔다."
    },
@@ -85259,7 +85259,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.f.",
     "gloss_kr": "정의로운 것보다,\"",
     "gloss_en": "just",
-    "syntax": "[XP [HEAD ἔφη] [DP δικαίας]] ἔφη에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "같은 답을 되풀이한다.",
     "etymology": "δίκαιος는 δίκη의 '의로운'이다. 라틴 dico와 동계다(Beekes, EDG)."
    },
@@ -85706,7 +85706,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "정의로운 사람의",
     "gloss_en": "just",
-    "syntax": "[XP [HEAD μὴ] [DP δικαίου]] μὴ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "견줌의 상대다.",
     "etymology": "δίκαιος는 δίκη의 '의로운'이다. 라틴 dico와 동계다(Beekes, EDG)."
    },
@@ -85830,7 +85830,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "불의한 사람?\"",
     "gloss_en": "unjust",
-    "syntax": "[XP [HEAD ἀλλʼ] [DP ἀδίκου]] ἀλλʼ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "상대가 바뀐다.",
     "etymology": "ἄδικος는 부정의 ἀ-와 δίκη('정의')의 합성이다. δίκη는 PIE *deyḱ-('가리키다')에서 왔다(Beekes, EDG). 라틴어 dicere와 뿌리가 같다."
    },
@@ -88452,7 +88452,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "의술을 아는 자보다는",
     "gloss_en": "medical",
-    "syntax": "[XP [HEAD δέ] [DP ἰατρικοῦ]] δέ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "전문가가 아닌 사람이다.",
     "etymology": "ἰατρικός는 ἰατρός('의사')에서 왔다. ἰάομαι('고치다')의 어원은 확정되지 않았다(Beekes, EDG). 영어 pediatric이 여기서 왔다."
    },
@@ -89054,7 +89054,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "지식 있는 자보다",
     "gloss_en": "knowing, expert",
-    "syntax": "[XP [HEAD μὲν] [DP ἐπιστήμονος]] μὲν에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "견줌의 상대다.",
     "etymology": "ἐπιστήμων은 ἐπίσταμαι('알다')의 형용사다(Beekes, EDG). 영어 epistemic이 여기서 나왔다."
    }
@@ -89562,7 +89562,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "닮은 자보다도",
     "gloss_en": "like",
-    "syntax": "[XP [HEAD καὶ] [DP ὁμοίου]] καὶ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "닮은 상대까지 넘어서려 한다.",
     "etymology": "ὅμοιος는 ὁμός('같은')에서 왔다. PIE *sem-('하나, 같은')에서 왔다(Beekes, EDG). 영어 homo-, homeopathy가 여기서 나왔다."
    },
@@ -99151,7 +99151,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "pl.gen.m.",
     "gloss_kr": "불의한 자들,",
     "gloss_en": "unjust",
-    "syntax": "[XP [HEAD καὶ] [DP ἀδίκων]] καὶ에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "비교의 상대다.",
     "etymology": "ἄδικος는 부정의 ἀ-와 δίκη('정의')의 합성이다. δίκη는 PIE *deyḱ-('가리키다')에서 왔다(Beekes, EDG). 라틴어 dicere와 뿌리가 같다."
    },
@@ -105963,7 +105963,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic1'] = [
     "parse": "sg.gen.m.",
     "gloss_kr": "논의가,",
     "gloss_en": "of the account",
-    "syntax": "[XP [HEAD ὅτι] [DP λόγου]] ὅτι에 걸리는 속격이다.",
+    "syntax": "문장 안의 다른 말에 걸리는 속격이다.",
     "background": "끼어든 논의다.",
     "etymology": "λόγος는 λέγω의 '말, 이야기'다. logic이 여기서 온다(Beekes, EDG)."
    },
