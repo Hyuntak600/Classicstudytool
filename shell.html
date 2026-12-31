@@ -22056,8 +22056,13 @@ function merged(localV, serverV, v) {
         if (me.store && me.store.maxBytes) {
           var sz = function (n) { return n < 1048576 ? Math.max(n > 0 ? 1 : 0, Math.round(n / 1024)) + ' KB' : (Math.round(n / 104857.6) / 10) + ' MB'; };
           var us = sec('내 저장 공간'); us.id = 'sjStoreSec';
-          var uv = el('p', 'sj-ac-val sm'); uv.textContent = sz(me.store.bytes) + ' / ' + sz(me.store.maxBytes); us.appendChild(uv);
-          var um = el('div', 'sj-store-bar'); um.setAttribute('aria-hidden', 'true'); var uf = el('i'); uf.style.width = Math.min(100, Math.max(me.store.bytes > 0 ? 1 : 0, me.store.bytes / me.store.maxBytes * 100)) + '%'; um.appendChild(uf); us.appendChild(um);
+          var uv = el('p', 'sj-ac-val sm'); uv.textContent = sz(me.store.bytes) + ' / ' + sz(me.store.maxBytes);
+          // 원 그래프(2026-12-31 운영자): 위 '백업' 칸의 원과 같은 모양
+          var pc = Math.min(100, me.store.bytes / me.store.maxBytes * 100), C = 2 * Math.PI * 52, dash = (me.store.bytes > 0 ? Math.max(2, pc) : 0) / 100 * C;
+          var um = el('div', 'st-ring sj-store-ring'); um.setAttribute('aria-hidden', 'true');
+          um.innerHTML = '<svg viewBox="0 0 132 132"><circle class="st-ring-bg" cx="66" cy="66" r="52"/><circle class="st-ring-arc" cx="66" cy="66" r="52" stroke-dasharray="' + dash.toFixed(1) + ' ' + C.toFixed(1) + '"/></svg><div class="st-ring-c"><span></span></div>';
+          um.querySelector('span').textContent = me.store.bytes > 0 && pc < 1 ? '<1%' : Math.round(pc) + '%';
+          var ur = el('div', 'sj-store-row'); ur.appendChild(um); ur.appendChild(uv); us.appendChild(ur);
           us.appendChild(el('p', 'sj-ac-note', '메모·내 번역·단어장·복습 기록이 이 계정에 보관돼요.'));
           // 크기 감각(운영자 2026-12-30): 한글 성경 한 권을 글자만 4MB 쯤으로 어림
           if (me.store.maxBytes === 52428800) us.appendChild(el('p', 'sj-ac-note', '50MB면 글자로 성경 12권 반 분량이에요. 다 채우신다면 중세 수도원의 필경사가 되셔도 되겠어요.'));
@@ -23429,13 +23434,13 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
 .st-ring-info .st-list li{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:12px;color:#A8A299;border-bottom:1px solid rgba(255,255,255,.06)}
 .st-ring-info .st-list li:last-child{border-bottom:0}
 .st-ring-info .st-list li:nth-child(n+4),.st-ring-info .st-list li.st-top,.st-ring-info .st-list li.st-idb{display:none}
-/* 단어장 상단 베젤 안의 Anki 내보내기 버튼 */
-#view-vocab .sj-anki-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 34px 14px;background:#1b1a18;border-top:1px solid rgba(255,255,255,.08)}
+/* 단어장 맨 아래 먹색 띠의 Anki 내보내기 버튼(2026-12-31 운영자: 아래로) */
+#view-vocab .sj-anki-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;padding:12px 34px;background:#1b1a18;border-radius:6px}
 #view-vocab .sj-anki-bar .sj-anki{display:inline-flex;align-items:center;gap:6px;margin:0}
 #view-vocab .sj-anki-bar .vocab-backup-btn{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#EDE9E2;font-size:12px;padding:5px 11px;border-radius:5px}
 #view-vocab .sj-anki-bar .vocab-backup-btn:hover{background:rgba(255,255,255,.14);color:#fff}
 #view-vocab .sj-anki-bar .sj-st{color:#A8A299;margin:0 0 0 6px;font-size:12px}
-@media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px;padding:14px}.st-ring{margin:0 auto;width:88px;height:88px}.st-ring .st-ring-c{font-size:21px}#view-vocab .sj-anki-bar{padding:10px 18px 14px}}
+@media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px;padding:14px}.st-ring{margin:0 auto;width:88px;height:88px}.st-ring .st-ring-c{font-size:21px}#view-vocab .sj-anki-bar{padding:12px 18px}}
 </style>
 <script id="sj-vocab10-js">
 /* 백업 · 저장 공간(#vhMore)을 내 계정 화면(#view-account) 안에 먹색 원그래프 카드로 배치하고, Anki 내보내기는 단어장 베젤로 옮긴다(2026-12-26) */
@@ -23449,9 +23454,8 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
     var bar = vv.querySelector('.sj-anki-bar');
     if (!bar) {
       bar = document.createElement('div'); bar.className = 'sj-anki-bar';
-      var run = vv.querySelector('.v3-run');
-      if (run) run.insertAdjacentElement('afterend', bar);
-      else vv.insertBefore(bar, vv.firstChild);
+      vv.appendChild(bar);   // 단어장 맨 아래(2026-12-31 운영자). 화면이 나중에 다시 그려져도 맨 아래에 둔다
+      if (typeof MutationObserver === 'function') new MutationObserver(function () { if (vv.lastElementChild !== bar) vv.appendChild(bar); }).observe(vv, { childList: true });
     }
     if (anki.parentNode !== bar) bar.appendChild(anki);
   }
@@ -27139,30 +27143,31 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
 #vocabFlashModalOverlay #fcBody.fc4>.fc4-meta{order:3;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:0!important;margin-bottom:18px!important}
 #vocabFlashModalOverlay #fcBody.fc4 #fcRef{order:1!important;white-space:nowrap;margin:0!important;padding:0!important}
 #vocabFlashModalOverlay #fcBody.fc4 .fc4-ctx{order:2;min-height:32px;margin-left:auto;padding:0;border:0;background:none;color:var(--text-sub);font:13px var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-#vocabFlashModalOverlay #fcBody.fc4 .fc4-box{position:relative;box-sizing:border-box;display:flex!important;align-items:center;width:auto!important;max-width:none!important;min-height:56px;padding:4px 0;border:1px solid var(--border);border-radius:8px;background:var(--card-bg)}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-box{position:relative;box-sizing:border-box;display:flex!important;align-items:center;width:auto!important;max-width:none!important;min-height:44px;padding:0;border:1px solid var(--border);border-radius:8px;background:var(--card-bg)}
 #vocabFlashModalOverlay #fcBody.fc4 #fcKbd{order:4;margin-top:8px!important;margin-bottom:22px!important;transition:border-color .2s,background-color .2s,box-shadow .2s}
 #vocabFlashModalOverlay #fcBody.fc4>.fc4-ans{order:5;margin-top:0!important;margin-bottom:16px!important}
 #vocabFlashModalOverlay #fcBody.fc4 .fc4-lg{position:absolute;left:8px;top:0;transform:translateY(-50%);display:inline-flex;align-items:center;gap:4px;order:0;margin:0!important;padding:0 6px!important;background:var(--card-bg);color:var(--text-sub);font:600 12px/1.4 var(--sans)!important;white-space:nowrap;z-index:2}
 #vocabFlashModalOverlay #fcBody.fc4 .sj-tl{position:static;display:inline-flex;align-items:center;margin-left:0}
 /* 먹색 띠는 머리줄 높이만큼만(예전 72px 띠가 머리줄 밑으로 비어져 나와 두꺼워 보였다) */
-#vocabFlashModalOverlay .vocab-flash-modal-card::before{height:64px}
-#vocabFlashModalOverlay .vocab-flash-modal-close{top:12px!important;right:12px!important}
-#vocabFlashModalOverlay #fcBody.fc4 .fc-top{position:relative;overflow:hidden;box-sizing:border-box;height:64px;padding:0 60px 0 24px!important;gap:12px;background:#1b1a18!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card{border-radius:14px!important}
+#vocabFlashModalOverlay .vocab-flash-modal-card::before{height:52px;border-radius:14px 14px 0 0}
+#vocabFlashModalOverlay .vocab-flash-modal-close{top:6px!important;right:8px!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc-top{position:relative;overflow:hidden;box-sizing:border-box;height:52px;padding:0 60px 0 24px!important;gap:12px;background:#1b1a18!important;border-radius:14px 14px 0 0!important}
 #vocabFlashModalOverlay #fcBody.fc4 .fc-top::after{content:"";position:absolute;right:0;top:0;width:30%;height:100%;pointer-events:none;background:rgba(255,255,255,.035);clip-path:polygon(100% 0,100% 100%,0 0)}
 #vocabFlashModalOverlay #fcBody.fc4 .fc-top>span[aria-hidden]{display:none}
-#vocabFlashModalOverlay #fcBody.fc4 .fc-prog{white-space:nowrap;color:#EDE9E2!important;font:500 24px var(--serif)!important;letter-spacing:.03em}
-#vocabFlashModalOverlay #fcBody.fc4 .fc-dir{position:relative;z-index:1;flex:none!important;width:auto!important;margin-left:auto!important;height:auto!important;padding:8px 0!important;border:0!important;border-radius:0!important;background:none!important;color:#EDE9E2!important;font:500 17px var(--serif)!important;letter-spacing:.02em;text-decoration:none!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc-prog{white-space:nowrap;color:#EDE9E2!important;font:500 19px var(--serif)!important;letter-spacing:.03em}
+#vocabFlashModalOverlay #fcBody.fc4 .fc-dir{position:relative;z-index:1;flex:none!important;width:auto!important;margin-left:auto!important;height:auto!important;padding:8px 0!important;border:0!important;border-radius:0!important;background:none!important;color:#EDE9E2!important;font:500 15px var(--serif)!important;letter-spacing:.02em;text-decoration:none!important}
 #vocabFlashModalOverlay #fcBody.fc4 .vqz-prog{display:none!important}
 #vocabFlashModalOverlay #fcBody.fc4 .sj-tl[hidden]{display:none}
 #vocabFlashModalOverlay #fcBody.fc4 .sj-tl-ic{height:18px}
 #vocabFlashModalOverlay #fcBody.fc4 .sj-tl-tip{left:0;right:auto;top:14px;transform:none;width:min(300px,78vw);box-sizing:border-box;font-weight:400}
 #vocabFlashModalOverlay #fcBody.fc4 #fcKbd .fc4-lg{z-index:6}
-#vocabFlashModalOverlay #fcBody.fc4 #fcKbd .fc-in{flex:1;width:100%;height:46px!important;padding:0 34px 0 14px!important;border:0!important;border-radius:8px!important;background:transparent!important;box-shadow:none!important;color:var(--text-main)!important;font-size:18px!important;text-align:left!important}
+#vocabFlashModalOverlay #fcBody.fc4 #fcKbd .fc-in{flex:1;width:100%;height:42px!important;padding:0 34px 0 14px!important;border:0!important;border-radius:8px!important;background:transparent!important;box-shadow:none!important;color:var(--text-main)!important;font-size:18px!important;text-align:left!important}
 #vocabFlashModalOverlay #fcBody.fc4 #fcKbd .fc-in::placeholder{font:13px var(--sans)!important}
-#vocabFlashModalOverlay #fcBody.fc4 .fc4-reveal{flex:1;min-height:46px;padding:0 14px;border:0;background:none;color:var(--text-sub);font:13px var(--sans);text-align:left;cursor:pointer}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-reveal{flex:1;min-height:42px;padding:0 14px;border:0;background:none;color:var(--text-sub);font:13px var(--sans);text-align:left;cursor:pointer}
 #vocabFlashModalOverlay #fcBody.fc4 .fc4-reveal[hidden]{display:none}
-#vocabFlashModalOverlay #fcBody.fc4 .fc4-ans .fc-res{flex:1;min-width:0;margin:0!important;padding:6px 14px!important}
-#vocabFlashModalOverlay #fcBody.fc4 .fc4-ans .fc-res .fc-a{margin:0!important;font-size:20px!important;line-height:1.45!important;overflow-wrap:anywhere}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ans .fc-res{flex:1;min-width:0;margin:0!important;padding:7px 14px 5px!important}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ans .fc-res .fc-a{margin:0!important;font-size:18px!important;line-height:1.6!important;overflow-wrap:anywhere}
 #vocabFlashModalOverlay #fcBody.fc4 #fcKbd::after{position:absolute;right:14px;top:50%;transform:translateY(-50%);font:700 17px var(--sans);pointer-events:none}
 #vocabFlashModalOverlay #fcBody.fc4.vqz-ok #fcKbd::after{content:"✓";color:#2F7D4B}
 #vocabFlashModalOverlay #fcBody.fc4.vqz-part #fcKbd::after{content:"~";color:#9A6A12}
@@ -27309,6 +27314,8 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
   #view-account #sjAcctSync .sj-ac-sec:not([hidden]){padding:8px 0}
   #view-account :is(#sjAcctStore #vhMore .vocab-backup-btn,#sjAcctSync .sj-ac-act){min-height:44px}
 }
+/* 제목은 하얗고 굵게, 무엇이 무엇인지 바로 보이게(2026-12-31 운영자) */
+#view-account :is(#sjAcct,#sjAcctStore,#sjAcctMe,#sjAcctSync) :is(h3,.sj-ac-lbl,.sj-plan-n){color:#fff;font-weight:700;font-size:16px}
 </style>
 <script id="sj-acct-slab-js">
 /* 내 계정 배치. draw() 가 만든 칸을 옮겨 담기만 하고 로그인·결제 동작은 건드리지 않는다.
@@ -27498,8 +27505,9 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 #sjNickGate :focus-visible{outline:2px solid #EDE9E2!important;outline-offset:3px}
 </style>
 <style id="sj-tour-css">
-#sjStoreSec .sj-store-bar{height:6px;margin:8px 0 10px;border-radius:3px;background:var(--border-soft,#efe9d8);overflow:hidden}
-#sjStoreSec .sj-store-bar i{display:block;height:100%;background:var(--text-main,#2b2119)}
+#sjStoreSec .sj-store-row{display:flex;align-items:center;gap:16px;margin:4px 0 10px}
+#view-account #sjStoreSec .st-ring{width:56px;height:56px;margin:0}
+#view-account #sjStoreSec .st-ring .st-ring-c{font-size:14px}
 /* 내 계정 검은 판은 동기화 구획을 가로 한 줄로 배치한다. 저장 공간 칸만 세로로 쌓는다 */
 #view-account #sjAcctSync #sjStoreSec:not([hidden]){display:block;margin:4px -12px;padding:12px}
 #view-account #sjAcctSync #sjStoreSec .sj-ac-lbl{width:auto;margin:0 0 6px}
@@ -27818,23 +27826,16 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 </script>
 
 <style id="sj-ux-flow-css">
-/* 2026-12-26: ① 서재 상단 '이어서 읽기' 바 ② 권 하단 '다음 권 / 이 권 단어 복습' 연결 바 */
-#sjResumeBar{display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:780px;margin:0 auto 18px;padding:13px 18px;border:1px solid var(--border);border-radius:10px;background:var(--card-bg);color:var(--text-main);cursor:pointer;text-align:left;width:100%;font-family:var(--sans);transition:border-color .2s ease,transform .15s ease,box-shadow .2s ease}
-#sjResumeBar[hidden]{display:none}
-#sjResumeBar:hover{border-color:var(--accent);box-shadow:var(--shadow-sm)}
-#sjResumeBar .sjr-left{display:flex;align-items:baseline;gap:10px;min-width:0;flex-wrap:wrap}
-#sjResumeBar .sjr-tag{font-size:12px;font-weight:600;color:var(--accent-dark);letter-spacing:.02em;flex:none}
-#sjResumeBar .sjr-title{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--text-main);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#sjResumeBar .sjr-meta{font-size:12px;color:var(--text-sub);flex:none}
-#sjResumeBar .sjr-arr{font-size:16px;color:var(--text-sub);flex:none;transition:transform .2s ease,color .2s ease}
-#sjResumeBar:hover .sjr-arr{transform:translateX(3px);color:var(--accent-dark)}
+/* 2026-12-26: 권 하단 '다음 권 / 이 권 단어 복습' 연결 바. 서재 상단 '이어서 읽기' 바는 뺐다(2026-12-31 운영자) */
+/* 서재 첫 화면 아래에 꼬리말 줄과 빈 띠가 걸쳐 보이지 않게, 서재는 화면 높이를 채우고 꼬리말은 그 아래에서 시작한다(2026-12-31 운영자) */
+html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:100vh;min-height:100dvh}
 .sj-end-flow{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px auto 14px;max-width:680px}
 .sj-end-flow[hidden]{display:none}
 .sj-end-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border:1px solid var(--border);border-radius:999px;background:var(--card-bg);color:var(--text-main);font:500 13.5px var(--sans);cursor:pointer;transition:border-color .2s ease,background-color .2s ease,color .2s ease}
 .sj-end-btn:hover{border-color:var(--accent);color:var(--accent-dark)}
 .sj-end-btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .sj-end-btn.primary:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
-@media(max-width:560px){#sjResumeBar{padding:11px 14px;margin-bottom:14px}#sjResumeBar .sjr-title{font-size:15.5px}.sj-end-flow{flex-direction:column;align-items:stretch}.sj-end-btn{justify-content:center}}
+@media(max-width:560px){.sj-end-flow{flex-direction:column;align-items:stretch}.sj-end-btn{justify-content:center}}
 </style>
 <script id="sj-ux-flow-js">
 (function () {
@@ -27851,32 +27852,6 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
     same.sort(function (a, b) { return (+a.book || 0) - (+b.book || 0); });
     for (var i = 0; i < same.length - 1; i++) if (same[i].viewId === ch.viewId) return same[i + 1];
     return null;
-  }
-  function renderResume() {
-    var hub = document.getElementById('view-hub'); if (!hub) return;
-    var shelf = hub.querySelector('.bookshelf'); if (!shelf) return;
-    var bar = document.getElementById('sjResumeBar');
-    if (!bar) {
-      bar = document.createElement('button'); bar.type = 'button'; bar.id = 'sjResumeBar'; bar.hidden = true;
-      bar.innerHTML = '<span class="sjr-left"><span class="sjr-tag"></span><span class="sjr-title"></span><span class="sjr-meta"></span></span><span class="sjr-arr" aria-hidden="true">→</span>';
-      shelf.parentNode.insertBefore(bar, shelf);
-    }
-    var rp = {}; try { rp = JSON.parse(localStorage.getItem('readPos') || '{}') || {}; } catch (e) {}
-    var bestId = '', bestT = -1, bestObj = null;
-    Object.keys(rp).forEach(function (vid) {
-      var o = rp[vid]; if (!o || typeof o !== 'object') return;
-      var t = Number(o.t) || 0;
-      if (t >= bestT && findChapter(vid)) { bestT = t; bestId = vid; bestObj = o; }
-    });
-    if (!bestId) { bar.hidden = true; return; }
-    var ch = findChapter(bestId);
-    var wName = (typeof vocabWorkName === 'function') ? vocabWorkName(ch.workKey) : ch.workKey;
-    var cLab = (typeof vocabChapLabel === 'function') ? vocabChapLabel(ch.workKey, ch.book) : String(ch.book);
-    bar.querySelector('.sjr-tag').textContent = T('이어서 읽기');
-    bar.querySelector('.sjr-title').textContent = T(wName) + ' · ' + T(cLab);
-    bar.querySelector('.sjr-meta').textContent = (bestObj && bestObj.idx > 0) ? F('{0}행', bestObj.idx + 1) : '';
-    bar.onclick = function () { if (typeof showStudyView === 'function') showStudyView(bestId); };
-    bar.hidden = false;
   }
   function renderEndFlow(viewEl) {
     if (!viewEl || !viewEl.classList.contains('study-view')) return;
@@ -27911,8 +27886,6 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
     wrap.hidden = wrap.children.length === 0;
   }
   function syncActive() {
-    var hub = document.getElementById('view-hub');
-    if (hub && hub.classList.contains('active')) renderResume();
     var sv = document.querySelector('.study-view.active');
     if (sv) renderEndFlow(sv);
   }
