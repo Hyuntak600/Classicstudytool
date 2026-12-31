@@ -22001,12 +22001,9 @@ function merged(localV, serverV, v) {
     function draw(me, health) {
       box.innerHTML = ''; box.className = 'sj-acct-row' + (me && !me.idSet ? '' : ' sj-ac-grid');
       if (!me) {
-        box.classList.add('sj-ac-login');   // 왼쪽 안내 · 오른쪽 로그인 단추(운영자 2026-12-23, sj-login2-css)
-        var gs = el('section', 'sj-ac-sec'); gs.appendChild(el('h3', 'sj-ac-lbl', '로그인하면')); box.appendChild(gs);
-        var ul = el('ul', 'sj-ac-list'); gs.appendChild(ul);
-        ['메모·내 번역·단어장·읽던 위치가 PC·태블릿·폰에서 이어져요.', '처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.', '이메일이나 이름은 받지 않아요. 로그인 업체의 고유 번호 하나만 써요.', '로그인하지 않아도 앱은 그대로 쓸 수 있고, 자료는 이 기기에 남아요.'].forEach(function (t) { ul.appendChild(el('li', '', t)); });
+        box.classList.add('sj-ac-login');   // 로그인 단추 먼저, 설명은 아래에 짧게(2026-12-31 운영자)
         var prov = (health && health.login) || [];
-        var gl = el('section', 'sj-ac-sec'); gl.appendChild(el('h3', 'sj-ac-lbl', '로그인')); box.appendChild(gl);
+        var gl = el('section', 'sj-ac-sec sj-login1'); box.appendChild(gl);
         var inApp = !window.SJ_appLogin && IN_APP.test(navigator.userAgent || '');
         if (prov.indexOf('google') >= 0 && inApp) outsideStep(gl);
         else if (prov.indexOf('google') >= 0) gl.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
@@ -22014,6 +22011,9 @@ function merged(localV, serverV, v) {
         var FB_BTN = false;
         if (FB_BTN && prov.indexOf('facebook') >= 0) gl.appendChild(btn('Facebook으로 로그인', function () { consent('facebook'); }, true));
         if (!prov.length) gl.appendChild(el('p', 'sj-ac-note', '로그인 서버에 연결하지 못했어요. 잠시 뒤 다시 열어 주세요.'));
+        gl.appendChild(el('p', 'sj-login-lead', '메모·내 번역·단어장·읽던 위치가 PC·태블릿·폰에서 이어져요.'));
+        gl.appendChild(el('p', 'sj-login-more', '처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.'));
+        gl.appendChild(el('p', 'sj-login-fine', '이메일이나 이름은 받지 않아요. 로그인 업체의 고유 번호 하나만 써요.'));
       } else if (!me.idSet) {
         idStep(box, me);   // 아이디(닉네임)를 아직 안 정한 계정: 가입 마무리(기존 계정도 한 번)
         accountFoot(box, me);
@@ -27316,6 +27316,15 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
 }
 /* 제목은 하얗고 굵게, 무엇이 무엇인지 바로 보이게(2026-12-31 운영자) */
 #view-account :is(#sjAcct,#sjAcctStore,#sjAcctMe,#sjAcctSync) :is(h3,.sj-ac-lbl,.sj-plan-n){color:#fff;font-weight:700;font-size:16px}
+/* 로그인 화면: 로그인 단추가 먼저 눈에 들어오게, 설명은 그 아래 작게(2026-12-31 운영자) */
+#view-account #sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid.sj-ac-login{grid-template-columns:minmax(0,1fr)!important}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec.sj-login1{display:flex;flex-direction:column;align-items:center;text-align:center;border:0!important;padding:28px 24px 36px!important}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn{width:100%;max-width:380px;justify-content:center;text-align:center}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn.primary{min-height:64px;margin:0 0 20px;font-size:20px;font-weight:700}
+#view-account #sjAcct .sj-login1 p{max-width:420px;margin:0 0 6px;text-wrap:pretty}
+#view-account #sjAcct .sj-login1 p.sj-login-lead{font:15px/1.6 var(--sans);color:#EDE9E2}
+#view-account #sjAcct .sj-login1 p.sj-login-more{font:13.5px/1.6 var(--sans);color:#A8A299}
+#view-account #sjAcct .sj-login1 p.sj-login-fine{margin-top:10px;font:12px/1.6 var(--sans);color:#A8A299}
 </style>
 <script id="sj-acct-slab-js">
 /* 내 계정 배치. draw() 가 만든 칸을 옮겨 담기만 하고 로그인·결제 동작은 건드리지 않는다.
@@ -27520,13 +27529,13 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 .tg-shelf{display:flex;align-items:flex-end;gap:3px}
 .tg-book{position:relative;width:calc(var(--w) * var(--k) * 1px);height:calc(var(--h) * var(--k) * 1px);animation:trShelve .6s ease-out var(--d) both}
 .tg-book.lean{margin-left:calc(20px * var(--k))}
-.tg-in{position:relative;display:block;width:100%;height:100%;box-sizing:border-box;border:1px solid rgba(var(--c),.85);border-radius:3px 3px 1px 1px;background-color:var(--b);background-image:linear-gradient(90deg,rgba(255,255,255,.16),rgba(255,255,255,0) 38%,rgba(0,0,0,.34))}
+.tg-in{position:relative;display:block;width:100%;height:100%;box-sizing:border-box;border:1px solid rgba(var(--c),.3);border-radius:3px 3px 1px 1px;background-color:var(--b);background-image:linear-gradient(90deg,rgba(255,255,255,.07),rgba(255,255,255,0) 38%,rgba(0,0,0,.26))}
 .tg-book.lean .tg-in{transform:rotate(-9deg);transform-origin:0 100%}
-.tg-in::before{content:'';position:absolute;left:0;right:0;top:11%;height:3px;border-top:1px solid rgba(var(--c),.85);border-bottom:1px solid rgba(var(--c),.85);box-shadow:0 calc(var(--h) * var(--k) * .7px) 0 -1px rgba(var(--c),.6)}
-.tg-in::after{content:'';position:absolute;inset:-1px;border-radius:3px;box-shadow:0 0 18px rgba(var(--c),.45);animation:trFade .7s ease-in calc(var(--d) + .6s) both}
-.tg-in b{position:absolute;left:0;right:0;top:19%;text-align:center;font:600 calc(21px * var(--k))/1.3 var(--serif);color:rgb(var(--c));text-shadow:0 0 10px rgba(var(--c),.9)}
-.tg-line{display:block;width:calc(340px * var(--k));max-width:92vw;height:2px;background:#EDE9E2;box-shadow:0 0 14px 1px rgba(139,164,224,.8);animation:trDraw .5s ease-out both}
-.tg-words{display:block;margin-top:calc(36px * var(--k));text-align:center;font:700 clamp(21px,5.6vw,34px)/1.5 var(--serif);color:#EDE9E2;word-break:keep-all;overflow-wrap:anywhere;text-shadow:0 0 22px rgba(139,164,224,.85);animation:trRise .7s ease-out 1.6s both}
+.tg-in::before{content:'';position:absolute;left:0;right:0;top:11%;height:3px;border-top:1px solid rgba(var(--c),.35);border-bottom:1px solid rgba(var(--c),.35);box-shadow:0 calc(var(--h) * var(--k) * .7px) 0 -1px rgba(var(--c),.25)}
+/* 책 둘레의 빛은 뺐다(2026-12-31 운영자: 네온 같다) */
+.tg-in b{position:absolute;left:0;right:0;top:19%;text-align:center;font:600 calc(21px * var(--k))/1.3 var(--serif);color:rgba(var(--c),.78)}
+.tg-line{display:block;width:calc(340px * var(--k));max-width:92vw;height:1px;background:rgba(237,233,226,.4);animation:trDraw .5s ease-out both}
+.tg-words{display:block;margin-top:calc(36px * var(--k));text-align:center;font:700 clamp(21px,5.6vw,34px)/1.5 var(--serif);color:#EDE9E2;word-break:keep-all;overflow-wrap:anywhere;animation:trRise .7s ease-out 1.6s both}
 @media (min-width:700px){#sjGreet{--k:1.55}}
 @media (max-width:359px){#sjGreet{--k:1}}
 .tr-hole,.tr-ring{position:fixed;z-index:8000;box-sizing:border-box;pointer-events:none;border:2px solid rgb(139,164,224);border-radius:8px}
