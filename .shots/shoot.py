@@ -104,6 +104,7 @@ def scenes(br, url, tag):
             report['errors'].append(tag + str(w) + traceback.format_exc()[-500:])
     return r
 
+HOVER = {}
 def tour(br, w):
     frames = []
     c, p = open_page(br, NOW + '&tour=1', w, seeded=False)
@@ -137,7 +138,8 @@ def tour(br, w):
             if p.locator('.tr-box .tr-end', has_text='끝내기').count(): break
             n = step.split('/')[0].strip()
             btn = p.locator('.tr-box button:not(.tr-skip)')
-            if n == '1': p.click('#langGrc > .lang-head')
+            if n == '1':
+                p.hover('#langGrc > .lang-head'); p.wait_for_timeout(800); HOVER[w] = shot(p, 'hover', w); p.click('#langGrc > .lang-head')
             elif btn.count(): btn.first.click()
             else:
                 bb = p.locator('#sjTour .tr-ring').bounding_box()
@@ -168,6 +170,15 @@ with sync_playwright() as pw:
     for w in SIZES:
         c, p = open_page(br, BEFORE + '&first=preview', w, seeded=False); fp[w] = shot(p, 'oldpreview', w); c.close()
     now = scenes(br, NOW, '')
+    for w in SIZES:
+        try:
+            c, p = open_page(br, NOW, w, seeded=False); full[w] = shot(p, 'firstfull', w, True); c.close()
+            c = br.new_context(viewport={'width': w, 'height': SIZES[w]}, locale='ko-KR', service_workers='block')
+            c.route('**/cdn.paddle.com/**', lambda r: r.fulfill(status=200, content_type='application/javascript', body=PADDLE))
+            c.route('**/api/**', route_api(True, False))
+            p = c.new_page(); p.goto('http://127.0.0.1:8001/pricing.html', wait_until='load'); p.wait_for_timeout(2000); pricing[w] = shot(p, 'pricing', w, True); c.close()
+        except Exception:
+            report['errors'].append('extra %d %s' % (w, traceback.format_exc()[-500:]))
     old = scenes(br, BEFORE, 'old')
     sheet('1-first-library', [('고친 뒤: 처음 온 사람이 보는 첫 화면 (가리는 화면 없음)', now['first']),
                               ('고치기 전: 첫 방문 시안 (?first=preview 주소에서 첫 화면을 가리던 것)', fp),
@@ -175,7 +186,7 @@ with sync_playwright() as pw:
                               ('고치기 전: 서재', old['library'])])
     sheet('2-account', [('고친 뒤: 내 계정 (검은 판 하나, 연속 공부 남김)', now['account']), ('고치기 전 (새 안내도 넣기 전): 내 계정', old['account'])])
     sheet('3-vocab', [('고친 뒤: 단어장 (학습 달력 없음, Anki 단추 원래 자리)', now['vocab']), ('고치기 전: 단어장', old['vocab']), ('main (지금 사이트): 단어장', main['vocab'])])
-    gate = {}; login = {}; consent = {}; card = {}; card2 = {}; ALL = {}
+    gate = {}; login = {}; consent = {}; card = {}; card2 = {}; ALL = {}; full = {}; pricing = {}
     for w in SIZES:
         frames = tour(br, w); ALL[w] = frames
         try:
@@ -218,6 +229,10 @@ with sync_playwright() as pw:
             rows[label].setdefault(w, f)
     order.sort(key=lambda l: int(l.split('/')[0].split()[0]))
     for i, label in enumerate(order): keep(G, 'tour%02d' % i, label, rows[label])
+    X = '새로 더한 화면'
+    keep(X, 'firstfull', '첫 화면을 끝까지 내렸을 때', full)
+    keep(X, 'hover', '첫 안내 1단계: 언어 칸에 마우스를 올렸을 때', HOVER)
+    keep(X, 'pricing', '가격 페이지', pricing)
     json.dump(idx, open(OUT + '/raw/index.json', 'w'), ensure_ascii=False)
     br.close()
 json.dump(report, open(OUT + '/report.json', 'w'), ensure_ascii=False, indent=1)
