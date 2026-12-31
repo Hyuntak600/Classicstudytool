@@ -20076,7 +20076,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     body.innerHTML = '<div class="fc-top"><span class="fc-prog" id="fcProg"></span><span aria-hidden="true">·</span><button type="button" class="fc-dir" id="fcDir"></button></div>'
       + '<div class="fc4-head" id="fcHead"><p class="fc-main" id="fcMain"></p>'
       + '<span class="fc4-ring" id="fcRing" role="img"><span id="fcArc" aria-hidden="true"></span><b id="fcScore"></b></span></div>'
-      + '<div class="fc4-meta" id="fcMeta"><span class="fc-ref" id="fcRef"></span><button type="button" class="fc4-ctx" id="fcCtx"></button></div>'
+      + '<div class="fc4-meta" id="fcMeta"><span class="fc-ref" id="fcRef"></span><button type="button" class="fc4-ctx" id="fcCtx"></button><button type="button" class="fc4-ctx fc4-snd" id="fcSnd"></button></div>'
       + '<span class="sj-pf fc-kbd fc4-box" id="fcKbd"><span class="sj-pf-l fc4-lg"><span id="fcMineL"></span></span></span>'
       + '<div class="fc4-box fc4-ans" id="fcAns"><span class="fc4-lg" id="fcAnsL"></span><button type="button" class="fc4-reveal" id="fcSkip"></button>'
       + '<div class="fc-res" id="fcRes" hidden><p class="fc-v" id="fcV"></p><p class="fc-a" id="fcA"></p><div id="fcX"></div><p class="fc-due" id="fcDue"></p></div></div>'
@@ -20085,6 +20085,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     // 정답 칸을 누르면: 쓴 것이 있으면 채점, 없으면 '모르겠어요'
     $('fcSkip').onclick = function () { var i = $('fcKbd').querySelector('.fc-in'); check(!(i && i.value.trim())); };
     $('fcCtx').onclick = function () { setCtx(!ctxOn()); paintCtx(); };
+    $('fcSnd').onclick = function () { try { localStorage.setItem('sjFcSound', soundOn() ? '0' : '1'); } catch (e) {} paintSnd(); };
     $('fcPrev').onclick = function () { go(-1); };
     $('fcFwd').onclick = function () { go(1); };
     $('fcDir').onclick = function () { var s = currentFlashSession; if (!s) return; s.direction = s.direction === 'g2k' ? 'k2g' : 'g2k'; try { localStorage.setItem('sjFcDir', s.direction); } catch (e) {} render(); };
@@ -20107,6 +20108,28 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     ring.setAttribute('aria-label', T('암기 점수') + ' ' + (n == null ? '—' : n));
     if (res && ring.animate) ring.animate(res.s === 1 ? [{ transform: 'scale(1)' }, { transform: 'scale(1.14)', offset: .4 }, { transform: 'scale(1)' }]
       : [{ transform: 'none' }, { transform: 'translateX(-5px)' }, { transform: 'translateX(4px)' }, { transform: 'translateX(-2px)' }, { transform: 'none' }], { duration: 420, easing: 'ease-out' });
+  }
+  /* 효과음(2026-12-31 운영자): 맞으면 '딩동', 틀리면 카드가 살짝 흔들린다. 소리 파일 없이 브라우저에서 만든다. 끄기는 카드의 '소리 끄기' */
+  var actx = null;
+  function soundOn() { try { return localStorage.getItem('sjFcSound') !== '0'; } catch (e) { return true; } }
+  function paintSnd() { var b = $('fcSnd'); b.textContent = T(soundOn() ? '소리 끄기' : '소리 켜기'); b.setAttribute('aria-pressed', soundOn() ? 'false' : 'true'); }
+  function dingdong() {
+    if (!soundOn()) return;
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      actx = actx || new AC(); if (actx.state === 'suspended') actx.resume();
+      [[1318.5, 0], [1046.5, 0.16]].forEach(function (n) {
+        var o = actx.createOscillator(), g = actx.createGain(), at = actx.currentTime + n[1];
+        o.type = 'sine'; o.frequency.value = n[0];
+        g.gain.setValueAtTime(0.0001, at); g.gain.exponentialRampToValueAtTime(0.16, at + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, at + 0.42);
+        o.connect(g); g.connect(actx.destination); o.start(at); o.stop(at + 0.45);
+      });
+    } catch (e) {}
+  }
+  function shake() {
+    var c = document.querySelector('#vocabFlashModalOverlay .vocab-flash-modal-card');
+    if (!c || !c.animate || (window.SJ_still && SJ_still()) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    c.animate([{ translate: '0px' }, { translate: '-8px' }, { translate: '7px' }, { translate: '-5px' }, { translate: '3px' }, { translate: '0px' }], { duration: 380, easing: 'ease-out' });
   }
   var shownAt = 0;
   function input(rtl) {
@@ -20140,7 +20163,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     $('fcDir').textContent = T(g2k ? '원어 → 뜻' : '뜻 → 원어');
     var m = $('fcMain'); m.textContent = g2k ? item.g : glossFullText(item); m.classList.toggle('m', !g2k); m.dir = g2k && rtl ? 'rtl' : 'auto';
     $('fcRef').textContent = fmtRef(item.ref, s.workKey, s.book);
-    $('fcMineL').textContent = T('내 답'); $('fcAnsL').textContent = T('정답'); paintCtx(); shownAt = Date.now();
+    $('fcMineL').textContent = T('내 답'); $('fcAnsL').textContent = T('정답'); paintCtx(); paintSnd(); shownAt = Date.now();
     var inp = input(!g2k && rtl); inp.placeholder = T(g2k ? '뜻 입력' : '원어 입력'); inp.setAttribute('aria-label', inp.placeholder);
     inp.lang = g2k ? (window.UI_LANG || 'ko') : ({ grc: 'grc', la: 'la', hbo: 'he', lzh: 'zh-Hant', es: 'es', pt: 'pt' }[lang] || lang);   // 휴대폰 자판·맞춤법이 그 언어로 잡히게
     fields[0] = inp;
@@ -20189,6 +20212,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     (s.graded = s.graded || {})[s.index] = r;
     show(r, item, s);
     paintRing(item, s, r);
+    if (r.s === 1) dingdong(); else if (!r.s && !skip) shake();   // '거의 맞음'과 '정답 보기'는 조용히
     $('fcProg').textContent = (s.index + 1) + ' / ' + s.list.length;
     if (r.s === 1) autoT = setTimeout(next, 1400);   // 맞으면 빛과 그래프를 보여 주고 넘어간다
   }
@@ -21989,6 +22013,7 @@ function merged(localV, serverV, v) {
       dlg.close = function () {};   // 모달이 아니라서 결제 창을 열 때 닫을 것이 없다(Paddle 창은 이 화면 위에 뜬다)
       Object.defineProperty(dlg, 'open', { get: function () { var v = document.getElementById('view-account'); return !!(v && v.classList.contains('active')); } });
     }
+    if (window.SJ_acctTab) SJ_acctTab(1);
     render(true);
     if (typeof showView === 'function') showView('view-account');
   }
@@ -22005,15 +22030,16 @@ function merged(localV, serverV, v) {
         var prov = (health && health.login) || [];
         var gl = el('section', 'sj-ac-sec sj-login1'); box.appendChild(gl);
         var inApp = !window.SJ_appLogin && IN_APP.test(navigator.userAgent || '');
-        if (prov.indexOf('google') >= 0 && inApp) outsideStep(gl);
-        else if (prov.indexOf('google') >= 0) gl.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
+        var main = el('div', 'sj-login-main'), side = el('div', 'sj-login-side'); gl.appendChild(main); gl.appendChild(side);
+        if (prov.indexOf('google') >= 0 && inApp) outsideStep(main);
+        else if (prov.indexOf('google') >= 0) main.appendChild(btn('Google로 로그인', function () { consent('google'); }, true));
         // Facebook 로그인은 아직 연결이 안 돼 단추만 잠시 숨김(운영자 2026-12-23). 다시 켤 때는 FB_BTN 을 true 로
         var FB_BTN = false;
-        if (FB_BTN && prov.indexOf('facebook') >= 0) gl.appendChild(btn('Facebook으로 로그인', function () { consent('facebook'); }, true));
-        if (!prov.length) gl.appendChild(el('p', 'sj-ac-note', '로그인 서버에 연결하지 못했어요. 잠시 뒤 다시 열어 주세요.'));
-        gl.appendChild(el('p', 'sj-login-lead', '메모·내 번역·단어장·읽던 위치가 PC·태블릿·폰에서 이어져요.'));
-        gl.appendChild(el('p', 'sj-login-more', '처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.'));
-        gl.appendChild(el('p', 'sj-login-fine', '이메일이나 이름은 받지 않아요. 로그인 업체의 고유 번호 하나만 써요.'));
+        if (FB_BTN && prov.indexOf('facebook') >= 0) main.appendChild(btn('Facebook으로 로그인', function () { consent('facebook'); }, true));
+        if (!prov.length) main.appendChild(el('p', 'sj-ac-note', '로그인 서버에 연결하지 못했어요. 잠시 뒤 다시 열어 주세요.'));
+        side.appendChild(el('p', 'sj-login-lead', '어느 기기에서나 단어장과 메모가 이어져요.'));
+        side.appendChild(el('p', 'sj-login-more', '첫 로그인 뒤 14일은 Pro 무료, 카드는 필요 없어요.'));
+        side.appendChild(el('p', 'sj-login-fine', '이메일과 이름은 받지 않아요.'));
       } else if (!me.idSet) {
         idStep(box, me);   // 아이디(닉네임)를 아직 안 정한 계정: 가입 마무리(기존 계정도 한 번)
         accountFoot(box, me);
@@ -23434,31 +23460,28 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
 .st-ring-info .st-list li{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:12px;color:#A8A299;border-bottom:1px solid rgba(255,255,255,.06)}
 .st-ring-info .st-list li:last-child{border-bottom:0}
 .st-ring-info .st-list li:nth-child(n+4),.st-ring-info .st-list li.st-top,.st-ring-info .st-list li.st-idb{display:none}
-/* 단어장 맨 아래 먹색 띠의 Anki 내보내기 버튼(2026-12-31 운영자: 아래로) */
-#view-vocab .sj-anki-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;padding:12px 34px;background:#1b1a18;border-radius:6px}
-#view-vocab .sj-anki-bar .sj-anki{display:inline-flex;align-items:center;gap:6px;margin:0}
-#view-vocab .sj-anki-bar .vocab-backup-btn{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#EDE9E2;font-size:12px;padding:5px 11px;border-radius:5px}
-#view-vocab .sj-anki-bar .vocab-backup-btn:hover{background:rgba(255,255,255,.14);color:#fff}
-#view-vocab .sj-anki-bar .sj-st{color:#A8A299;margin:0 0 0 6px;font-size:12px}
-@media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px;padding:14px}.st-ring{margin:0 auto;width:88px;height:88px}.st-ring .st-ring-c{font-size:21px}#view-vocab .sj-anki-bar{padding:12px 18px}}
+/* Anki 내보내기 단추는 '저장한 단어 · 외움' 옆(2026-12-31 운영자) */
+#vhMore .sj-anki{display:none}
+#vFull .v12-tot{flex-wrap:wrap;align-items:center;row-gap:10px}
+#vFull .v12-tot .sj-anki{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:6px;margin:0 0 0 auto}
+#vFull .v12-tot .sj-anki .vocab-backup-btn{min-height:30px;margin:0;padding:4px 9px;border:1px solid rgba(255,255,255,.24);border-radius:4px;background:rgba(255,255,255,.07);color:#EDE9E2;font:600 11.5px var(--sans);white-space:nowrap;cursor:pointer}
+#vFull .v12-tot .sj-anki .vocab-backup-btn:hover{background:rgba(255,255,255,.16);color:#fff}
+#vFull .v12-tot .sj-anki .sj-st{flex-basis:100%;margin:0;text-align:right;color:#A8A299;font-size:12px}
+#vFull .v12-tot .sj-anki .sj-st:empty{display:none}
+@media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px;padding:14px}.st-ring{margin:0 auto;width:88px;height:88px}.st-ring .st-ring-c{font-size:21px}}
 </style>
 <script id="sj-vocab10-js">
 /* 백업 · 저장 공간(#vhMore)을 내 계정 화면(#view-account) 안에 먹색 원그래프 카드로 배치하고, Anki 내보내기는 단어장 베젤로 옮긴다(2026-12-26) */
 (function () {
   var T = function (x) { return window.SJ_t ? SJ_t(x) : x; };
+  var ankiNode = null;   // 단어장 첫 화면은 다시 그릴 때마다 비워지므로 단추를 들고 있다가 다시 넣는다
   function moveAnkiToVocab() {
     var more = document.getElementById('vhMore'), vv = document.getElementById('view-vocab');
-    if (!more || !vv) return;
-    var anki = more.querySelector('.sj-anki');
-    if (!anki) return;
-    var bar = vv.querySelector('.sj-anki-bar');
-    if (!bar) {
-      bar = document.createElement('div'); bar.className = 'sj-anki-bar';
-      vv.appendChild(bar);   // 단어장 맨 아래(2026-12-31 운영자). 화면이 나중에 다시 그려져도 맨 아래에 둔다
-      if (typeof MutationObserver === 'function') new MutationObserver(function () { if (vv.lastElementChild !== bar) vv.appendChild(bar); }).observe(vv, { childList: true });
-    }
-    if (anki.parentNode !== bar) bar.appendChild(anki);
+    ankiNode = ankiNode || (more && more.querySelector('.sj-anki'));
+    var tot = vv && vv.querySelector('#vFull .v12-tot');
+    if (ankiNode && tot && ankiNode.parentNode !== tot) tot.appendChild(ankiNode);
   }
+  window.SJ_placeAnki = moveAnkiToVocab;
   function mountInAccount() {
     var acct = document.getElementById('view-account'), more = document.getElementById('vhMore');
     if (!acct || !more) return;
@@ -23482,6 +23505,7 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
     mountInAccount();
     if (window.SJ_openAccount) SJ_openAccount();
     else if (typeof showView === 'function') showView('view-account');
+    if (window.SJ_acctTab) SJ_acctTab(2);
     setTimeout(function () {
       var el = document.getElementById('sjAcctStore');
       if (el && el.scrollIntoView) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -24136,6 +24160,7 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
       + (ov.wrong.length ? '<button type="button" class="wr">' + escHtml(T('자주 틀린 단어')) + ' ' + Math.min(ov.wrong.length, 30) + '</button>' : '') + '</div></div></div>'
       + '<div class="v12-tot"><span><b>' + ov.total + '</b>' + escHtml(T('저장한 단어')) + '</span><span><b>' + (ov.memN || 0) + '</b>' + escHtml(T('외움')) + '</span></div></div>';
     box.innerHTML = h;
+    if (window.SJ_placeAnki) SJ_placeAnki();
     centerNums(box); animRing(box, pPrev, pNow);
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { centerNums(box); });
     var btns = document.querySelectorAll('#vocabWorkList .vh2-w');
@@ -27143,6 +27168,7 @@ html.hdr-t2 .site-header-inner>.site-nav-link[onclick="openQuickSearch()"]{font-
 #vocabFlashModalOverlay #fcBody.fc4>.fc4-meta{order:3;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:0!important;margin-bottom:18px!important}
 #vocabFlashModalOverlay #fcBody.fc4 #fcRef{order:1!important;white-space:nowrap;margin:0!important;padding:0!important}
 #vocabFlashModalOverlay #fcBody.fc4 .fc4-ctx{order:2;min-height:32px;margin-left:auto;padding:0;border:0;background:none;color:var(--text-sub);font:13px var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#vocabFlashModalOverlay #fcBody.fc4 .fc4-ctx.fc4-snd{order:3;margin-left:0}
 #vocabFlashModalOverlay #fcBody.fc4 .fc4-box{position:relative;box-sizing:border-box;display:flex!important;align-items:center;width:auto!important;max-width:none!important;min-height:44px;padding:0;border:1px solid var(--border);border-radius:8px;background:var(--card-bg)}
 #vocabFlashModalOverlay #fcBody.fc4 #fcKbd{order:4;margin-top:8px!important;margin-bottom:22px!important;transition:border-color .2s,background-color .2s,box-shadow .2s}
 #vocabFlashModalOverlay #fcBody.fc4>.fc4-ans{order:5;margin-top:0!important;margin-bottom:16px!important}
@@ -27318,13 +27344,28 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
 #view-account :is(#sjAcct,#sjAcctStore,#sjAcctMe,#sjAcctSync) :is(h3,.sj-ac-lbl,.sj-plan-n){color:#fff;font-weight:700;font-size:16px}
 /* 로그인 화면: 로그인 단추가 먼저 눈에 들어오게, 설명은 그 아래 작게(2026-12-31 운영자) */
 #view-account #sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid.sj-ac-login{grid-template-columns:minmax(0,1fr)!important}
-#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec.sj-login1{display:flex;flex-direction:column;align-items:center;text-align:center;border:0!important;padding:28px 24px 36px!important}
-#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn{width:100%;max-width:380px;justify-content:center;text-align:center}
-#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn.primary{min-height:64px;margin:0 0 20px;font-size:20px;font-weight:700}
-#view-account #sjAcct .sj-login1 p{max-width:420px;margin:0 0 6px;text-wrap:pretty}
-#view-account #sjAcct .sj-login1 p.sj-login-lead{font:15px/1.6 var(--sans);color:#EDE9E2}
-#view-account #sjAcct .sj-login1 p.sj-login-more{font:13.5px/1.6 var(--sans);color:#A8A299}
-#view-account #sjAcct .sj-login1 p.sj-login-fine{margin-top:10px;font:12px/1.6 var(--sans);color:#A8A299}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec.sj-login1{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:24px;align-items:stretch;border:0!important;padding:24px 32px 32px!important;text-align:left}
+#view-account #sjAcct .sj-login-main{display:flex;flex-direction:column;justify-content:center;gap:10px;min-width:0}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn{width:100%;max-width:none;justify-content:center;text-align:center}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn.primary{min-height:176px;margin:0;font-size:24px;font-weight:700}
+#view-account #sjAcct .sj-login-side{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:0;padding-left:20px;border-left:1px solid rgba(255,255,255,.14)}
+#view-account #sjAcct .sj-login-side p{margin:0;font:12.5px/1.55 var(--sans);color:#A8A299;text-wrap:pretty}
+#view-account #sjAcct .sj-login-side p.sj-login-lead{color:#EDE9E2}
+@media(max-width:600px){#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec.sj-login1{grid-template-columns:minmax(0,1fr);gap:18px;padding:20px 20px 28px!important}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn.primary{min-height:112px;font-size:21px}
+#view-account #sjAcct .sj-login-side{padding:16px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
+/* 탭 두 개(2026-12-31 운영자) */
+#view-account #sjAcct .sj-tabs{display:flex;margin:0 32px;border-bottom:1px solid rgba(255,255,255,.18)}
+#view-account #sjAcct .sj-tabs button{flex:1;min-height:48px;margin:0 0 -1px;padding:0 8px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#A8A299;font:700 15px/1.4 var(--sans);cursor:pointer}
+#view-account #sjAcct .sj-tabs button[aria-selected="true"]{color:#fff;border-bottom-color:#fff}
+#view-account #sjAcct>#sjAcctMe{margin:0 32px;padding:22px 0 20px;border:0}
+#view-account #sjAcct.sj-acct-pg>#sjAcctMe+.sj-acct-row .sj-ac-sub{padding-top:20px!important;border-top:1px solid rgba(255,255,255,.12)!important}
+#view-account.sj-tab1 #sjAcctStore{display:none}
+#view-account.sj-tab2 #sjAcct>.sj-acct-row,#view-account.sj-tab2 #sjAcct>#sjAcctMe,#view-account.sj-tab2 #sjAcctFoot{display:none!important}
+#view-account.sj-tab2 #sjAcctStore{padding-top:8px;padding-bottom:24px;border-radius:0 0 6px 6px}
+#view-account.sj-tab2 #sjAcctStore>:first-child,#view-account.sj-tab2 #sjAcctStore>h3:first-of-type:nth-child(1){margin-top:8px;border-top:0}
+#view-account #sjAcct:has(.sj-ac-back) .sj-tabs,#view-account #sjAcct:has(.sj-ac-back)>#sjAcctMe{display:none}
+@media(max-width:560px){#view-account #sjAcct .sj-tabs,#view-account #sjAcct>#sjAcctMe{margin-left:20px;margin-right:20px}}
 </style>
 <script id="sj-acct-slab-js">
 /* 내 계정 배치. draw() 가 만든 칸을 옮겨 담기만 하고 로그인·결제 동작은 건드리지 않는다.
@@ -27359,11 +27400,32 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
     var all = Object.keys(log).filter(function (k) { return log[k] && log[k][0] > 0; }).length;
     if (all) b.appendChild(el('p', 'sj-total-days', F('지금까지 공부한 날 {0}일', all)));
   }
+  // 탭 두 개(2026-12-31 운영자): ① 내 정보(위) · 구독 상태(아래) ② 저장 공간 · 동기화 · 백업. 로그인 전에는 탭이 없다
+  var tab = 1;
+  function paint(view) {
+    var bs = view.querySelectorAll('.sj-tabs button'), has = bs.length > 0;
+    view.classList.toggle('sj-tab1', has && tab === 1); view.classList.toggle('sj-tab2', has && tab === 2);
+    [].forEach.call(bs, function (b) { var on = +b.getAttribute('data-tab') === tab; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; });
+  }
+  window.SJ_acctTab = function (n) { tab = n; var view = document.getElementById('view-account'); if (view) paint(view); };
+  function tabBar(view) {
+    var bar = el('div', 'sj-tabs'); bar.setAttribute('role', 'tablist');
+    [[1, '내 정보'], [2, '저장 공간']].forEach(function (t) {
+      var b = el('button', '', T(t[1])); b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('data-tab', t[0]);
+      b.onclick = function () { window.SJ_acctTab(t[0]); };
+      b.onkeydown = function (e) { if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return; e.preventDefault(); window.SJ_acctTab(3 - t[0]); var o = bar.querySelector('[data-tab="' + (3 - t[0]) + '"]'); if (o) o.focus(); };
+      bar.appendChild(b);
+    });
+    return bar;
+  }
   window.SJ_acctLayout = function (dlg, box, me) {
     var view = document.getElementById('view-account'), store = document.getElementById('sjAcctStore');
     if (!view || !store) return;
     var ready = !!(me && me.idSet), sync = put('sjAcctSync', store), foot = document.getElementById('sjAcctFoot');
     sync.textContent = ''; if (foot) foot.remove();
+    var oldStore = store.querySelector(':scope > #sjStoreSec'); if (oldStore) oldStore.remove();
+    var oldBar = dlg.querySelector('.sj-tabs'); if (oldBar) oldBar.remove();
+    view.classList.remove('sj-tab1', 'sj-tab2');
     info(store, ready ? me : null);
     var hint = document.getElementById('backupHint');
     if (hint) hint.textContent = T(!ready ? '단어장·시험 기록·메모·내 번역이 전부 이 브라우저에만 저장됩니다. 기기를 바꾸거나 캐시를 지우기 전에 내보내기로 백업해두세요.' : me.canPush ? '자료는 계정에 저장돼요. 파일로도 받아 둘 수 있어요.' : '새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.');
@@ -27378,6 +27440,15 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
     }
     var f = box.querySelector('.sj-ac-foot');
     if (f) { foot = el('div'); foot.id = 'sjAcctFoot'; foot.appendChild(f); view.insertBefore(foot, store.nextSibling); }
+    // 둘째 탭의 순서: Pro·체험 중이면 내 저장 공간이 맨 위, 백업은 아래. 무료면 백업이 위
+    var ss = sync.querySelector('#sjStoreSec'), h3 = store.querySelector(':scope > h3');
+    var live = !!(me.dev || me.plan === 'pro' || (me.trialEndsAt && me.trialEndsAt > Date.now()));
+    if (live && h3) { if (ss) store.insertBefore(ss, h3); store.insertBefore(sync, h3); }
+    else { store.appendChild(sync); if (ss) store.appendChild(ss); }
+    // 첫 탭: 내 정보가 위, 구독 상태가 아래
+    var mine = document.getElementById('sjAcctMe');
+    dlg.insertBefore(tabBar(view), box); if (mine) dlg.insertBefore(mine, box);
+    paint(view);
   };
 })();
 </script>
@@ -27518,10 +27589,10 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 #view-account #sjStoreSec .st-ring{width:56px;height:56px;margin:0}
 #view-account #sjStoreSec .st-ring .st-ring-c{font-size:14px}
 /* 내 계정 검은 판은 동기화 구획을 가로 한 줄로 배치한다. 저장 공간 칸만 세로로 쌓는다 */
-#view-account #sjAcctSync #sjStoreSec:not([hidden]){display:block;margin:4px -12px;padding:12px}
-#view-account #sjAcctSync #sjStoreSec .sj-ac-lbl{width:auto;margin:0 0 6px}
-#view-account #sjAcctSync #sjStoreSec .sj-ac-note{margin:4px 0 0;font:13px/1.6 var(--sans);color:#A8A299}
-#view-account #sjAcctSync #sjStoreSec .sj-ac-val{margin:0;font:600 15px/1.5 var(--sans);color:#EDE9E2;font-variant-numeric:tabular-nums}
+#view-account #sjStoreSec:not([hidden]){display:block;margin:4px -12px;padding:12px}
+#view-account #sjStoreSec .sj-ac-lbl{width:auto;margin:0 0 6px}
+#view-account #sjStoreSec .sj-ac-note{margin:4px 0 0;font:13px/1.6 var(--sans);color:#A8A299}
+#view-account #sjStoreSec .sj-ac-val{margin:0;font:600 15px/1.5 var(--sans);color:#EDE9E2;font-variant-numeric:tabular-nums}
 /* ===== 첫 안내(2026-12-29 운영자): 닉네임을 정한 직후 축하 한 장면 → 언어 고르기 → 책 → 1장 → 단어 → 직접 쓰기 → 저장. 색은 단어장(먹색·청금)과 같게, 금색 없음 ===== */
 #sjTour{--tr-ink:#1b1a18;--tr-on:#EDE9E2;--tr-on2:#A8A299;--tr-lap:139,164,224}
 #sjGreet{position:fixed;inset:0;z-index:8001;width:100%;margin:0;padding:0 20px;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#1b1a18;cursor:pointer;--k:1.2;transition:opacity .45s}
@@ -27746,12 +27817,13 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       return { key: 'acct' + (to && to.id), spot: [to], ring: to, title: T('마지막으로 내 계정을 볼게요'), lines: to === more ? T('⋯ 를 누르고 내 계정을 눌러 주세요') : T('여기를 눌러 주세요') };
     }
     if (!inAcct) { step = 9; return look(); }
+    if (window.SJ_acctTab) SJ_acctTab(2);   // 내 저장 공간은 둘째 탭에 있다
     var store = document.getElementById('sjStoreSec');
     if (step === 10) return { key: 'store', spot: [store], ring: store, btn: T('다음'), onBtn: function () { step = 11; }, title: T('내 저장 공간이에요'), lines: T('공부하며 남긴 것이') + '\n' + T('여기에 쌓여요') };
     var pl = plan(), title = T('Pro는 기기에 상관없이'), lines = T('PC·태블릿·폰 어디서든') + '\n' + T('모두 동기화해서 써요');
     if (pl === 'pro') return { key: 'pro-has', spot: [store], end: true, title: title, lines: lines, note: T('지금 Pro를 쓰고 있어요') };
     if (pl === 'free') return { key: 'pro-buy' + priceLine(), spot: [store], btn: T('구독 보기'), primary: true, title: title, lines: lines, note: [priceLine(), T('구독하면 해지할 때까지 자동 갱신돼요')].filter(Boolean).join('\n'),
-      onBtn: function () { var row = document.querySelector('#sjAcct .sj-plans'); stop(); if (row) row.scrollIntoView({ block: 'center' }); } };
+      onBtn: function () { var row = document.querySelector('#sjAcct .sj-plans'); stop(); if (window.SJ_acctTab) SJ_acctTab(1); if (row) row.scrollIntoView({ block: 'center' }); } };
     var until = trialEnd(), free = until ? F('{0}까지 무료', until) : '';
     if (!tried) return { key: 'pro' + priceLine(), spot: [store], btn: T('Pro 체험하기'), primary: true, onBtn: function () { tried = true; }, title: title, lines: lines,
       note: [free, T('카드 없음 · 자동 결제 없음'), T('그 뒤 구독은 선택이에요'), priceLine(), T('구독하면 해지할 때까지 자동 갱신돼요')].filter(Boolean).join('\n') };

@@ -2631,9 +2631,6 @@
   "행을 골라 주세요": "Choisissez les lignes",
   "시험 설정": "Réglages du test",
   "로그인하면": "Une fois connecté",
-  "메모·내 번역·단어장·읽던 위치가 PC·태블릿·폰에서 이어져요.": "Notes, traductions perso, vocabulaire et position de lecture vous suivent sur PC, tablette et téléphone.",
-  "처음 로그인하면 14일 동안 카드 없이 Pro를 써 볼 수 있어요.": "À la première connexion, 14 jours de Pro sans carte bancaire.",
-  "이메일이나 이름은 받지 않아요. 로그인 업체의 고유 번호 하나만 써요.": "Nous ne recevons ni e-mail ni nom, seulement un numéro d'identifiant du fournisseur.",
   "로그인하지 않아도 앱은 그대로 쓸 수 있고, 자료는 이 기기에 남아요.": "L'app fonctionne sans connexion ; vos données restent sur cet appareil.",
   "로그인": "Connexion",
   "로그인 서버에 연결하지 못했어요. 잠시 뒤 다시 열어 주세요.": "Impossible de joindre le serveur de connexion. Rouvrez cette page dans un instant.",
@@ -2877,5 +2874,10 @@
   "50MB면 글자로 성경 12권 반 분량이에요. 다 채우신다면 중세 수도원의 필경사가 되셔도 되겠어요.": "50 Mo, c’est environ douze Bibles et demie en texte. Si vous remplissez tout, vous pourriez être copiste dans un monastère médiéval.",
   "구독하면 해지할 때까지 자동 갱신돼요": "L’abonnement se renouvelle jusqu’à résiliation",
   "백업 · 이 기기 저장 공간": "Sauvegarde · espace sur cet appareil",
-  "로그인이 풀렸어요. 다시 로그인해 주세요.": "Vous avez été déconnecté. Reconnectez-vous."
+  "로그인이 풀렸어요. 다시 로그인해 주세요.": "Vous avez été déconnecté. Reconnectez-vous.",
+  "소리 끄기": "Couper le son",
+  "소리 켜기": "Activer le son",
+  "어느 기기에서나 단어장과 메모가 이어져요.": "Vos mots et notes vous suivent sur tous vos appareils.",
+  "첫 로그인 뒤 14일은 Pro 무료, 카드는 필요 없어요.": "Pro gratuit 14 jours après la première connexion, sans carte.",
+  "이메일과 이름은 받지 않아요.": "Nous ne recueillons ni e-mail ni nom."
 }
