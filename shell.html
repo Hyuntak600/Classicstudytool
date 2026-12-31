@@ -21891,7 +21891,7 @@ function merged(localV, serverV, v) {
           g.remove(); held.forEach(function (c) { c.inert = false; }); document.documentElement.style.overflow = '';
           meCache = null; stopped = ''; if (dlg && dlg.open) render(true);
           if (on()) sync();
-          if (j.__status === 200 && !j.dev && window.SJ_tour) SJ_tour.start(j.nickname);
+          if (j.__status === 200 && window.SJ_tour) SJ_tour.start(j.nickname);
           return;
         }
         if (j.__status === 401) { msg.textContent = T('로그인이 풀렸어요. 다시 로그인해 주세요.'); setTimeout(function () { rawRemove.call(LS, ON_KEY); location.reload(); }, 1800); return; }
@@ -21939,7 +21939,7 @@ function merged(localV, serverV, v) {
       e.preventDefault(); b.disabled = true; msg.hidden = true;
       api('POST', '/api/me/nickname', { nickname: i.value }).then(function (j) {
         b.disabled = false;
-        if (j.__status === 200) { meCache = null; i.value = ''; notify(j.dev ? '개발자 계정이 되었어요.' : '닉네임을 정했어요.'); render(true); if (!j.dev && window.SJ_tour) SJ_tour.start(j.nickname); return; }
+        if (j.__status === 200) { meCache = null; i.value = ''; notify(j.dev ? '개발자 계정이 되었어요.' : '닉네임을 정했어요.'); render(true); if (window.SJ_tour) SJ_tour.start(j.nickname); return; }
         if (j.error === 'already') { meCache = null; render(true); return; }
         msg.textContent = T(ERR[j.error] || '저장하지 못했어요. 잠시 뒤 다시 해 주세요.'); msg.hidden = false; i.focus();
       });
@@ -23118,7 +23118,7 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
       try { localStorage.setItem('sjPlan', m.plan); localStorage.setItem('sjTrialEnd', String(m.trialEndsAt || 0)); } catch (e) {}
       pillSet(m.plan, m.trialEndsAt); bandSet(m.plan, m.trialEndsAt);
       if (!m.idSet && !m.dev && window.SJ_nickGate) SJ_nickGate(m);
-      else if (m.idSet && !m.dev && m.studyLang === null) {   // 첫 안내 스크립트는 이 파일 뒤쪽에 있다. 답이 그보다 먼저 오면 다 읽힌 뒤에 부른다
+      else if (m.idSet && m.studyLang === null) {   // 첫 안내 스크립트는 이 파일 뒤쪽에 있다. 답이 그보다 먼저 오면 다 읽힌 뒤에 부른다
         var due = function () { if (window.SJ_tour) SJ_tour.due(m.nickname); };
         if (window.SJ_tour) due(); else document.addEventListener('DOMContentLoaded', due, { once: true });
       }
@@ -27538,8 +27538,18 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 .tg-words{display:block;margin-top:calc(36px * var(--k));text-align:center;font:700 clamp(21px,5.6vw,34px)/1.5 var(--serif);color:#EDE9E2;word-break:keep-all;overflow-wrap:anywhere;animation:trRise .7s ease-out 1.6s both}
 @media (min-width:700px){#sjGreet{--k:1.55}}
 @media (max-width:359px){#sjGreet{--k:1}}
-.tr-hole,.tr-ring{position:fixed;z-index:8000;box-sizing:border-box;pointer-events:none;border:2px solid rgb(139,164,224);border-radius:8px}
-.tr-hole{box-shadow:0 0 0 9999px rgba(14,13,11,.68),0 0 15px 2px rgba(139,164,224,.8)}
+.tr-hole,.tr-ring{position:fixed;z-index:8000;box-sizing:border-box;pointer-events:none;border:1px solid rgb(139,164,224);border-radius:8px}
+.tr-hole{box-shadow:0 0 0 9999px rgba(14,13,11,.68),0 0 8px 0 rgba(139,164,224,.6)}
+/* 고리와 같은 것을 가리킬 때는 테두리를 한 줄만 (두 줄이 겹치면 두꺼워 보인다) */
+.tr-hole.bare{border-color:transparent;box-shadow:0 0 0 9999px rgba(14,13,11,.68)}
+/* 1단계: 여섯 칸을 따로 감싼다. 어둡게 하는 막은 칸마다 구멍을 낸다(2026-12-31 운영자) */
+.tr-hole.many{border:0;border-radius:0;box-shadow:none;background:rgba(14,13,11,.68)}
+.tr-cell{position:fixed;z-index:8000;box-sizing:border-box;pointer-events:none;border:1px solid rgb(139,164,224);border-radius:5px;box-shadow:0 0 8px 0 rgba(139,164,224,.55);transition:left .18s,top .18s,width .18s,height .18s,box-shadow .18s,border-color .18s}
+.tr-cell.on{border:2px solid #fff;box-shadow:0 0 0 2px rgb(139,164,224),0 0 26px 7px rgba(139,164,224,.95);animation:trPulse 1.1s ease-in-out infinite}
+#view-hub .bookshelf>.lang>.lang-head.sj-tr-hi{transform:scale(1.06)!important;transition:transform .18s ease!important}
+@media (prefers-reduced-motion:reduce){#view-hub .bookshelf>.lang>.lang-head.sj-tr-hi{transform:none!important}.tr-cell{transition:none}.tr-cell.on{animation:none}}
+html[data-motion="off"] #view-hub .bookshelf>.lang>.lang-head.sj-tr-hi{transform:none!important}
+html[data-motion="off"] .tr-cell.on{animation:none}
 .tr-ring{border-radius:6px;animation:trPulse 1.6s ease-in-out infinite}
 .tr-box{position:fixed;z-index:8000;box-sizing:border-box;width:min(272px,calc(100vw - 20px));padding:14px 20px 10px;border:1px solid rgba(139,164,224,.75);border-radius:6px;background:#1b1a18;color:#EDE9E2;box-shadow:0 0 18px rgba(139,164,224,.4),0 16px 36px rgba(0,0,0,.55);font-family:var(--sans);animation:trRise .45s ease-out both}
 .tr-box[data-arrow]::before{content:'';position:absolute;left:var(--ax);margin-left:-9px;border-left:9px solid transparent;border-right:9px solid transparent}
@@ -27557,16 +27567,17 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 .tr-box .tr-note{display:block;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.16);font-size:12px;line-height:1.6;color:#CFC9BE;white-space:pre-line;word-break:keep-all}
 .tr-foot.go{flex-direction:column;align-items:stretch;gap:2px;margin-top:12px}
 .tr-foot.go .tr-end{min-height:44px}
-.tr-foot.go .tr-skip{align-self:center}
-.tr-foot.two{justify-content:space-between;align-items:center}
+.tr-foot.go .tr-skip{align-self:flex-end}
+.tr-foot.two{justify-content:space-between;align-items:flex-end}
+.tr-foot.two .tr-end{order:1}.tr-foot.two .tr-skip{order:2}
 .tr-end{min-height:34px;padding:0 18px;border:0;border-radius:3px;background:#EDE9E2;color:#1b1a18;font:700 13px var(--sans);cursor:pointer}
 @keyframes trShelve{0%{opacity:0;transform:translateY(-70px)}65%{opacity:1;transform:translateY(3px)}82%{transform:translateY(-3px)}100%{opacity:1;transform:none}}
 @keyframes trDraw{from{transform:scaleX(0)}to{transform:none}}
 @keyframes trRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes trFade{from{opacity:0}to{opacity:1}}
-@keyframes trPulse{0%,100%{box-shadow:0 0 0 1px rgba(255,255,255,.55),0 0 10px 1px rgba(139,164,224,.6)}50%{box-shadow:0 0 0 1px rgba(255,255,255,.95),0 0 22px 5px rgba(139,164,224,.95)}}
+@keyframes trPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.5),0 0 7px 0 rgba(139,164,224,.55)}50%{box-shadow:0 0 0 1px rgba(255,255,255,.7),0 0 14px 3px rgba(139,164,224,.85)}}
 @media (max-height:560px){.tr-box{max-height:calc(100vh - 16px);overflow-y:auto}}
-@media print{#sjGreet,.tr-hole,.tr-ring,.tr-box{display:none!important}}
+@media print{#sjGreet,.tr-hole,.tr-ring,.tr-cell,.tr-box{display:none!important}}
 </style>
 <script id="sj-tour-js">
 /* 첫 안내. 켜는 곳: 닉네임을 처음 정한 직후(idStep), 그리고 이 안내가 생기기 전에 가입해 언어를 고른 적 없는 계정은 서재에서 한 번(SJ_tour.due).
@@ -27616,10 +27627,10 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
     var d = new Date(end);
     try { return d.toLocaleDateString(window.UI_LANG || 'ko', { month: 'long', day: 'numeric' }); } catch (e) { return d.toDateString(); }
   }
-  // 값: 내 계정의 구독 칸에 결제사가 알려 준 나라별 금액이 떠 있으면 그것을, 아니면 기본 금액을 적는다
+  // 값: 내 계정의 구독 칸에 결제사가 알려 준 금액이 떠 있을 때만 적는다. 결제 금액과 다를 수 있는 어림값은 보이지 않는다(2026-12-31 운영자)
   function priceLine() {
     var p = [].map.call(document.querySelectorAll('#sjAcct .sj-plan-p'), function (n) { return n.textContent.trim(); });
-    return p.length === 2 && p[0] && p[1] ? F('월 {0} · 연 {1}', p[0], p[1]) : T('월 US$5.99 · 연 US$55 (나라마다 달라요)');
+    return p.length === 2 && p[0] && p[1] ? F('월 {0} · 연 {1}', p[0], p[1]) : '';
   }
   // 예전 가입자: 이 기기에서 이미 봤거나 안내 중이면 넘어간다. 서재 화면이고 열린 창이 없을 때 시작한다(본문을 읽는 중에 끼어들지 않게)
   function due(name) {
@@ -27659,6 +27670,7 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
     clearInterval(timer); timer = 0;
     var g = $('#sjGreet'); if (g) g.remove();
     var was = !!root;
+    unhi(); cellEls = [];
     if (root) root.remove(); root = null;
     if (!was || quiet === true) return;
     if (window.SJ_mockMe) { delete window.SJ_mockMe; var u = new URL(location.href); u.searchParams.delete('tour'); location.replace(u.href); return; }
@@ -27738,11 +27750,11 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
     if (step === 10) return { key: 'store', spot: [store], ring: store, btn: T('다음'), onBtn: function () { step = 11; }, title: T('내 저장 공간이에요'), lines: T('공부하며 남긴 것이') + '\n' + T('여기에 쌓여요') };
     var pl = plan(), title = T('Pro는 기기에 상관없이'), lines = T('PC·태블릿·폰 어디서든') + '\n' + T('모두 동기화해서 써요');
     if (pl === 'pro') return { key: 'pro-has', spot: [store], end: true, title: title, lines: lines, note: T('지금 Pro를 쓰고 있어요') };
-    if (pl === 'free') return { key: 'pro-buy' + priceLine(), spot: [store], btn: T('구독 보기'), primary: true, title: title, lines: lines, note: priceLine() + '\n' + T('구독하면 해지할 때까지 자동 갱신돼요'),
+    if (pl === 'free') return { key: 'pro-buy' + priceLine(), spot: [store], btn: T('구독 보기'), primary: true, title: title, lines: lines, note: [priceLine(), T('구독하면 해지할 때까지 자동 갱신돼요')].filter(Boolean).join('\n'),
       onBtn: function () { var row = document.querySelector('#sjAcct .sj-plans'); stop(); if (row) row.scrollIntoView({ block: 'center' }); } };
     var until = trialEnd(), free = until ? F('{0}까지 무료', until) : '';
     if (!tried) return { key: 'pro' + priceLine(), spot: [store], btn: T('Pro 체험하기'), primary: true, onBtn: function () { tried = true; }, title: title, lines: lines,
-      note: (free ? free + '\n' : '') + T('카드 없음 · 자동 결제 없음') + '\n' + T('그 뒤 구독은 선택이에요') + '\n' + priceLine() + '\n' + T('구독하면 해지할 때까지 자동 갱신돼요') };
+      note: [free, T('카드 없음 · 자동 결제 없음'), T('그 뒤 구독은 선택이에요'), priceLine(), T('구독하면 해지할 때까지 자동 갱신돼요')].filter(Boolean).join('\n') };
     return { key: 'pro-on', spot: [store], end: true, title: T('Pro 체험 중이에요'), lines: free || T('카드 없음 · 자동 결제 없음') };
   }
 
@@ -27754,6 +27766,38 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
       r = r ? { left: Math.min(r.left, b.left), top: Math.min(r.top, b.top), right: Math.max(r.right, b.right), bottom: Math.max(r.bottom, b.bottom) } : { left: b.left, top: b.top, right: b.right, bottom: b.bottom };
     });
     return r;
+  }
+  var cellEls = [];
+  function unhi() { [].forEach.call(document.querySelectorAll('.sj-tr-hi'), function (n) { n.classList.remove('sj-tr-hi'); }); }
+  function hook(h) {   // 마우스는 올리면, 터치는 누르는 동안 강조
+    if (h._trHook) return; h._trHook = 1;
+    function set(v) { if (!root || step !== 1) v = false; h.classList.toggle('sj-tr-hi', v); if (h._trCell) h._trCell.classList.toggle('on', v); }
+    ['pointerenter', 'pointerdown', 'focus'].forEach(function (n) { h.addEventListener(n, function () { set(true); }); });
+    ['pointerleave', 'pointercancel', 'blur'].forEach(function (n) { h.addEventListener(n, function () { set(false); }); });
+  }
+  function cells(list) {
+    while (cellEls.length < list.length) { var c = el('div', 'tr-cell'); root.insertBefore(c, box); cellEls.push(c); }
+    while (cellEls.length > list.length) cellEls.pop().remove();
+    if (!list.length) unhi();
+    list.forEach(function (h, i) { hook(h); h._trCell = cellEls[i]; place(cellEls[i], h.getBoundingClientRect(), 3); cellEls[i].classList.toggle('on', h.classList.contains('sj-tr-hi')); });
+  }
+  function cut(list, vw, vh) {   // 화면 전체를 덮고 칸마다 둥근 구멍
+    var d = 'M0 0H' + vw + 'V' + vh + 'H0Z';
+    list.forEach(function (h) {
+      var b = h.getBoundingClientRect(), x = b.left - 3, y = b.top - 3, w = b.width + 6, t = b.height + 6, q = 5;
+      d += 'M' + (x + q) + ' ' + y + 'H' + (x + w - q) + 'Q' + (x + w) + ' ' + y + ' ' + (x + w) + ' ' + (y + q) + 'V' + (y + t - q) + 'Q' + (x + w) + ' ' + (y + t) + ' ' + (x + w - q) + ' ' + (y + t) +
+        'H' + (x + q) + 'Q' + x + ' ' + (y + t) + ' ' + x + ' ' + (y + t - q) + 'V' + (y + q) + 'Q' + x + ' ' + y + ' ' + (x + q) + ' ' + y + 'Z';
+    });
+    return "path(evenodd, '" + d + "')";
+  }
+  // 고정 머리줄·도구줄이 화면 위에서 차지하는 높이. 가리킬 곳은 이 아래에 둔다
+  function stickyBottom() {
+    var bottom = 0;
+    [].forEach.call(document.querySelectorAll('.site-header, .view.active .controls-row'), function (n) {
+      var cs = getComputedStyle(n); if ((cs.position !== 'sticky' && cs.position !== 'fixed') || !n.offsetHeight) return;
+      bottom = Math.max(bottom, (parseFloat(cs.top) || 0) + n.offsetHeight);
+    });
+    return bottom;
   }
   function place(n, r, pad) { n.hidden = !r; if (!r) return; n.style.left = (r.left - pad) + 'px'; n.style.top = (r.top - pad) + 'px'; n.style.width = (r.right - r.left + pad * 2) + 'px'; n.style.height = (r.bottom - r.top + pad * 2) + 'px'; }
 
@@ -27785,7 +27829,7 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
     var first = s.spot.filter(visible)[0];
     if (!first) {
       // 가리킬 것이 화면에 없으면(불러오는 중·다른 화면) 잠시 기다렸다가 아래쪽에 안내만 남긴다
-      hole.hidden = ring.hidden = true;
+      hole.hidden = ring.hidden = true; cells([]);
       if (++missing < 10) { box.hidden = true; return; }
       draw(s); box.hidden = false; box.removeAttribute('data-arrow');
       box.style.left = Math.max(10, (window.innerWidth - box.offsetWidth) / 2) + 'px';
@@ -27797,19 +27841,25 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
     var vh = window.innerHeight, vw = window.innerWidth, r = union(s.spot);
     // 책장이 펼쳐지며 대상이 화면 밖으로 밀린 채 1초쯤 있으면 다시 데려온다
     var now = first.getBoundingClientRect();
-    lost = now.bottom < 60 || now.top > vh - 40 ? lost + 1 : 0;
+    var sb = stickyBottom(), pinned = !!first.closest('.site-header, .word-sheet');   // 작은 대상이 머리줄·도구줄 밑에 숨어도 다시 데려온다
+    lost = now.bottom < 60 || now.top > vh - 40 || (!pinned && s.key !== 'lang' && now.height < vh / 2 && now.top < sb - 2) ? lost + 1 : 0;
     if (lost > 6) { lost = 0; scrolled = null; }
     if (scrolled !== first) {   // 대상이 바뀌면 한 번만 화면 안으로 데려온다
       scrolled = first;
       var fr = first.getBoundingClientRect();
       var fixed = !!first.closest('.site-header, .word-sheet');
       var short = vh < 560;   // 낮은 가로 화면은 고정 머리줄·도구줄이 대상을 가리지 않게 조금 아래에 둔다
-      if (!fixed && s.key !== 'lang' && (short || fr.top < 70 || fr.bottom > vh - 190)) window.scrollBy(0, fr.top - (short ? Math.min(170, vh - fr.height - 20) : Math.max(80, (vh - fr.height) / 3)));
+      if (!fixed && s.key !== 'lang' && (short || fr.top < sb + 12 || fr.bottom > vh - 190)) window.scrollBy(0, fr.top - Math.max(sb + 12, short ? Math.min(170, vh - fr.height - 20) : Math.max(80, (vh - fr.height) / 3)));
       r = union(s.spot);
     }
     // 화면보다 큰 대상은 보이는 만큼만
     r = { left: Math.max(r.left, 4), top: Math.max(r.top, 4), right: Math.min(r.right, vw - 4), bottom: Math.min(r.bottom, vh - 4) };
-    place(hole, r, 4);
+    var many = s.key === 'lang', heads = many ? s.spot.filter(visible) : [];
+    cells(heads);
+    hole.classList.toggle('many', many);
+    hole.classList.toggle('bare', !many && s.spot.length === 1 && s.ring === s.spot[0]);
+    if (many) { hole.hidden = false; hole.style.left = hole.style.top = '0px'; hole.style.width = vw + 'px'; hole.style.height = vh + 'px'; hole.style.clipPath = cut(heads, vw, vh); }
+    else { hole.style.clipPath = ''; place(hole, r, 4); }
     var rr = s.ring && visible(s.ring) ? union([s.ring]) : null;
     place(ring, rr, 5);
     var t = rr || r, h = box.offsetHeight, w = box.offsetWidth;
