@@ -8,7 +8,7 @@ with sync_playwright() as pw:
         c, p = open_page(br, NOW, w, seeded=False); p.evaluate("SJ_openAccount()"); p.wait_for_timeout(2500)
         f = shot(p, 'login', w, True)
         Image.open(f).convert('RGB').save(OUT + '/raw/login-%d.jpg' % w, quality=85)
-        facts.append('%d %s' % (w, p.evaluate("""()=>{const g=document.querySelector('.sj-login1'), r=e=>g.querySelector(e).getBoundingClientRect(); const b=r('.sj-login-main .sj-acct-btn'), m=r('.sj-login-main'), s=r('.sj-login-side'); return 'button '+Math.round(b.width)+'x'+Math.round(b.height)+' ratio '+(b.width/b.height).toFixed(3)+' | columns '+Math.round(m.width)+':'+Math.round(s.width)+' ratio '+(m.width/s.width).toFixed(3)+' | stacked '+(s.top>m.bottom-1)}""")))
+        facts.append('%d %s' % (w, p.evaluate("""()=>{const g=document.querySelector('.sj-login1'), r=e=>g.querySelector(e).getBoundingClientRect(); const b=r('.sj-login-main .sj-acct-btn'), m=r('.sj-login-main'), s=r('.sj-login-side'); return 'button '+Math.round(b.width)+'x'+Math.round(b.height)+' ratio '+(b.width/b.height).toFixed(3)+' | columns '+Math.round(m.width)+':'+Math.round(s.width)+' ratio '+(m.width/s.width).toFixed(3)+' | stacked '+(s.top>m.bottom-1)+' | side border left '+getComputedStyle(g.querySelector('.sj-login-side')).borderLeftWidth+' top '+getComputedStyle(g.querySelector('.sj-login-side')).borderTopWidth}""")))
         c.close()
     br.close()
 json.dump({'errors': report['errors'], 'overflow': report['overflow'], 'facts': facts}, open(OUT + '/login.json', 'w'), ensure_ascii=False, indent=1)
