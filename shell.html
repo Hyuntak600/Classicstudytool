@@ -27344,17 +27344,20 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
 #view-account :is(#sjAcct,#sjAcctStore,#sjAcctMe,#sjAcctSync) :is(h3,.sj-ac-lbl,.sj-plan-n){color:#fff;font-weight:700;font-size:16px}
 /* 로그인 화면: 로그인 단추가 먼저 눈에 들어오게, 설명은 그 아래 작게(2026-12-31 운영자) */
 #view-account #sjAcct.sj-acct-pg>.sj-acct-row.sj-ac-grid.sj-ac-login{grid-template-columns:minmax(0,1fr)!important}
-#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec.sj-login1{display:grid;grid-template-columns:minmax(0,1.618fr) minmax(0,1fr);gap:24px;align-items:stretch;border:0!important;padding:24px 32px 32px!important;text-align:left}
-#view-account #sjAcct .sj-login-main{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;min-width:0}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec.sj-login1{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:24px;align-items:stretch;border:0!important;padding:24px 32px 32px!important;text-align:left}
+#view-account #sjAcct .sj-login-main{display:flex;flex-direction:column;justify-content:flex-start;align-items:center;gap:10px;min-width:0;min-height:212px}
 #view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn{width:100%;max-width:none;justify-content:center;text-align:center}
-#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn.primary{margin:0;font-size:18px;font-weight:700}
-/* 로그인 단추는 황금비율 직사각형 233×144, 좌우 칸도 1.618:1 (2026-12-31 운영자). 앱 속 브라우저 안내의 단추에는 걸지 않는다 */
-#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-login-main>.sj-acct-btn.primary:only-child{width:233px;max-width:100%;height:auto;min-height:0;aspect-ratio:1.618/1}
-#view-account #sjAcct .sj-login-side{display:flex;flex-direction:column;justify-content:center;gap:8px;min-width:0;padding-left:20px;border-left:1px solid rgba(255,255,255,.14)}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn.primary{margin:0;min-height:64px;font-size:20px;font-weight:700}
+/* 로그인 단추는 가로로 긴 직사각형, 70% 칸 안에서 양옆만 띄운다. 그 아래는 나중에 들어올 Facebook 등 두 개 자리로 비워 둔다(2027-01-01 운영자) */
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-login-main>.sj-acct-btn{width:calc(100% - 64px)}
+#view-account #sjAcct .sj-login-side{display:flex;flex-direction:column;justify-content:flex-start;gap:8px;min-width:0;padding-left:20px;border-left:1px solid rgba(255,255,255,.14)}
 #view-account #sjAcct .sj-login-side p{margin:0;font:12.5px/1.55 var(--sans);color:#A8A299;text-wrap:pretty}
 #view-account #sjAcct .sj-login-side p.sj-login-lead{color:#EDE9E2}
 @media(max-width:600px){#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec.sj-login1{grid-template-columns:minmax(0,1fr);gap:18px;padding:20px 20px 28px!important}
-#view-account #sjAcct .sj-login-side{padding:16px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
+#view-account #sjAcct .sj-login-side{padding:16px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}
+#view-account #sjAcct .sj-login-main{min-height:188px}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-login-main>.sj-acct-btn{width:calc(100% - 24px)}
+#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-login-main>.sj-acct-btn.primary{min-height:56px;font-size:18px}}
 #view-account #sjAcct .sj-login1>.sj-login-main{grid-column:1}
 #view-account #sjAcct .sj-login1>.sj-login-side{grid-column:2}
 @media(max-width:600px){#view-account #sjAcct .sj-login1>.sj-login-side{grid-column:1}}
