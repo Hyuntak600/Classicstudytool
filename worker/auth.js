@@ -105,19 +105,26 @@ export async function start(request, env, url, name) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(tv)) return new Response('terms', { status: 400 });   // 약관 동의 창을 거친 로그인만 받는다
   const state = rand(24), verifier = rand(48), ret = safeReturn(url.searchParams.get('return'));
   const redirect = `${url.origin}/api/auth/${name}/callback`;
-  const flow = b64url(enc.encode(JSON.stringify({ p: name, s: state, v: verifier, r: ret, t: tv })));
+  const data = { p: name, s: state, v: verifier, r: ret, t: tv };
+  if (url.searchParams.get('app') === '1') {   // 휴대폰 앱: 기기 브라우저에서 로그인하고 앱으로 돌아간다
+    const ch = url.searchParams.get('challenge') || '';
+    if (!/^[A-Za-z0-9_-]{43}$/.test(ch)) return new Response('challenge', { status: 400 });
+    data.a = ch; data.l = (url.searchParams.get('lang') || 'ko').slice(0, 7);
+  }
+  const flow = b64url(enc.encode(JSON.stringify(data)));
   return new Response(null, { status: 302, headers: { location: p.authUrl(env, redirect, state, await pkceChallenge(verifier)), 'set-cookie': flowCookie(flow, FLOW_SEC), 'cache-control': 'no-store' } });
 }
 
 // ---------- 돌아옴 ----------
 // done(env, provider, subject, termsVer) → 세션 쿠키 문자열. 실패하면 앱으로 돌려보내며 ?sjLogin=fail 을 붙인다.
-export async function callback(request, env, url, name, done, fetcher = fetch) {
+export async function callback(request, env, url, name, done, fetcher = fetch, appDone = null) {
   const p = PROVIDERS[name];
   if (!p) return new Response('not found', { status: 404 });
   let flow = null;
   try { flow = JSON.parse(new TextDecoder().decode(b64urlDecode(readCookie(request, FLOW_COOKIE) || ''))); } catch (e) {}
   const clear = flowCookie('', 0);
   const back = (ret, status, extra = []) => {
+    if (flow && flow.a) return appPage('error=1', flow.l, clear);
     const h = new Headers({ location: addParam(ret, 'sjLogin', status), 'cache-control': 'no-store' });
     h.append('set-cookie', clear); for (const c of extra) h.append('set-cookie', c);
     return new Response(null, { status: 302, headers: h });
@@ -127,12 +134,29 @@ export async function callback(request, env, url, name, done, fetcher = fetch) {
   if (!flow || flow.p !== name || !state || state !== flow.s || !code) return back(ret, 'fail');   // 사용자가 취소했거나, 위조된 요청
   try {
     const sub = await p.subject(env, code, `${url.origin}/api/auth/${name}/callback`, flow.v, fetcher);
+    if (flow.a) {
+      if (!appDone) return back(ret, 'fail');
+      return appPage('code=' + encodeURIComponent(await appDone(env, name, sub, flow.t || null, flow.a)), flow.l, clear);
+    }
     const cookie = await done(env, name, sub, flow.t || null);
     return back(ret, 'ok', [cookie]);
   } catch (e) {
     console.error('login', name, e && e.message);
     return back(ret, 'fail');
   }
+}
+
+// ---------- 휴대폰 앱으로 돌아가기 ----------
+// 기기 브라우저가 앱 주소(com.unstolenclassics.app://)를 열게 한다. 자동으로 안 열리는 브라우저를 위해 단추도 둔다
+export const APP_SCHEME = 'com.unstolenclassics.app';
+const APP_BACK = { ko: '앱으로 돌아가기', en: 'Back to the app', 'zh-Hans': '返回应用', 'zh-Hant': '返回應用程式', es: 'Volver a la aplicación', pt: 'Voltar ao aplicativo', ru: 'Вернуться в приложение', de: 'Zurück zur App', fr: "Revenir à l'application", it: "Torna all'app" };
+function appPage(query, lang, clearCookie) {
+  const href = APP_SCHEME + '://login?' + query.replace(/[^A-Za-z0-9=&%._-]/g, '');
+  const html = '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Unstolen</title>'
+    + '<body style="font:16px sans-serif;text-align:center;padding:48px 24px"><p>Unstolen</p>'
+    + `<p><a href="${href}" style="display:inline-block;padding:14px 22px;border-radius:8px;background:#1b1a18;color:#ede9e2;text-decoration:none">${APP_BACK[lang] || APP_BACK.en}</a></p>`
+    + `<script>location.replace(${JSON.stringify(href)})</script>`;
+  return new Response(html, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'referrer-policy': 'no-referrer', 'set-cookie': clearCookie } });
 }
 
 // ---------- Facebook 데이터 삭제 요청 (앱 대시보드의 Data Deletion Request URL) ----------

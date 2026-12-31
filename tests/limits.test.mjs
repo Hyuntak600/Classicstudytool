@@ -20,6 +20,7 @@ function req(method, p, { body, cookie, ip } = {}) {
 async function login(e) {
   const r = await worker.fetch(req('POST', '/api/dev/login', { body: {} }), e);
   assert.equal(r.status, 200);
+  await e.DB.prepare('UPDATE users SET nick_key = id WHERE nick_key IS NULL').run();   // 닉네임을 정한 계정으로(정하기 전에는 동기화 403)
   return r.headers.get('set-cookie').split(';')[0];
 }
 const push = (e, cookie, items) => worker.fetch(req('POST', '/api/sync', { body: { items }, cookie }), e);
