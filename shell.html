@@ -23492,7 +23492,7 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
       box.innerHTML = '<h3></h3>';
       acct.appendChild(box);
     }
-    box.querySelector('h3').textContent = T('백업 · 이 기기 저장 공간');
+    box.querySelector(':scope > h3').textContent = T('백업 · 이 기기 저장 공간');   // 안에 든 다른 제목(연속 공부·내 저장 공간)은 건드리지 않게 바로 아래 것만
     if (more.parentNode !== box) box.appendChild(more);
     more.open = true;
     var sb = document.getElementById('storageBox');
@@ -27354,6 +27354,9 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
 @media(max-width:600px){#view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-ac-sec.sj-login1{grid-template-columns:minmax(0,1fr);gap:18px;padding:20px 20px 28px!important}
 #view-account #sjAcct.sj-acct-pg .sj-ac-grid.sj-ac-login>.sj-login1 .sj-acct-btn.primary{min-height:112px;font-size:21px}
 #view-account #sjAcct .sj-login-side{padding:16px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.14)}}
+#view-account #sjAcct .sj-login1>.sj-login-main{grid-column:1}
+#view-account #sjAcct .sj-login1>.sj-login-side{grid-column:2}
+@media(max-width:600px){#view-account #sjAcct .sj-login1>.sj-login-side{grid-column:1}}
 /* 탭 두 개(2026-12-31 운영자) */
 #view-account #sjAcct .sj-tabs{display:flex;margin:0 32px;border-bottom:1px solid rgba(255,255,255,.18)}
 #view-account #sjAcct .sj-tabs button{flex:1;min-height:48px;margin:0 0 -1px;padding:0 8px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#A8A299;font:700 15px/1.4 var(--sans);cursor:pointer}
