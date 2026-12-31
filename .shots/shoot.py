@@ -169,6 +169,7 @@ with sync_playwright() as pw:
     fp = {}
     for w in SIZES:
         c, p = open_page(br, BEFORE + '&first=preview', w, seeded=False); fp[w] = shot(p, 'oldpreview', w); c.close()
+    full = {}; pricing = {}
     now = scenes(br, NOW, '')
     for w in SIZES:
         try:
@@ -186,7 +187,7 @@ with sync_playwright() as pw:
                               ('고치기 전: 서재', old['library'])])
     sheet('2-account', [('고친 뒤: 내 계정 (검은 판 하나, 연속 공부 남김)', now['account']), ('고치기 전 (새 안내도 넣기 전): 내 계정', old['account'])])
     sheet('3-vocab', [('고친 뒤: 단어장 (학습 달력 없음, Anki 단추 원래 자리)', now['vocab']), ('고치기 전: 단어장', old['vocab']), ('main (지금 사이트): 단어장', main['vocab'])])
-    gate = {}; login = {}; consent = {}; card = {}; card2 = {}; ALL = {}; full = {}; pricing = {}
+    gate = {}; login = {}; consent = {}; card = {}; card2 = {}; ALL = {}
     for w in SIZES:
         frames = tour(br, w); ALL[w] = frames
         try:
