@@ -201,7 +201,9 @@ def checks(br, w, out):
         out[k + '2'][w] = shot(p, k + '2', w, True)
         facts.append('%d %s tab2 %s order %s' % (w, plan, p.evaluate(VIS), p.evaluate(ORDER)))
         facts.append('%d %s tab2 heads %s' % (w, plan, p.evaluate(HEADS)))
+        facts.append('%d %s tab2 version %s' % (w, plan, p.evaluate("(()=>{const s=getComputedStyle(document.getElementById('view-account'),'::after'); return s.content+' '+s.display})()")))
         p.click('#view-account .sj-tabs button[data-tab="1"]'); facts.append('%d %s tab1 heads %s' % (w, plan, p.evaluate(HEADS)))
+        facts.append('%d %s tab1 version %s' % (w, plan, p.evaluate("(()=>{const s=getComputedStyle(document.getElementById('view-account'),'::after'); return s.content+' '+s.display})()")))
         c.close()
     def card(motion=None, mute=False, answer='분노'):
         c, p = signed(br, w, motion=motion); p.evaluate("openVocabHome()"); p.wait_for_timeout(2000)
@@ -253,6 +255,7 @@ with sync_playwright() as pw:
         try:
             c, p = open_page(br, NOW, w, seeded=False); p.evaluate("SJ_openAccount()"); p.wait_for_timeout(2500)
             login[w] = shot(p, 'login', w, True)
+            report.setdefault('facts', []).append('%d login version %s' % (w, p.evaluate("(()=>{const s=getComputedStyle(document.getElementById('view-account'),'::after'); return s.content+' '+s.display})()")))
             report.setdefault('facts', []).append('%d login %s' % (w, p.evaluate("""()=>['.sj-login1','.sj-login-main .sj-acct-btn','.sj-login-side'].map(q=>{const r=document.querySelector(q).getBoundingClientRect(); return q+' x='+Math.round(r.x)+' y='+Math.round(r.y)+' w='+Math.round(r.width)+' h='+Math.round(r.height)}).join(' | ')+' | heads '+[...document.querySelectorAll('#view-account h3')].filter(e=>e.getClientRects().length).map(e=>e.textContent).join(' / ')""")))
             p.get_by_role('button', name='Google로 로그인').click(); p.wait_for_timeout(1500); consent[w] = shot(p, 'consent', w, True); c.close()
         except Exception:
