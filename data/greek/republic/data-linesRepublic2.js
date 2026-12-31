@@ -25411,7 +25411,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "gloss_en": "to heal, make amends",
     "syntax": "[CP [TP [VP ἀκεῖσθαι]]] 전승을 옮기는 간접 화법의 부정사다.",
     "background": "낫게 하는 일이다.",
-    "etymology": "ἀκέομαι는 ἄκος('약')의 '고치다'다. PIE *h₂eḱ-(Beekes, EDG). 영어 acid와는 다른 계열이다."
+    "etymology": "ἀκέομαι는 ἄκος('약')의 '고치다'다. 더 거슬러 올라가는 어원은 확실하지 않다."
    },
    {
     "g": "μεθʼ",
@@ -25522,7 +25522,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "gloss_en": "to harm",
     "syntax": "[VP [HEAD ἐθέλῃ] [COMP πημῆναι]] ἐθέλῃ의 내용을 채우는 부정사다.",
     "background": "해치는 일이다.",
-    "etymology": "πημαίνω는 πῆμα('재앙')의 '해치다'다. πάσχω와 같은 뿌리로 보기도 한다(Beekes, EDG). 영어 pathos와 관련된다."
+    "etymology": "πημαίνω는 πῆμα('재앙')의 '해치다'다. 그 밖의 어원 연결은 확실하지 않다."
    },
    {
     "g": "ἐθέλῃ,",
@@ -29043,7 +29043,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "gloss_en": "cunning, profitable",
     "syntax": "[NP [ADJUNCT κερδαλέαν] [HEAD ἀλώπεκα]] ἀλώπεκα에 성·수·격을 맞춘 수식어다.",
     "background": "영리한 동물이다.",
-    "etymology": "κερδαλέος는 κέρδος('이득')의 '약삭빠른'이다(Beekes, EDG). 영어 Cerdo와 관련된다."
+    "etymology": "κερδαλέος는 κέρδος('이득')의 '약삭빠른'이다(Beekes, EDG)."
    },
    {
     "g": "καὶ",
@@ -30847,7 +30847,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "gloss_en": "gain",
     "syntax": "[VP [V ἀπωσόμεθα] [OBJ κέρδη]] ἀπωσόμεθα의 직접목적어다.",
     "background": "불의의 돈이다.",
-    "etymology": "κέρδος는 '이득'이다. 고대 아일랜드어 cerd('기술')와 비교된다(Beekes, EDG). 영어 Cerdo와 관련된다."
+    "etymology": "κέρδος는 '이득'이다. 고대 아일랜드어 cerd('기술')와 비교된다(Beekes, EDG)."
    },
    {
     "g": "ἀπωσόμεθα·",
@@ -32599,7 +32599,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "gloss_en": "to anger",
     "syntax": "[TP [VP ὀργίζεται]] 이 절의 정동사다.",
     "background": "화를 내지 않는다.",
-    "etymology": "ὀργίζω는 ὀργή('기질, 분노')에서 온 '화나게 하다'다. ἔργον과 같은 뿌리로 본다(Beekes, EDG). 영어 orgy와는 다른 계열이다."
+    "etymology": "ὀργίζω는 ὀργή('기질, 분노')에서 온 '화나게 하다'다. 그 이상의 어원은 확실하지 않다."
    },
    {
     "g": "τοῖς",
@@ -38193,7 +38193,7 @@ window.__RAW_CHAPTER_DATA['data-linesRepublic2'] = [
     "gloss_en": "to admire",
     "syntax": "[TP [VP ἠγάμην]] 이 절의 정동사다.",
     "background": "감탄의 마음이다.",
-    "etymology": "ἄγαμαι는 '감탄하다'다. μέγας('큰')와 잇는 설이 있다(Beekes, EDG). 이름 Agamemnon과 관련된다고 보기도 한다."
+    "etymology": "ἄγαμαι는 '감탄하다'다. μέγας('큰')와 잇는 설이 있다(Beekes, EDG)."
    },
    {
     "g": "ἀτὰρ",
