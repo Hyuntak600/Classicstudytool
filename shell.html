@@ -18968,7 +18968,7 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
     });
     draw();
   }
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close('sjRecall'); close('sjPrintDlg'); } });
+  document.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; var g = $('#sjPG'); if (g && !g.hidden) { g.hidden = true; var rb = $('#sjPR'); if (rb) rb.setAttribute('aria-expanded', 'false'); return; } close('sjRecall'); close('sjPrintDlg'); });
   addRecallBtn();
 
   /* ③ 스캔션: 운율(장단)로 쓴 작품에서만, 행 번호 옆 버튼 → 행 상자 안 원문 음절 바로 위에 장단 기호
