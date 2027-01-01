@@ -27423,9 +27423,15 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
 #view-account #sjAcct .sj-login1>.sj-login-side{grid-column:2}
 @media(max-width:600px){#view-account #sjAcct .sj-login1>.sj-login-side{grid-column:1}}
 /* 탭 두 개(2026-12-31 운영자) */
-#view-account #sjAcct .sj-tabs{display:flex;margin:0 32px;border-bottom:1px solid rgba(255,255,255,.18)}
-#view-account #sjAcct .sj-tabs button{flex:1;min-height:48px;margin:0 0 -1px;padding:0 8px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#A8A299;font:700 15px/1.4 var(--sans);cursor:pointer}
+#view-account #sjAcct .sj-tabs{position:relative;display:flex;margin:0 32px;border-bottom:1px solid rgba(255,255,255,.18)}
+#view-account #sjAcct .sj-tabs button{flex:1;min-height:48px;margin:0 0 -1px;padding:0 8px;border:0;border-bottom:2px solid transparent;border-radius:0;background:none;color:#A8A299;font:700 15px/1.4 var(--sans);cursor:pointer;transition:color .2s ease}
 #view-account #sjAcct .sj-tabs button[aria-selected="true"]{color:#fff;border-bottom-color:#fff}
+#view-account #sjAcct .sj-tabs.has-ind button[aria-selected="true"]{border-bottom-color:transparent}
+#view-account #sjAcct .sj-tabs>.sj-tab-ind{position:absolute;bottom:-1px;left:0;height:2px;width:0;background:#fff;pointer-events:none;transition:left .28s cubic-bezier(.65,0,.2,1),width .28s cubic-bezier(.65,0,.2,1)}
+@keyframes sjTabR{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
+@keyframes sjTabL{from{opacity:0;transform:translateX(-16px)}to{opacity:1;transform:none}}
+#view-account.sj-slide-r :is(#sjAcctMe,#sjAcct>.sj-acct-row,#sjAcctFoot,#sjAcctStore,#sjAcctAch){animation:sjTabR .24s cubic-bezier(.22,1,.36,1) both}
+#view-account.sj-slide-l :is(#sjAcctMe,#sjAcct>.sj-acct-row,#sjAcctFoot,#sjAcctStore,#sjAcctAch){animation:sjTabL .24s cubic-bezier(.22,1,.36,1) both}
 #view-account #sjAcct>#sjAcctMe{margin:0 32px;padding:22px 0 20px;border:0}
 #view-account #sjAcct.sj-acct-pg>#sjAcctMe+.sj-acct-row .sj-ac-sub{padding-top:20px!important;border-top:1px solid rgba(255,255,255,.12)!important}
 #view-account.sj-tab1 #sjAcctStore{display:none}
@@ -27513,21 +27519,38 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
   }
   // 탭 두 개(2026-12-31 운영자): ① 내 정보(위) · 구독 상태(아래) ② 저장 공간 · 동기화 · 백업. 로그인 전에는 탭이 없다
   var tab = 1;
-  function paint(view) {
+  function placeInd(view, anim) {
+    var ind = view.querySelector('.sj-tabs > .sj-tab-ind'), b = view.querySelector('.sj-tabs button[aria-selected="true"]');
+    if (!ind || !b || !b.offsetWidth) return;
+    var noAnim = !anim || (window.SJ_still && SJ_still());
+    if (noAnim) ind.style.transition = 'none';
+    ind.style.left = b.offsetLeft + 'px'; ind.style.width = b.offsetWidth + 'px';
+    if (noAnim) { void ind.offsetWidth; ind.style.transition = ''; }
+  }
+  window.addEventListener('resize', function () { var v = document.getElementById('view-account'); if (v) placeInd(v, false); });
+  function paint(view, anim) {
     var bs = view.querySelectorAll('.sj-tabs button'), has = bs.length > 0;
     view.classList.toggle('sj-tab1', has && tab === 1); view.classList.toggle('sj-tab2', has && tab === 2); view.classList.toggle('sj-tab3', has && tab === 3);
     if (has && tab === 3 && window.SJ_achPaint) window.SJ_achPaint();
     [].forEach.call(bs, function (b) { var on = +b.getAttribute('data-tab') === tab; b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; });
+    if (has) { placeInd(view, anim); if (!anim) requestAnimationFrame(function () { placeInd(view, false); }); }
   }
-  window.SJ_acctTab = function (n) { tab = n; var view = document.getElementById('view-account'); if (view) paint(view); };
+  window.SJ_acctTab = function (n) {
+    var prev = tab; tab = n;
+    var view = document.getElementById('view-account'); if (!view) return;
+    view.classList.remove('sj-slide-r', 'sj-slide-l');
+    if (prev !== n && !(window.SJ_still && SJ_still())) { void view.offsetWidth; view.classList.add(n > prev ? 'sj-slide-r' : 'sj-slide-l'); }
+    paint(view, prev !== n);
+  };
   function tabBar(view) {
-    var bar = el('div', 'sj-tabs'); bar.setAttribute('role', 'tablist');
+    var bar = el('div', 'sj-tabs has-ind'); bar.setAttribute('role', 'tablist');
     [[1, '내 정보'], [2, '저장 공간'], [3, '업적']].forEach(function (t) {
       var b = el('button', '', T(t[1])); b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('data-tab', t[0]);
       b.onclick = function () { window.SJ_acctTab(t[0]); };
       b.onkeydown = function (e) { if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return; e.preventDefault(); var nx = (t[0] + (e.key === 'ArrowRight' ? 0 : 1)) % 3 + 1; window.SJ_acctTab(nx); var o = bar.querySelector('[data-tab="' + nx + '"]'); if (o) o.focus(); };
       bar.appendChild(b);
     });
+    var ind = el('span', 'sj-tab-ind'); ind.setAttribute('aria-hidden', 'true'); bar.appendChild(ind);
     return bar;
   }
   // ---- 저장 공간 탭(2027-01-01 운영자): 서버·이 기기 두 칸을 겹치지 않게 하나로. Pro·체험은 서버 사용량, 무료는 이 기기 사용량 하나만 보이고
