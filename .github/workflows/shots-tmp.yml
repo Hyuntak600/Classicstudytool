@@ -12,16 +12,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
-      - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk fonts-noto-core
+      - run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk fonts-noto-core ffmpeg
       - run: pip install playwright pillow && python -m playwright install --with-deps chromium
       - run: |
           git worktree add ../before 0842ea72~1
-          git worktree add --detach ../main origin/main
+          git worktree add --detach ../main 2425ad82
           python -m http.server 8003 --directory ../main >/dev/null 2>&1 &
           python -m http.server 8001 --directory . >/dev/null 2>&1 &
           python -m http.server 8002 --directory ../before >/dev/null 2>&1 &
           sleep 3
-          python .shots/login.py
+          python .shots/tour.py
       - if: always()
         run: |
           git config user.name shots && git config user.email shots@users.noreply.github.com
