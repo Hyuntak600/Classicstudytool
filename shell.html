@@ -27655,6 +27655,10 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 #view-account #sjStoreSec .sj-ac-val{margin:0;font:600 15px/1.5 var(--sans);color:#EDE9E2;font-variant-numeric:tabular-nums}
 /* ===== 첫 안내(2026-12-29 운영자): 닉네임을 정한 직후 축하 한 장면 → 언어 고르기 → 책 → 1장 → 단어 → 직접 쓰기 → 저장. 색은 단어장(먹색·청금)과 같게, 금색 없음 ===== */
 #sjTour{--tr-ink:#1b1a18;--tr-on:#EDE9E2;--tr-on2:#A8A299;--tr-lap:139,164,224}
+#sjTour{position:relative;z-index:8000}
+#sjTour.tr-in{animation:trFade .3s ease-out}
+@keyframes trFade{from{opacity:0}}
+html[data-motion="off"] #sjTour.tr-in{animation:none}
 #sjGreet{position:fixed;inset:0;z-index:8001;width:100%;margin:0;padding:0 20px;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#1b1a18;cursor:pointer;--k:1.2;transition:opacity .45s}
 #sjGreet.out{opacity:0;pointer-events:none}
 .tg-shelf{display:flex;align-items:flex-end;gap:3px}
@@ -27722,7 +27726,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
   var CODE = { langHe: 'he', langGrc: 'grc', langLa: 'la', langEs: 'es', langPt: 'pt', langZh: 'zh' };
   var BOOKS6 = [['א', 42, 160, '#3b342a', '217,203,174'], ['Ω', 46, 186, '#2c4d3d', '133,211,171'], ['L', 38, 170, '#66221d', '239,138,127'],
     ['Ñ', 44, 150, '#543b29', '227,173,116'], ['Ã', 40, 178, '#344f7c', '143,176,245'], ['文', 44, 164, '#413c4e', '191,176,240']];
-  var N = 11, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0;
+  var N = 11, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0, ready = '', lastAt = '', waited = 0;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function visible(n) { if (!n || !n.isConnected) return false; var r = n.getBoundingClientRect(); return r.width > 2 && r.height > 2 && getComputedStyle(n).visibility !== 'hidden'; }
@@ -27781,7 +27785,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     hole = el('div', 'tr-hole'); ring = el('div', 'tr-ring'); box = el('div', 'tr-box'); box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite');
     hole.hidden = ring.hidden = box.hidden = true;
     root.appendChild(hole); root.appendChild(ring); root.appendChild(box); document.body.appendChild(root);
-    step = 0; lang = ''; shown = ''; missing = 0;
+    step = 0; lang = ''; shown = ''; missing = 0; ready = lastAt = ''; waited = 0;
     greet(name, function () {
       if (!root) return;
       if (typeof showView === 'function') showView('view-hub');
@@ -27955,6 +27959,27 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     }
   }
 
+  // 화면이 아직 움직이는 중인지(들어오는 애니메이션). 끝없이 도는 것과 손을 올릴 때의 전환(transition)은 치지 않는다
+  function moving(n) {
+    if (!document.getAnimations) return false;
+    var v = n.closest('.view') || n;
+    return document.getAnimations().some(function (a) {
+      var e = a.effect, t = e && e.target;
+      if (!t || a.playState !== 'running' || (window.CSSTransition && a instanceof CSSTransition)) return false;
+      return v.contains(t) && e.getComputedTiming().iterations !== Infinity;
+    });
+  }
+  // 새 단계의 파란 테두리는 화면이 다 들어와 멈춘 뒤에 띄운다(2027-01-01 운영자: 테두리가 먼저 뜨고 그 안이 채워져 어색했다). 5초가 지나면 그냥 띄운다
+  function settling(s, first) {
+    var sig = s.key + '|' + lang; if (sig === ready) return false;
+    var u = union(s.spot), at = sig + [u.left, u.top, u.right, u.bottom].map(Math.round).join(',');
+    var busy = !!$('#sjGreet') || at !== lastAt || moving(first); lastAt = at;
+    if (busy && ++waited < 34) return true;
+    ready = sig; waited = 0;
+    root.classList.remove('tr-in'); void root.offsetWidth; root.classList.add('tr-in');
+    return false;
+  }
+
   function tick() {
     if (!root || !step) return;
     var s = look(); if (!s || !root) return;
@@ -27969,6 +27994,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       return;
     }
     missing = 0;
+    if (settling(s, first)) { hole.hidden = ring.hidden = box.hidden = true; cells([]); return; }
     draw(s); box.hidden = false;
     var vh = window.innerHeight, vw = window.innerWidth, r = union(s.spot);
     // 책장이 펼쳐지며 대상이 화면 밖으로 밀린 채 1초쯤 있으면 다시 데려온다
