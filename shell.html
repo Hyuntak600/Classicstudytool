@@ -17710,9 +17710,17 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   var FOLD_MS = 300;
   function opened(head) { head.dispatchEvent(new CustomEvent('uv-open', { bubbles: true })); }
   function fold(el, head, done) {
+    clearTimeout(el._uvLateT); el._uvLateT = 0; el.classList.remove('uv-opening');
     el.classList.remove('open'); el.classList.add('uv-closing'); head.setAttribute('aria-expanded', 'false');
     clearTimeout(el._uvFold);
-    el._uvFold = setTimeout(function () { el._uvFold = 0; el.classList.remove('uv-closing'); done(); }, FOLD_MS);
+    el._uvFold = setTimeout(function () {
+      el._uvFold = 0; el.classList.remove('uv-closing');
+      if (el.classList.contains('lang')) {
+        el.querySelectorAll('.shelf.open').forEach(function (sh) { sh.classList.remove('open'); var h = sh.querySelector('.shelf-head'); if (h) h.setAttribute('aria-expanded', 'false'); });
+        el.querySelectorAll('.lang-body.uv-late').forEach(function (b) { b.classList.remove('uv-late'); b.style.removeProperty('--uv-d'); });
+      }
+      done();
+    }, FOLD_MS);
   }
   // 열리는 칸 안에 이미 열려 있던 갈래는 제 이름이 다 찍힌 뒤에 보인다(--uv-d, 모양은 sj-patch-jump-css). 다 그린 뒤 표시를 걷는다
   function lateNest(g) {
@@ -17725,7 +17733,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
       var t0 = parseFloat(getComputedStyle(sl).getPropertyValue('--uv-t0')) || .15;
       Array.prototype.forEach.call(sl.children, function (s, i) { if (s.classList.contains('open')) walk(s, base + t0 + Math.min(i, 7) * .11 + .65); });
     })(g, 0);
-    g.classList.add('uv-opening');
+    g.classList.remove('uv-opening'); void g.offsetWidth; g.classList.add('uv-opening');
     g._uvLateT = setTimeout(function () { g.classList.remove('uv-opening'); marked.forEach(function (b) { b.classList.remove('uv-late'); b.style.removeProperty('--uv-d'); }); }, 4000);
   }
   function unfold(el) { if (el._uvFold) { clearTimeout(el._uvFold); el._uvFold = 0; } el.classList.remove('uv-closing'); }
@@ -18225,15 +18233,15 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 /* 펼침: ㄱ자 연결선 → 줄기가 위에서 아래로 → 가지 → 이름이 찍힌다. 마디마다 0.11초 */
 #view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.sub-list::before,#view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.book-row::before{animation:uvElbow .32s linear .2s backwards}
 #view-hub .bookshelf>.lang.open>.lang-body>.lang-body-inner>.book-row::after{animation:uvTrunk .4s linear .5s backwards}
-#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::before{animation:uvTrunk .11s linear backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t0) + var(--uv-i,0) * .11s)}
-#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::after{animation:uvBranch .16s linear backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t0) + var(--uv-i,0) * .11s + .09s)}
-#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head .lang-text{animation:uvInk .45s var(--uv-ease) backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t0) + var(--uv-i,0) * .11s + .2s)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::before{animation:uvTrunk .09s linear backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t0) + var(--uv-i,0) * .09s)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head::after{animation:uvBranch .14s linear backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t0) + var(--uv-i,0) * .09s + .06s)}
+#view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.sub-list>.lang.sub>.lang-head .lang-text{animation:uvInk .32s var(--uv-ease) backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t0) + var(--uv-i,0) * .09s + .12s)}
 #view-hub .bookshelf .lang.open>.lang-body>.lang-body-inner>.book-row>.shelf>.shelf-head{animation:uvCover .5s var(--uv-ease) backwards;animation-delay:calc(var(--uv-d,0s) + var(--uv-t1,.15s) + min(var(--uv-j,0), 14) * 61.8ms)}
 #view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.book-row{--uv-t1:.6s}
 @keyframes uvElbow{0%{clip-path:inset(0 0 100% calc(100% - 2px))}35%{clip-path:inset(0 0 0 calc(100% - 2px))}100%{clip-path:inset(0 0 0 0)}}
 @keyframes uvTrunk{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @keyframes uvBranch{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes uvInk{from{clip-path:inset(-8px 100% -8px 0)}to{clip-path:inset(-8px 0 -8px 0)}}
+@keyframes uvInk{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
 /* 표지는 투명도·위치만 바꾼다(2026-12-24): clip-path 는 표지 수십 장을 프레임마다 다시 그려, 책이 많은 칸(히브리어)을 열 때 멈칫했다 */
 @keyframes uvCover{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
 /* 모든 표지가 위에서 아래로 같은 리듬으로 나타난다(예전 nth-child(n+11) animation:none 은 3줄째부터 먼저 떠 있어 1·2줄만 늦게 로딩되는 것처럼 보였다) */
