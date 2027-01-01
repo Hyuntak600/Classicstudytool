@@ -17981,7 +17981,7 @@ if(!st||!how||!pick)return;st.insertBefore(how,st.firstChild);st.insertBefore(pi
   box.querySelector('#sjSizeReset').addEventListener('click', function () { v = { box: 100, width: 100, text: 100, ver: 2 }; save(); });
   function hubOnly() { var h = document.getElementById('view-hub'); box.classList.toggle('no-hub', !(h && h.classList.contains('active'))); }   // 상자 크기는 서재 책장에만 걸리므로 다른 화면에서는 보이지 않게(운영자 2026-12-22 "아무것도 안 된다")
   open.addEventListener('click', function (e) { e.stopPropagation(); hubOnly(); box.hidden = !box.hidden; sync(); });
-  document.addEventListener('pointerdown', function (e) { if (!box.hidden && !box.contains(e.target) && e.target !== open) box.hidden = true; }, true);
+  document.addEventListener('pointerdown', function (e) { var m = document.getElementById('navMoreMenu'); if (m && m.contains(box)) { if (!box.hidden && !m.contains(e.target) && !(e.target.closest && e.target.closest('#navMoreBtn'))) box.hidden = true; return; } if (!box.hidden && !box.contains(e.target) && !open.contains(e.target)) box.hidden = true; }, true);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.hidden = true; });
 })();
 </script>
