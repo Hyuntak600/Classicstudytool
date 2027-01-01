@@ -16215,10 +16215,10 @@ function ensureDlg() {
   var d = document.createElement('div'); d.id = 'sjExpOv'; d.className = 'sj-ov';
   d.setAttribute('data-cite-mode', 'in');
   d.innerHTML = '<div class="sj-card" role="dialog" aria-modal="true" aria-label="인용"><div class="sj-hd"><div class="sj-hd-t"><h3>인용</h3><p class="sj-cite" id="sjCite" data-noi18n></p></div><button class="sj-x" type="button" aria-label="닫기">×</button></div><div class="sj-bd"><p class="sj-st" id="sjNone">구절은 작품의 권 화면에서 열면 내보낼 수 있어요.</p><div id="sjPass">' +
-    '<div class="sj-hero-box"><div class="sj-hero-top"><b id="sjHeroLbl">본문 인용</b></div><div class="sj-hero-body"><div class="sj-out-v" id="sjInText" data-noi18n></div><div class="sj-out-v" id="sjBib" data-noi18n></div></div><div class="sj-hero-bot"><button type="button" class="sj-cite-swap" id="sjCiteSwap" aria-label="인용 형식 전환">⇄ 참고문헌</button></div></div>' +
+    '<div class="sj-hero-box"><div class="sj-hero-top"><b id="sjHeroLbl">본문 인용</b><span class="sj-edit-hint">클릭해 직접 수정</span></div><div class="sj-hero-body"><div class="sj-out-v" id="sjInText" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" data-noi18n></div><div class="sj-out-v" id="sjBib" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" data-noi18n></div></div><div class="sj-hero-bot"><button type="button" class="sj-cite-swap" id="sjCiteSwap" aria-label="인용 형식 전환">⇄ 참고문헌</button></div></div>' +
     '<div class="sj-cfg"><div class="sj-row sj-row-rng"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label></div>' +
     '<div class="sj-row sj-row-2"><label>인용할 글 <select id="sjTr"><option value="none">원문</option><option value="mine">원문과 내 번역</option></select></label><label>양식 <select id="sjStyle">' + CITE_STYLES.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + '</option>'; }).join('') + '</select></label></div>' +
-    '<div class="sj-row" id="sjNameRow"><label>번역자 <input id="sjName" type="text" autocomplete="name" placeholder="비우면 ‘필자 역’"></label></div></div>' +
+    '<div class="sj-row" id="sjNameRow"><label>번역자 <input id="sjName" type="text" maxlength="120" autocomplete="name" placeholder="비우면 ‘필자 역’"></label></div></div>' +
     '<div class="sj-ft"><p class="sj-st" id="sjSt" aria-live="polite"></p><div class="sj-btns"><button type="button" class="sj-btn sj-btn-sec" id="sjMd">.md</button><button type="button" class="sj-btn sj-btn-sec" id="sjDocx">.docx (대역 표)</button><button type="button" class="sj-btn sj-btn-pri" id="sjCopyMain" data-copy="in">복사</button></div></div></div></div>' +
     '</div>';
   document.body.appendChild(d);
@@ -16232,7 +16232,9 @@ function ensureDlg() {
     refresh();
   }); });
   $('#sjName').value = lsGet('sjCiteName', '');
-  $('#sjName').addEventListener('input', function () { lsSet('sjCiteName', $('#sjName').value.trim()); refresh(); });
+  $('#sjName').addEventListener('input', function () { var cv = (window.SJ_cleanPlain ? SJ_cleanPlain($('#sjName').value, 120) : $('#sjName').value.slice(0, 120)).trim(); if ($('#sjName').value !== cv && $('#sjName').value.length > 120) $('#sjName').value = cv; lsSet('sjCiteName', cv); refresh(); });
+  if (window.SJ_bindPlainEdit) SJ_bindPlainEdit(d, '#sjInText,#sjBib', 8000);
+  ['in', 'bib'].forEach(function (k) { var el = $(k === 'bib' ? '#sjBib' : '#sjInText'); if (el) el.addEventListener('input', function () { var raw = el.textContent || '', cl = window.SJ_cleanPlain ? SJ_cleanPlain(raw, 8000) : raw.slice(0, 8000); if (raw.length > 8000) el.textContent = cl; CITE_EDITED[k] = cl; }); });
   var swapB = $('#sjCiteSwap'), copyMain = $('#sjCopyMain'), heroLbl = $('#sjHeroLbl');
   function setCiteMode(m) { var T = window.SJ_t || function (x) { return x; }; d.setAttribute('data-cite-mode', m); if (copyMain) copyMain.setAttribute('data-copy', m); if (heroLbl) heroLbl.textContent = T(m === 'bib' ? '참고문헌' : '본문 인용'); if (swapB) swapB.textContent = '⇄ ' + T(m === 'bib' ? '본문 인용' : '참고문헌'); }
   if (swapB) swapB.onclick = function () { setCiteMode(d.getAttribute('data-cite-mode') === 'bib' ? 'in' : 'bib'); };
@@ -16258,8 +16260,9 @@ function citeOf(rows) {
   var c = f(S.book, a); return rows.length > 1 && z !== a ? c + '–' + z.replace(/^\d+[-–]/, '') : c;
 }
 function status(t) { $('#sjSt').textContent = t; }
-var LAST = null;
+var LAST = null, CITE_EDITED = { in: null, bib: null };
 function refresh() {
+  CITE_EDITED.in = CITE_EDITED.bib = null;
   var r = getRows(), st = $('#sjStyle').value;
   var wm = workMeta(S.workKey), wt = titleIn(wm, uiL());   // 맨 위 줄은 화면 언어의 작품 이름(Hom. Il. 같은 약어는 아래 인용문에서만)
   $('#sjCite').textContent = (wt ? wt + ' ' + locOf(r) : citeOf(r)) + ' · ' + SJ_f('{0}행', r.length);
@@ -16269,7 +16272,11 @@ function refresh() {
 }
 function doCopy(which) {
   if (!LAST) return;
-  var h = which === 'bib' ? LAST.bib : LAST.inText, t = htmlText(h), ok = function () { status(TT('복사했어요')); }, bad = function () { status(TT('복사에 실패했어요. 브라우저 권한을 확인해 주세요.')); };
+  if (window.SJ_gate && !SJ_gate('cite-copy', 500, 20)) { status(TT('잠시 후 다시 시도해 주세요.')); return; }
+  var ed = which === 'bib' ? CITE_EDITED.bib : CITE_EDITED.in;
+  var ok = function () { status(TT('복사했어요')); }, bad = function () { status(TT('복사에 실패했어요. 브라우저 권한을 확인해 주세요.')); };
+  if (ed != null) { var pt = window.SJ_cleanPlain ? SJ_cleanPlain(ed, 8000) : String(ed).slice(0, 8000); copyText(pt).then(ok, bad); return; }
+  var h = which === 'bib' ? LAST.bib : LAST.inText, t = htmlText(h);
   // 워드·한글에 붙이면 기울임이 살도록 html 도 같이 넣는다
   if (navigator.clipboard && window.ClipboardItem && window.isSecureContext) {
     navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([h], { type: 'text/html' }), 'text/plain': new Blob([t], { type: 'text/plain' }) })]).then(ok, function () { copyText(t).then(ok, bad); });
@@ -16278,15 +16285,17 @@ function doCopy(which) {
 function fname(c, ext) { return 'unstolen_' + c.replace(/[^\w\-.]+/g, '_').replace(/_+/g, '_') + '.' + ext; }
 function trHead() { return trMode() === 'app' ? TT('앱 번역') : TT('내 번역'); }
 function doMd() {
+  if (window.SJ_gate && !SJ_gate('cite-md', 1200, 10)) { status(TT('잠시 후 다시 시도해 주세요.')); return; }
   var r = getRows(), c = citeOf(r), has = trMode() !== 'none', cl = function (t) { return String(t).replace(/\|/g, '\\|').replace(/\n/g, ' '); };
-  var rtl = (WORK[S.workKey] || {}).rtl, bib = LAST ? htmlText(LAST.bib) : '';
+  var rtl = (WORK[S.workKey] || {}).rtl, bib = CITE_EDITED.bib != null ? (window.SJ_cleanPlain ? SJ_cleanPlain(CITE_EDITED.bib, 8000) : String(CITE_EDITED.bib).slice(0, 8000)) : (LAST ? htmlText(LAST.bib) : '');
   var md = '# ' + c + '\n\n' + (has ? '| ' + TT('원문') + ' | ' + trHead() + ' |\n|---|---|\n' : '| ' + TT('원문') + ' |\n|---|\n') +
     r.map(function (x) { var o = (rtl ? '<span dir="rtl">' + cl(x.text) + '</span>' : cl(x.text)); return '| ' + x.n + '  ' + o + (has ? ' | ' + cl(x.tr) : '') + ' |'; }).join('\n') + '\n' + (bib ? '\n' + bib + '\n' : '');
   download(fname(c, 'md'), 'text/markdown;charset=utf-8', '﻿' + md); status(TT('.md 파일을 내려받았어요.'));
 }
 function doDocx() {
+  if (window.SJ_gate && !SJ_gate('cite-docx', 1200, 10)) { status(TT('잠시 후 다시 시도해 주세요.')); return; }
   var r = getRows(), c = citeOf(r);
-  try { DOCFOOT = LAST ? htmlText(LAST.bib) : ''; download(fname(c, 'docx'), 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', docxBlob(S, r, c, trMode() !== 'none')); status(TT('.docx 파일을 내려받았어요.')); }
+  try { DOCFOOT = CITE_EDITED.bib != null ? (window.SJ_cleanPlain ? SJ_cleanPlain(CITE_EDITED.bib, 8000) : String(CITE_EDITED.bib).slice(0, 8000)) : (LAST ? htmlText(LAST.bib) : ''); download(fname(c, 'docx'), 'application/vnd.openxmlformats-officedocument.wordprocessingml.document', docxBlob(S, r, c, trMode() !== 'none')); status(TT('.docx 파일을 내려받았어요.')); }
   catch (e) { status(TT('docx 생성에 실패했어요') + ': ' + e.message); }
 }
 window.SJ_openExport = function () {   // 지금 보는 권의 구절 인용·내보내기(Anki 는 단어장 화면에서)
@@ -18820,9 +18829,9 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
     if (!lines.length) { SJ_notify('이 권의 원문을 불러오지 못했어요.'); return; }
     close('sjPrintDlg');
     var d = document.createElement('div'); d.id = 'sjPrintDlg'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-labelledby', 'sjPrintH');
-    var ra = 1, rb = Math.min(lines.length, 30), anc = null;   // 범위: 처음·끝 행(바둑판에서 눌러 정함). anc 는 처음만 누른 상태
+    var ra = 1, rb = Math.min(lines.length, 30), anc = null, edits = {};   // 범위·임시 수정본(서버로 보내지 않음)
     d.innerHTML = '<div class="box"><div class="pr-hd"><div class="pr-hd-t"><h2 id="sjPrintH">워크시트 인쇄</h2><span class="pr-hd-sub" id="sjPRs" data-noi18n></span></div><button type="button" class="pr-x" data-a="x" aria-label="닫기">×</button></div><div class="pr-bd">'
-      + '<div class="pr-hero"><div class="pr-hero-top"><b>미리보기</b></div><div class="pr-tray"><div class="pr-pv" id="sjPV" aria-live="polite"></div></div></div>'
+      + '<div class="pr-hero"><div class="pr-hero-top"><b>미리보기</b><span class="sj-edit-hint">클릭해 직접 수정</span></div><div class="pr-tray"><div class="pr-pv" id="sjPV" aria-live="polite"></div></div></div>'
       + '<div class="pr-cfg"><div class="pr-cfg-row"><label class="pr-rng-wrap">범위 <button type="button" class="pr-rng" id="sjPR" aria-expanded="false" aria-controls="sjPG"><span id="sjPRt"></span><i aria-hidden="true"></i></button></label>'
       + ((window.UI_LANG || 'ko') === 'ko' ? '<label class="pr-ck"><input type="checkbox" id="sjPT"><i aria-hidden="true"></i><span>번역 같이</span></label>' : '')
       + '<label class="pr-num">필기 줄 <span class="pr-step"><button type="button" class="pr-sb" data-step="-1" aria-label="줄이기">−</button><input type="number" id="sjPN" min="0" max="6" value="2"><button type="button" class="pr-sb" data-step="1" aria-label="늘리기">+</button></span></label></div>'
@@ -18861,15 +18870,19 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
       var a = ra, b = rb; if (a == null) { $('#sjPV').innerHTML = ''; return; }
       a = Math.max(1, Math.min(a, lines.length)); b = Math.max(1, Math.min(b, lines.length));
       var wt = !!($('#sjPT') && $('#sjPT').checked), n = Math.max(0, Math.min(6, +$('#sjPN').value || 0)), rtl = isRtl(ch.workKey), font = fontOf(), out = '';
+      var safeFont = font.replace(/[^a-zA-Z0-9 ,"'\-]/g, '') || 'serif';
       for (var i = a - 1; i < Math.min(b, a + 2); i++) {
-        var l = lines[i], txt = (l.words || []).map(function (w) { return w.g; }).join(gap(l.words)).normalize('NFC');
-        out += '<div class="ln"><div class="ref">' + esc(fmtRef(l.ref, ch.workKey, ch.book)) + '</div><div class="tx" dir="' + (rtl ? 'rtl' : 'ltr') + '" style="font-family:' + esc(font) + '">' + esc(txt) + '</div>'
-          + (wt && l.trans ? '<div class="tr">' + esc(l.trans) + '</div>' : '') + (n ? '<div class="rule" style="--n:' + n + '"></div>' : '') + '</div>';
+        var l = lines[i], ed = edits[i] || {}, txt = ed.tx != null ? ed.tx : (l.words || []).map(function (w) { return w.g; }).join(gap(l.words)).normalize('NFC');
+        var trt = ed.tr != null ? ed.tr : (l.trans || '');
+        out += '<div class="ln"><div class="ref">' + esc(fmtRef(l.ref, ch.workKey, ch.book)) + '</div><div class="tx" contenteditable="plaintext-only" spellcheck="false" data-ei="' + i + '" data-ef="tx" dir="' + (rtl ? 'rtl' : 'ltr') + '" style="font-family:' + esc(safeFont) + '">' + esc(txt) + '</div>'
+          + (wt && (trt || ed.tr != null) ? '<div class="tr" contenteditable="plaintext-only" spellcheck="false" data-ei="' + i + '" data-ef="tr">' + esc(trt) + '</div>' : '') + (n ? '<div class="rule" style="--n:' + n + '"></div>' : '') + '</div>';
       }
       if (b - a + 1 > 3) out += '<p class="more">… ' + (window.SJ_f ? SJ_f('{0}행', b - a + 1) : (b - a + 1)) + '</p>';
       $('#sjPV').innerHTML = out;
     }
-    d.addEventListener('input', pv); d.addEventListener('change', pv); d.addEventListener('click', rangeClick);
+    if (window.SJ_bindPlainEdit) SJ_bindPlainEdit(d, '.pr-pv .tx,.pr-pv .tr', 4000);
+    d.addEventListener('input', function (e) { var el = e.target && e.target.closest && e.target.closest('[data-ei]'); if (el) { var idx = +el.getAttribute('data-ei'), f = el.getAttribute('data-ef'), max = f === 'tr' ? 4000 : 2000, raw = el.textContent || '', cl = window.SJ_cleanPlain ? SJ_cleanPlain(raw, max) : raw.slice(0, max); if (raw.length > max) el.textContent = cl; (edits[idx] = edits[idx] || {})[f] = cl; return; } pv(); });
+    d.addEventListener('change', pv); d.addEventListener('click', rangeClick);
     d.addEventListener('pointerover', function (e) { if (anc == null) return; var c = e.target.closest && e.target.closest('.pg'), g = $('#sjPG'); if (!c || !g) return; var hn = +c.getAttribute('data-n'), lo = Math.min(anc, hn), hi = Math.max(anc, hn); [].forEach.call(g.children, function (x) { var m = +x.getAttribute('data-n'); x.classList.toggle('hov', m >= lo && m <= hi); }); });
     d.addEventListener('pointerleave', function () { var g = $('#sjPG'); if (g) [].forEach.call(g.children, function (x) { x.classList.remove('hov'); }); }, true);
     d.addEventListener('click', function (e) {
@@ -18877,19 +18890,24 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
       if (sb) { var inp = $('#sjPN'); if (inp) { var nv = Math.max(0, Math.min(6, (+inp.value || 0) + (+sb.getAttribute('data-step') || 0))); inp.value = nv; pv(); } return; }
       var a = e.target.getAttribute && e.target.getAttribute('data-a');
       if (e.target === d || a === 'x') close('sjPrintDlg');
-      if (a === 'p' && ra != null && anc == null) { doPrint(ch, lines, ra, rb, !!($('#sjPT') && $('#sjPT').checked), Math.max(0, Math.min(6, +$('#sjPN').value || 0))); close('sjPrintDlg'); }
+      if (a === 'p' && ra != null && anc == null) { if (window.SJ_gate && !SJ_gate('print-run', 1500, 8)) { SJ_notify('잠시 후 다시 시도해 주세요.'); return; } doPrint(ch, lines, ra, rb, !!($('#sjPT') && $('#sjPT').checked), Math.max(0, Math.min(6, +$('#sjPN').value || 0)), edits); close('sjPrintDlg'); }
     });
     document.body.appendChild(d); paintRange(); pv(); $('#sjPR').focus();
   }
-  function doPrint(ch, lines, a, b, withTrans, n) {
+  function doPrint(ch, lines, a, b, withTrans, n, edits) {
     if (a > b) { var t = a; a = b; b = t; }
+    edits = edits || {};
     var v = document.getElementById(ch.viewId), h = v && v.querySelector('h1'), rtl = isRtl(ch.workKey);
-    var w0 = v && v.querySelector('.line-block:not(.dehyd) .word, .line-block:not(.dehyd) [class*="word"]'), font = w0 ? getComputedStyle(w0).fontFamily : 'serif';
+    var w0 = v && v.querySelector('.line-block:not(.dehyd) .word, .line-block:not(.dehyd) [class*="word"]'), font = ((w0 ? getComputedStyle(w0).fontFamily : 'serif').replace(/[^a-zA-Z0-9 ,"'\-]/g, '')) || 'serif';
     var out = '<h1>' + esc(h ? h.textContent.replace(/\s+/g, ' ').trim() : '') + '</h1><p class="meta">' + esc(fmtRef(lines[a - 1].ref, ch.workKey, ch.book)) + ' – ' + esc(fmtRef(lines[b - 1].ref, ch.workKey, ch.book)) + ' · Unstolen</p>';
     for (var i = a - 1; i < b && i < lines.length; i++) {
-      var l = lines[i], txt = (l.words || []).map(function (w) { return w.g; }).join(gap(l.words)).normalize('NFC');
+      var l = lines[i], ed = edits[i] || {};
+      var rawTxt = ed.tx != null ? ed.tx : (l.words || []).map(function (w) { return w.g; }).join(gap(l.words)).normalize('NFC');
+      var txt = window.SJ_cleanPlain ? SJ_cleanPlain(rawTxt, 2000) : String(rawTxt).slice(0, 2000);
+      var rawTr = ed.tr != null ? ed.tr : (l.trans || '');
+      var trt = window.SJ_cleanPlain ? SJ_cleanPlain(rawTr, 4000) : String(rawTr).slice(0, 4000);
       out += '<div class="ln"><div class="ref">' + esc(fmtRef(l.ref, ch.workKey, ch.book)) + '</div><div class="tx" dir="' + (rtl ? 'rtl' : 'ltr') + '" style="font-family:' + esc(font) + '">' + esc(txt) + '</div>'
-        + (withTrans && l.trans ? '<div class="tr">' + esc(l.trans) + '</div>' : '') + (n ? '<div class="rule" style="--n:' + n + '"></div>' : '') + '</div>';
+        + (withTrans && trt ? '<div class="tr">' + esc(trt) + '</div>' : '') + (n ? '<div class="rule" style="--n:' + n + '"></div>' : '') + '</div>';
     }
     var p = $('#sjPrint'); p.innerHTML = out;
     document.documentElement.classList.add('sj-printing');
@@ -23131,6 +23149,9 @@ dialog.sj-ask button:focus-visible{outline:2px solid var(--text-main);outline-of
 :root[data-theme="dark"] #sjExpOv .sj-hero-box{box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
 #sjExpOv .sj-hero-top{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px}
 #sjExpOv .sj-hero-top b{font:600 11.5px/1 var(--sans);letter-spacing:.05em;color:var(--text-sub)}
+:is(#sjExpOv,#sjPrintDlg) .sj-edit-hint{font:500 11px/1 var(--sans);color:var(--text-sub);opacity:.78}
+:is(#sjExpOv .sj-hero-body .sj-out-v,#sjPrintDlg .pr-pv .tx,#sjPrintDlg .pr-pv .tr)[contenteditable]{cursor:text;border-radius:4px;transition:box-shadow .15s,background .15s}
+:is(#sjExpOv .sj-hero-body .sj-out-v,#sjPrintDlg .pr-pv .tx,#sjPrintDlg .pr-pv .tr)[contenteditable]:focus{outline:0;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 40%,transparent)}
 #sjExpOv .sj-hero-body{flex:1 1 auto;min-height:112px;max-height:260px;overflow:auto}
 #sjExpOv .sj-hero-body .sj-out-v{max-height:none;overflow:visible;padding:0;border:0;background:none;font:17.5px/1.72 var(--serif);color:var(--text-main);user-select:text;overflow-wrap:anywhere;animation:sjCiteSwapIn .18s ease}
 @keyframes sjCiteSwapIn{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
@@ -28532,6 +28553,59 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
     }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
+<script id="sj-edit-sec-js">
+(function () {
+  var RE_CTRL = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F\u202A-\u202E\u2066-\u2069]/g;
+  function cleanPlain(v, max) {
+    var t = String(v == null ? "" : v).normalize ? String(v == null ? "" : v).normalize("NFC") : String(v == null ? "" : v);
+    t = t.replace(/\r\n?/g, "\n").replace(RE_CTRL, "");
+    var lim = max > 0 ? max : 8000;
+    return t.length > lim ? t.slice(0, lim) : t;
+  }
+  var gates = {};
+  function gate(key, gapMs, maxPerMin) {
+    var now = Date.now(), g = gates[key] || (gates[key] = { last: 0, ts: [] });
+    if (gapMs && now - g.last < gapMs) return false;
+    g.ts = g.ts.filter(function (x) { return now - x < 60000; });
+    if (maxPerMin && g.ts.length >= maxPerMin) return false;
+    g.last = now; g.ts.push(now);
+    return true;
+  }
+  function bindPlainEdit(root, sel, maxLen) {
+    if (!root || root._sjPlainBound) return;
+    root._sjPlainBound = true;
+    root.addEventListener("drop", function (e) {
+      if (e.target && e.target.closest && e.target.closest(sel)) e.preventDefault();
+    });
+    root.addEventListener("paste", function (e) {
+      var el = e.target && e.target.closest && e.target.closest(sel);
+      if (!el) return;
+      e.preventDefault();
+      var raw = (e.clipboardData || window.clipboardData);
+      var txt = cleanPlain(raw ? raw.getData("text/plain") : "", maxLen);
+      var cur = String(el.textContent || "");
+      var room = Math.max(0, (maxLen || 8000) - cur.length);
+      var add = txt.slice(0, room);
+      if (!add) return;
+      try {
+        var selObj = window.getSelection();
+        if (selObj && selObj.rangeCount) {
+          var rg = selObj.getRangeAt(0);
+          rg.deleteContents();
+          var tn = document.createTextNode(add);
+          rg.insertNode(tn);
+          rg.setStartAfter(tn); rg.collapse(true);
+          selObj.removeAllRanges(); selObj.addRange(rg);
+        } else el.textContent = cleanPlain(cur + add, maxLen);
+      } catch (err) { el.textContent = cleanPlain(cur + add, maxLen); }
+      el.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+  }
+  window.SJ_cleanPlain = cleanPlain;
+  window.SJ_gate = gate;
+  window.SJ_bindPlainEdit = bindPlainEdit;
 })();
 </script>
 </body>
