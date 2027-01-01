@@ -6134,6 +6134,8 @@ function resolveDataUrl(fileId) {
 // 원문만 있는 작품·성경은 작품(성경은 책) 하나 = data/<lang>/<work>/data-book{name}.js 하나. 장별 파일(data-lines{name}{장}.js)이 있으면 그쪽이 우선
 // (해설을 넣어 내보낸 장 파일이 원문 묶음보다 먼저 읽힌다).
 // 같은 권을 동시에 두 번 부르면(미리 받기 + 누르기) 한 번의 읽기를 함께 쓴다. 따로 돌면 '변경분' 표시를 먼저 온 쪽이 지워 행이 빠진다(2026-12-29)
+// 원문 묶음(data-book)은 읽힐 때 그 책의 빈 장 칸을 전부 원문만 있는 행으로 채운다. 그 행은 "장 파일을 아직 안 읽음"이라 표시해 두고, 그 장을 열 때 장 파일을 읽는다(2027-01-01: 권을 넘기면 번역·풀이가 빠지던 버그)
+const __bundleRows = new WeakSet();
 const __chapterJobs = {};
 function loadChapterScript(fileId) {
   if (__chapterJobs[fileId]) return __chapterJobs[fileId];
@@ -6148,12 +6150,17 @@ function loadChapterScriptOnce(fileId) {
     delete __chapterScriptPromises[fileId];
     const bookId = 'data-book' + b.name, raw = window.__RAW_CHAPTER_DATA || {};
     if (raw[bookId] && !raw[fileId]) { delete raw[bookId]; delete __chapterScriptPromises[bookId]; }   // 데이터를 비운 뒤 다시 읽기
+    const had = new Set(Object.keys(raw));
     return loadScriptFile(bookId).then(() => {
+      const now = window.__RAW_CHAPTER_DATA, chapterKey = new RegExp('^data-lines' + b.name + '\\d+$');
+      Object.keys(now).forEach(k => { if (!had.has(k) && chapterKey.test(k)) __bundleRows.add(now[k]); });
       const data = window.__RAW_CHAPTER_DATA[fileId];
       if (!data) throw new Error(SJ_f('{0} 에 {1} 가 없습니다.', resolveDataUrl(bookId), fileId));
       return data;
     });
   };
+  const cached = (window.__RAW_CHAPTER_DATA || {})[fileId], spare = cached && __bundleRows.has(cached) ? cached : null;
+  if (spare) { delete window.__RAW_CHAPTER_DATA[fileId]; delete __chapterScriptPromises[fileId]; }
   return loadScriptFile(fileId).then(rows => {
     const raw = window.__RAW_CHAPTER_DATA;
     if (!raw['delta:' + fileId]) return rows;
@@ -6163,7 +6170,7 @@ function loadChapterScriptOnce(fileId) {
       const m = new Map(base.map(r => [r.ref, r])); rows.forEach(r => m.set(r.ref, r));
       return (raw[fileId] = Array.from(m.values()).sort((x, y) => refLineNo(x.ref) - refLineNo(y.ref)));
     });
-  }, fromBook);
+  }, spare ? () => (window.__RAW_CHAPTER_DATA[fileId] = spare) : fromBook);   // 장 파일이 없으면 묶음의 원문 그대로
 }
 function loadScriptFile(fileId) {
   if (window.__RAW_CHAPTER_DATA && window.__RAW_CHAPTER_DATA[fileId]) {
