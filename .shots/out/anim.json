@@ -1,0 +1,17 @@
+{
+ "errors": [],
+ "facts": [
+  "1280 before 1단계: highlight first 561 ms | screen animating None-None ms | samples with both 0 | ",
+  "1280 before 2단계: highlight first 57 ms | screen animating 57-1641 ms | samples with both 41 | uvBranch,uvElbow,uvInk,uvTrunk",
+  "1280 after 1단계: highlight first 683 ms | screen animating None-None ms | samples with both 0 | ",
+  "1280 after 2단계: highlight first 58 ms | screen animating 58-1641 ms | samples with both 1 | uvBranch,uvElbow,uvInk,uvTrunk",
+  "768 before 1단계: highlight first 561 ms | screen animating None-None ms | samples with both 0 | ",
+  "768 before 2단계: highlight first 63 ms | screen animating 63-1641 ms | samples with both 41 | uvBranch,uvElbow,uvInk,uvTrunk",
+  "768 after 1단계: highlight first 681 ms | screen animating None-None ms | samples with both 0 | ",
+  "768 after 2단계: highlight first 41 ms | screen animating 84-1641 ms | samples with both 0 | uvBranch,uvElbow,uvInk,uvTrunk",
+  "360 before 1단계: highlight first 567 ms | screen animating None-None ms | samples with both 0 | ",
+  "360 before 2단계: highlight first 52 ms | screen animating 52-1601 ms | samples with both 40 | uvBranch,uvElbow,uvInk,uvTrunk",
+  "360 after 1단계: highlight first 681 ms | screen animating None-None ms | samples with both 0 | ",
+  "360 after 2단계: highlight first 52 ms | screen animating 52-1601 ms | samples with both 2 | uvBranch,uvElbow,uvInk,uvTrunk"
+ ]
+}
