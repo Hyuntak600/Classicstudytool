@@ -25861,12 +25861,15 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
     var t = el.firstChild; if (!t || t.nodeType !== 3) return;
     var n = parseInt(t.nodeValue, 10); if (!/^\d+$/.test(t.nodeValue.trim()) || !(n > 0) || el._cuv === n) return;
     el._cuv = n;
-    var t0 = performance.now(), D = window.SJ_still && SJ_still() ? 1 : 700;
+    /* 단어장을 처음 열 때 무거운 계산이 화면을 0.7초 넘게 붙잡으면, 시계 기준 애니메이션은 막 그려질 때 이미 끝나 숫자가 팍 나왔다(2027-01-01).
+       그래서 '실제로 그려진 프레임'만 세고, 한 프레임에 흐르는 시간은 최대 32ms 로 제한해 항상 또르르 올라가게 한다 */
+    var D = window.SJ_still && SJ_still() ? 1 : 700, el_ = 0, last = null;
     (function step(now) {
-      var k = Math.max(0, Math.min(1, (now - t0) / D)), e = 1 - Math.pow(1 - k, 3);   /* rAF 시각이 시작 시각보다 앞서면 음수가 되어 -4 처럼 보였다(2026-12-22) */
+      if (last !== null) el_ += Math.min(32, Math.max(0, now - last)); last = now;
+      var k = Math.min(1, el_ / D), e = 1 - Math.pow(1 - k, 3);
       t.nodeValue = String(Math.round(n * e));
       if (k < 1) requestAnimationFrame(step); else t.nodeValue = String(n);
-    })(t0);
+    })(performance.now());
     t.nodeValue = '0';
   }
   function sweep(root) { (root.querySelectorAll ? root.querySelectorAll('.vh-stat b') : []).forEach(countUp); }
