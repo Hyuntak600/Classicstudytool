@@ -28105,8 +28105,8 @@ html[data-motion="off"] .tr-cell.on{animation:none}
 
 <style id="sj-ux-flow-css">
 /* 2026-12-26: 권 하단 '다음 권 / 이 권 단어 복습' 연결 바. 서재 상단 '이어서 읽기' 바는 뺐다(2026-12-31 운영자) */
-/* 서재 첫 화면 아래에 꼬리말 줄과 빈 띠가 걸쳐 보이지 않게, 서재는 화면 높이를 채우고 꼬리말은 그 아래에서 시작한다(2026-12-31 운영자) */
-html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:100vh;min-height:100dvh}
+/* 서재가 화면 높이를 다 채워 꼬리말이 아래로 밀리고 빈 공간이 생기던 것을, 꼬리말이 첫 화면 맨 밑에 바로 보이게 머리글·꼬리말 높이만큼 뺀다 */
+html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh - 260px);min-height:calc(100dvh - 260px)}
 .sj-end-flow{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:28px auto 14px;max-width:680px}
 .sj-end-flow[hidden]{display:none}
 .sj-end-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border:1px solid var(--border);border-radius:999px;background:var(--card-bg);color:var(--text-main);font:500 13.5px var(--sans);cursor:pointer;transition:border-color .2s ease,background-color .2s ease,color .2s ease}
