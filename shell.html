@@ -11834,6 +11834,7 @@ window.addEventListener('resize', updateBgArt);
 /* ---------- 읽던 행 자동 복원 ---------- */
 let __restoring = false;
 function restorePos(viewId) {
+  if (window.SJ_tour && window.SJ_tour.active && window.SJ_tour.active()) return;   // 튜토리얼 중에는 읽던 자리로 뛰지 않고 맨 위 첫 단어부터 보여 준다
   const ch = chByView(viewId), m = (readState().ch || {})[viewId];
   if (!ch || !m || !(m.idx > 0)) return;
   __restoring = true; let tries = 0;
@@ -28228,7 +28229,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     sync(); if (menu) menu.addEventListener('click', sync, true);
     b.addEventListener('click', function () { var m = document.getElementById('navMore'); if (m) m.classList.remove('open'); replay(); });
   })();
-  window.SJ_tour = { start: start, stop: stop, due: due, replay: replay };   // stop(true): 본 것으로 치지 않는다
+  window.SJ_tour = { start: start, stop: stop, due: due, replay: replay, active: function () { return !!root; } };   // stop(true): 본 것으로 치지 않는다
   try {
     if (new URLSearchParams(location.search).get('tour') === '1') {
       var run = function () { setTimeout(function () { start('책벌레'); }, 600); };
