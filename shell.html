@@ -22136,13 +22136,14 @@ function merged(localV, serverV, v) {
         if (me.store && me.store.maxBytes) {
           var sz = function (n) { return n < 1048576 ? Math.max(n > 0 ? 1 : 0, Math.round(n / 1024)) + ' KB' : (Math.round(n / 104857.6) / 10) + ' MB'; };
           var us = sec('내 저장 공간'); us.id = 'sjStoreSec';
-          var uv = el('p', 'sj-ac-val sm'); uv.textContent = sz(me.store.bytes) + ' / ' + sz(me.store.maxBytes);
-          // 원 그래프(2026-12-31 운영자): 위 '백업' 칸의 원과 같은 모양
+          // 원 그래프(2026-12-31 운영자): '백업' 칸의 원과 같은 모양. 값은 원 옆에 항목으로 한 줄씩(2027-01-01)
           var pc = Math.min(100, me.store.bytes / me.store.maxBytes * 100), C = 2 * Math.PI * 52, dash = (me.store.bytes > 0 ? Math.max(2, pc) : 0) / 100 * C;
           var um = el('div', 'st-ring sj-store-ring'); um.setAttribute('aria-hidden', 'true');
           um.innerHTML = '<svg viewBox="0 0 132 132"><circle class="st-ring-bg" cx="66" cy="66" r="52"/><circle class="st-ring-arc" cx="66" cy="66" r="52" stroke-dasharray="' + dash.toFixed(1) + ' ' + C.toFixed(1) + '"/></svg><div class="st-ring-c"><span></span></div>';
           um.querySelector('span').textContent = me.store.bytes > 0 && pc < 1 ? '<1%' : Math.round(pc) + '%';
-          var ur = el('div', 'sj-store-row'); ur.appendChild(um); ur.appendChild(uv); us.appendChild(ur);
+          var ul = el('ul', 'sj-store-list');
+          [['사용 중', sz(me.store.bytes)], ['남은 공간', sz(Math.max(0, me.store.maxBytes - me.store.bytes))], ['전체 한도', sz(me.store.maxBytes)]].forEach(function (r) { var li = el('li'); li.appendChild(el('span', '', T(r[0]))); li.appendChild(el('span', '', r[1])); ul.appendChild(li); });
+          var ur = el('div', 'sj-store-row'); ur.appendChild(um); ur.appendChild(ul); us.appendChild(ur);
           us.appendChild(el('p', 'sj-ac-note', '메모·내 번역·단어장·복습 기록이 이 계정에 보관돼요.'));
           // 크기 감각(운영자 2026-12-30): 한글 성경 한 권을 글자만 4MB 쯤으로 어림
           if (me.store.maxBytes === 52428800) us.appendChild(el('p', 'sj-ac-note', '50MB면 글자로 성경 12권 반 분량이에요. 다 채우신다면 중세 수도원의 필경사가 되셔도 되겠어요.'));
@@ -27356,12 +27357,6 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
 #view-account #sjAcctMe li{font:12px/1.4 var(--sans);text-align:center;color:#A8A299}
 #view-account #sjAcctMe li i{display:block;height:20px;margin-bottom:5px;box-sizing:border-box;border:1px solid rgba(255,255,255,.12);border-radius:3px;background:#252320}
 #view-account #sjAcctMe li.y i{background:#A8D5BA;border-color:#A8D5BA}#view-account #sjAcctMe li.t{color:#EDE9E2}
-#view-account #sjAcctStore .st-ring-row{flex-direction:row;align-items:center;gap:16px;margin:0;padding:0;background:none}
-#view-account #sjAcctStore .st-ring{width:56px;height:56px;margin:0}
-#view-account #sjAcctStore .st-ring .st-ring-c{font-size:15px}#view-account #sjAcctStore .st-ring .st-ring-c small{display:none}
-#view-account #sjAcctStore .st-text{margin:0 0 2px}
-#view-account #sjAcctStore .st-list{display:flex;flex-wrap:wrap;gap:0 16px}
-#view-account #sjAcctStore .st-list li{gap:6px;padding:0;border:0}
 #view-account #sjAcctStore #vhMore .vocab-backup-btn{min-height:36px;border:1px solid rgba(255,255,255,.18)!important}
 #view-account #sjAcctStore .vocab-backup-hint{line-height:1.6}
 /* 동기화·이 기기 자료: 한 줄씩 */
@@ -27446,7 +27441,16 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
   function put(id, parent, before) { var e = document.getElementById(id); if (!e) { e = el('div'); e.id = id; } if (e.parentNode !== parent) parent.insertBefore(e, before || null); return e; }
   function words() { var n = 0, v = {}; try { v = loadVocabData(); } catch (e) {} for (var w in v) for (var b in v[w]) if (Array.isArray(v[w][b])) n += v[w][b].length; return n; }
   function memos() { try { return collectMemos().length; } catch (e) { return 0; } }
-  function lang() { var L = window.UI_LANG || 'ko'; try { return new Intl.DisplayNames([L], { type: 'language' }).of(L); } catch (e) { return L; } }
+  // 주로 공부하는 언어(2027-01-01 운영자. 화면 언어가 아니다): 저장한 단어가 가장 많은 원문 언어, 단어가 없으면 첫 안내에서 고른 언어
+  function lang() {
+    var NAME = { grc: '그리스어', la: '라틴어', hbo: '히브리어', he: '히브리어', lzh: '한문', zh: '한문', es: '스페인어', pt: '포르투갈어' };
+    var count = {}, v = {}, best = '';
+    try { v = loadVocabData(); } catch (e) {}
+    for (var w in v) { var code = SJ_workLang(w); if (!NAME[code]) continue; for (var b in v[w]) if (Array.isArray(v[w][b]) && v[w][b].length) count[code] = (count[code] || 0) + v[w][b].length; }
+    Object.keys(count).forEach(function (c) { if (!best || count[c] > count[best]) best = c; });
+    if (!best) try { best = LS.getItem('sjStudyLang') || ''; } catch (e) {}
+    return T(NAME[best] || '아직 없어요');
+  }
   function info(store, me) {
     var box = put('sjAcctMe', store, store.firstChild), log = loadStudyLog(), did = function (d) { var r = log[dayKey(d)]; return !!(r && r[0] > 0); };
     box.textContent = '';
@@ -27454,7 +27458,7 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
     box.className = me ? '' : 'solo';
     if (me) {
       var a = el('div'), dl = el('dl'); a.appendChild(el('h3', '', T('내 정보'))); a.appendChild(dl); box.appendChild(a);
-      [['저장한 단어', words()], ['메모', memos()], ['선호 언어', lang()]].forEach(function (r) { dl.appendChild(el('dt', '', T(r[0]))); var d = el('dd', '', String(r[1])); d.setAttribute('data-noi18n', ''); dl.appendChild(d); });
+      [['저장한 단어', words()], ['메모', memos()], ['주로 공부하는 언어', lang()]].forEach(function (r) { dl.appendChild(el('dt', '', T(r[0]))); var d = el('dd', '', String(r[1])); d.setAttribute('data-noi18n', ''); dl.appendChild(d); });
     }
     var n = studyStreak(), today = did(new Date()), b = el('div'), ul = el('ul'); b.appendChild(el('h3', '', T('연속 공부'))); box.appendChild(b);
     b.appendChild(el('p', '', today ? F('{0}일째 공부하고 있어요', n) : n ? F('오늘 공부하면 {0}일째예요', n + 1) : T('오늘부터 시작해 보세요')));
@@ -27654,14 +27658,39 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 #sjNickGate :focus-visible{outline:2px solid #EDE9E2!important;outline-offset:3px}
 </style>
 <style id="sj-tour-css">
-#sjStoreSec .sj-store-row{display:flex;align-items:center;gap:16px;margin:4px 0 10px}
-#view-account #sjStoreSec .st-ring{width:56px;height:56px;margin:0}
-#view-account #sjStoreSec .st-ring .st-ring-c{font-size:14px}
-/* 내 계정 검은 판은 동기화 구획을 가로 한 줄로 배치한다. 저장 공간 칸만 세로로 쌓는다 */
-#view-account #sjStoreSec:not([hidden]){display:block;margin:4px -12px;padding:12px}
-#view-account #sjStoreSec .sj-ac-lbl{width:auto;margin:0 0 6px}
+/* 저장 공간 탭(2027-01-01 운영자): 구획 셋을 칸으로 나누고 제목 크게, 원은 단어장처럼 두껍게, 값은 원 옆에 한 줄씩. 동기화 칸은 내용만큼만 */
+#view-account #sjAcctStore>h3,#view-account #sjStoreSec .sj-ac-lbl,#view-account #sjAcctSync .sj-ac-lbl{margin:0 0 16px;font:600 21px/1.35 var(--serif);letter-spacing:.01em;color:#F4F1EA}
+#view-account #sjStoreSec:not([hidden]){display:block;margin:16px 0 0;padding:20px 22px;border:0;border-radius:10px;background:#252320}
+#view-account #sjAcctStore>h3{margin:16px 0 0;padding:20px 22px 0;border:0;border-radius:10px 10px 0 0;background:#252320}
+#view-account #sjAcctStore #vhMore{margin:0!important;padding:16px 22px 20px!important;border-radius:0 0 10px 10px!important;background:#252320!important}
+#view-account #sjAcctSync{margin:16px 0 0;padding:0;border:0}
+#view-account #sjAcctSync:empty{margin:0;padding:0}
+#view-account #sjAcctSync .sj-ac-sec:not([hidden]){justify-content:space-between;gap:6px 16px;min-height:0;padding:14px 22px;border-radius:10px;background:#252320}
+#view-account #sjAcctSync .sj-ac-sec:not([hidden])~.sj-ac-sec:not([hidden]){margin-top:16px}
+#view-account #sjAcctSync .sj-ac-lbl{flex:none;width:auto;margin:0}
+#view-account #sjAcctSync .sj-ac-sec>:is(p,.sj-ac-syncrow){flex:0 1 auto}
+#view-account #sjAcctStore :is(.st-ring-row,.sj-store-row){display:flex;flex-direction:row;align-items:center;gap:26px;margin:0;padding:0;background:none}
+#view-account #sjAcctStore .st-ring{width:118px;height:118px;margin:0}
+#view-account #sjAcctStore .st-ring circle{stroke-width:16}
+#view-account #sjAcctStore .st-ring .st-ring-c{font-size:22px}
+#view-account #sjAcctStore .st-ring .st-ring-c small{display:none}
+#view-account #sjAcctStore :is(.st-ring-info,.sj-store-list){flex:1;min-width:0}
+#view-account #sjAcctStore .st-text{margin:0 0 4px;font:600 15px/1.5 var(--sans);color:#F4F1EA}
+#view-account #sjAcctStore :is(.st-list,.sj-store-list){display:block;margin:0;padding:0;list-style:none}
+#view-account #sjAcctStore :is(.st-list,.sj-store-list) li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:8px 0;border:0;border-bottom:1px solid var(--border-soft);font:13.5px/1.45 var(--sans);color:#A8A299}
+#view-account #sjAcctStore .st-list li:nth-child(n+4),#view-account #sjAcctStore .st-list li:is(.st-top,.st-idb){display:none}
+#view-account #sjAcctStore :is(.st-list,.sj-store-list) li:is(:last-child,:nth-child(3),:has(+.st-top),:has(+.st-idb)){border-bottom:0}
+#view-account #sjAcctStore :is(.st-list,.sj-store-list) li>span:last-child{flex:none;color:#EDE9E2;font-weight:600;font-variant-numeric:tabular-nums}
 #view-account #sjStoreSec .sj-ac-note{margin:4px 0 0;font:13px/1.6 var(--sans);color:#A8A299}
-#view-account #sjStoreSec .sj-ac-val{margin:0;font:600 15px/1.5 var(--sans);color:#EDE9E2;font-variant-numeric:tabular-nums}
+#view-account #sjStoreSec .sj-store-row+.sj-ac-note{margin-top:14px}
+@media(max-width:560px){
+  #view-account #sjStoreSec:not([hidden]){padding:16px}
+  #view-account #sjAcctStore>h3{padding:16px 16px 0}
+  #view-account #sjAcctStore #vhMore{padding:14px 16px 16px!important}
+  #view-account #sjAcctSync .sj-ac-sec:not([hidden]){padding:14px 16px}
+  #view-account #sjAcctStore :is(.st-ring-row,.sj-store-row){flex-direction:column;align-items:stretch;gap:14px}
+  #view-account #sjAcctStore .st-ring{margin:0 auto}
+}
 /* ===== 첫 안내(2026-12-29 운영자): 닉네임을 정한 직후 축하 한 장면 → 언어 고르기 → 책 → 1장 → 단어 → 직접 쓰기 → 저장. 색은 단어장(먹색·청금)과 같게, 금색 없음 ===== */
 #sjTour{--tr-ink:#1b1a18;--tr-on:#EDE9E2;--tr-on2:#A8A299;--tr-lap:139,164,224}
 #sjTour{position:relative;z-index:8000}
