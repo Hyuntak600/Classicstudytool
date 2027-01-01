@@ -24098,6 +24098,10 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
 }
 /* 카드 창 v3(운영자 2026-12-22): 창을 키우면 글자·입력칸·자판도 같이 커지고 가운데로 모인다. 자판 그림은 창에 잘리지 않는다 */
 #vocabFlashModalOverlay .vocab-flash-modal-card{overflow:visible!important}
+/* 창 크기가 정해졌거나 창이 좁아도, 카드 안쪽이 창 높이를 채우고 ←→ 바는 항상 맨 밑에 붙는다(빈 베젤만 늘어나지 않게, 2027-01-01 운영자) */
+#vocabFlashModalOverlay .vocab-flash-modal-card.sj-fl-sized{display:flex;flex-direction:column}
+#vocabFlashModalOverlay .vocab-flash-modal-card.sj-fl-sized>.fc{flex:1 1 auto;min-height:0}
+#vocabFlashModalOverlay .sj-fl-sized .fc-nav{margin-top:auto!important}
 #vocabFlashModalOverlay .fc-kbd .sj-tl-tip{left:auto;right:0}
 @media (min-width:761px) and (hover:hover) and (pointer:fine){
   #vocabFlashModalOverlay .vocab-flash-modal-card.sj-fl-sized{max-width:none!important;display:flex;flex-direction:column;container-type:size;min-height:360px!important}   /* 위쪽 max-width:440px!important 가 크기 조절을 막아 세로 여백만 늘던 것을 푼다 */
