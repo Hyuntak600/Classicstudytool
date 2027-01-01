@@ -23211,8 +23211,9 @@ dialog.sj-ask button:focus-visible{outline:2px solid var(--text-main);outline-of
 #sjPrintDlg .pr-pv .more{margin:14px 0 0;padding-top:10px;border-top:1px dashed #dbd5c9;text-align:center;font:12px var(--sans);color:#7a7368}
 /* 설정 섹션: 미리보기 아래 컴팩트하게 */
 #sjPrintDlg .pr-cfg{position:relative;margin:16px 0 0;padding-top:16px;border-top:1px solid var(--border-soft,var(--border))}
-#sjPrintDlg .pr-cfg-row{display:grid;grid-template-columns:minmax(0,1.4fr) auto minmax(0,1fr);gap:10px;align-items:end}
-#sjPrintDlg .pr-cfg-row:not(:has(.pr-ck)){grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#sjPrintDlg .pr-cfg-row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+#sjPrintDlg .pr-cfg-row>.pr-rng-wrap{flex:0 1 240px;min-width:180px}
+#sjPrintDlg .pr-cfg-row>.pr-num{margin-left:auto}
 #sjPrintDlg label.pr-rng-wrap,#sjPrintDlg label.pr-num{display:flex;flex-direction:column;gap:5px;margin:0;font:600 11px/1.2 var(--sans);letter-spacing:.03em;color:var(--text-sub)}
 #sjPrintDlg .pr-rng{min-height:40px;padding:0 12px;border:1px solid var(--border);border-radius:6px;background:var(--bg);font:400 13.5px var(--sans);font-variant-numeric:tabular-nums;transition:border-color .15s,box-shadow .15s}
 #sjPrintDlg .pr-rng:hover,#sjPrintDlg .pr-rng[aria-expanded="true"]{border-color:var(--text-main);box-shadow:0 0 0 3px color-mix(in srgb,var(--text-main) 8%,transparent)}
@@ -23225,11 +23226,11 @@ dialog.sj-ask button:focus-visible{outline:2px solid var(--text-main);outline-of
 #sjPrintDlg label.pr-ck:hover{border-color:var(--text-main)}
 #sjPrintDlg .pr-ck i{width:18px;height:18px;border-radius:4px}
 #sjPrintDlg .pr-ck input:checked+i::after{left:5px;top:1px;width:5px;height:10px}
-#sjPrintDlg .pr-step{display:flex;width:100%;align-items:stretch;height:40px;border:1px solid var(--border);border-radius:6px;background:var(--bg);overflow:hidden;transition:border-color .15s}
+#sjPrintDlg .pr-step{display:inline-flex;width:auto;align-items:stretch;height:40px;border:1px solid var(--border);border-radius:6px;background:var(--bg);overflow:hidden;transition:border-color .15s}
 #sjPrintDlg .pr-step:focus-within{border-color:var(--text-main);box-shadow:0 0 0 3px color-mix(in srgb,var(--text-main) 8%,transparent)}
 #sjPrintDlg .pr-step .pr-sb{flex:none;width:36px;border:0;background:transparent;color:var(--text-main);font:400 18px/1 var(--sans);cursor:pointer;transition:background .15s}
 #sjPrintDlg .pr-step .pr-sb:hover{background:color-mix(in srgb,var(--text-main) 8%,transparent)}
-#sjPrintDlg .pr-step input[type=number]{flex:1 1 auto;min-width:42px;width:auto;min-height:0;height:100%;padding:0;border:0;border-left:1px solid var(--border-soft,var(--border));border-right:1px solid var(--border-soft,var(--border));border-radius:0;background:transparent;text-align:center;font:600 13.5px var(--sans);font-variant-numeric:tabular-nums;-moz-appearance:textfield}
+#sjPrintDlg .pr-step input[type=number]{width:42px;min-height:0;height:100%;padding:0;border:0;border-left:1px solid var(--border-soft,var(--border));border-right:1px solid var(--border-soft,var(--border));border-radius:0;background:transparent;text-align:center;font:600 13.5px var(--sans);font-variant-numeric:tabular-nums;-moz-appearance:textfield}
 #sjPrintDlg .pr-step input[type=number]::-webkit-outer-spin-button,#sjPrintDlg .pr-step input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 /* 하단 우측 통합 액션 바 */
 #sjPrintDlg .pr-ft{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin:16px 0 0;padding-top:14px;border-top:1px solid var(--border-soft,var(--border))}
@@ -23244,7 +23245,9 @@ dialog.sj-ask button:focus-visible{outline:2px solid var(--text-main);outline-of
   #sjPrintDlg .pr-bd{padding:16px 14px 14px}
   #sjPrintDlg .pr-pv{height:200px;padding:16px}
   #sjPrintDlg .pr-pv .tx{font-size:17px}
-  #sjPrintDlg .pr-cfg-row,#sjPrintDlg .pr-cfg-row:not(:has(.pr-ck)){grid-template-columns:1fr}
+  #sjPrintDlg .pr-cfg-row{flex-direction:column;align-items:stretch}
+  #sjPrintDlg .pr-cfg-row>.pr-rng-wrap{flex:none;width:100%}
+  #sjPrintDlg .pr-cfg-row>.pr-num{margin-left:0}
   #sjPrintDlg .pr-step{width:100%}
   #sjPrintDlg .pr-step input[type=number]{flex:1}
   #sjPrintDlg .pr-ft button{flex:1}
