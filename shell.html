@@ -20138,7 +20138,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     body.innerHTML = '<div class="fc-top"><span class="fc-prog" id="fcProg"></span><span aria-hidden="true">·</span><button type="button" class="fc-dir" id="fcDir"></button></div>'
       + '<div class="fc4-head" id="fcHead"><p class="fc-main" id="fcMain"></p>'
       + '<span class="fc4-ring" id="fcRing" role="img"><span id="fcArc" aria-hidden="true"></span><b id="fcScore"></b></span></div>'
-      + '<div class="fc4-meta" id="fcMeta"><span class="fc-ref" id="fcRef"></span><button type="button" class="fc4-ctx" id="fcCtx"></button><button type="button" class="fc4-ctx fc4-snd" id="fcSnd"></button></div>'
+      + '<div class="fc4-meta" id="fcMeta"><span class="fc-ref" id="fcRef"></span><button type="button" class="fc4-ctx" id="fcCtx"></button></div>'
       + '<span class="sj-pf fc-kbd fc4-box" id="fcKbd"><span class="sj-pf-l fc4-lg"><span id="fcMineL"></span></span></span>'
       + '<div class="fc4-box fc4-ans" id="fcAns"><span class="fc4-lg" id="fcAnsL"></span><button type="button" class="fc4-reveal" id="fcSkip"></button>'
       + '<div class="fc-res" id="fcRes" hidden><p class="fc-v" id="fcV"></p><p class="fc-a" id="fcA"></p><div id="fcX"></div><p class="fc-due" id="fcDue"></p></div></div>'
@@ -20147,7 +20147,6 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     // 정답 칸을 누르면: 쓴 것이 있으면 채점, 없으면 '모르겠어요'
     $('fcSkip').onclick = function () { var i = $('fcKbd').querySelector('.fc-in'); check(!(i && i.value.trim())); };
     $('fcCtx').onclick = function () { setCtx(!ctxOn()); paintCtx(); };
-    $('fcSnd').onclick = function () { try { localStorage.setItem('sjFcSound', soundOn() ? '0' : '1'); } catch (e) {} paintSnd(); };
     $('fcPrev').onclick = function () { go(-1); };
     $('fcFwd').onclick = function () { go(1); };
     $('fcDir').onclick = function () { var s = currentFlashSession; if (!s) return; s.direction = s.direction === 'g2k' ? 'k2g' : 'g2k'; try { localStorage.setItem('sjFcDir', s.direction); } catch (e) {} render(); };
@@ -20173,8 +20172,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
   }
   /* 효과음(2026-12-31 운영자): 맞으면 '딩동', 틀리면 카드가 살짝 흔들린다. 소리 파일 없이 브라우저에서 만든다. 끄기는 카드의 '소리 끄기' */
   var actx = null;
-  function soundOn() { try { return localStorage.getItem('sjFcSound') !== '0'; } catch (e) { return true; } }
-  function paintSnd() { var b = $('fcSnd'); b.textContent = T(soundOn() ? '소리 끄기' : '소리 켜기'); b.setAttribute('aria-pressed', soundOn() ? 'false' : 'true'); }
+  function soundOn() { return true; }   /* 효과음은 항상 켜 둔다(끄기 버튼 없음, 2027-01-01 운영자) */
   function dingdong() {
     if (!soundOn()) return;
     try {
@@ -20225,7 +20223,7 @@ body:not([data-art]):not(.gallery-mode) #navMoreMenu .sj-sub:has(#sjBgSubBtn){di
     $('fcDir').textContent = T(g2k ? '원어 → 뜻' : '뜻 → 원어');
     var m = $('fcMain'); m.textContent = g2k ? item.g : glossFullText(item); m.classList.toggle('m', !g2k); m.dir = g2k && rtl ? 'rtl' : 'auto';
     $('fcRef').textContent = fmtRef(item.ref, s.workKey, s.book);
-    $('fcMineL').textContent = T('내 답'); $('fcAnsL').textContent = T('정답'); paintCtx(); paintSnd(); shownAt = Date.now();
+    $('fcMineL').textContent = T('내 답'); $('fcAnsL').textContent = T('정답'); paintCtx(); shownAt = Date.now();
     var inp = input(!g2k && rtl); inp.placeholder = T(g2k ? '뜻 입력' : '원어 입력'); inp.setAttribute('aria-label', inp.placeholder);
     inp.lang = g2k ? (window.UI_LANG || 'ko') : ({ grc: 'grc', la: 'la', hbo: 'he', lzh: 'zh-Hant', es: 'es', pt: 'pt' }[lang] || lang);   // 휴대폰 자판·맞춤법이 그 언어로 잡히게
     fields[0] = inp;
