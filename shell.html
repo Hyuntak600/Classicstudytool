@@ -9512,15 +9512,22 @@ function setupBackupControls() {
 /* ---------- 화면 테마 (라이트 → 종이 → 야간 열람실) ---------- */
 function toggleTheme() {
   const root = document.documentElement;
-  const cur = root.getAttribute('data-theme') || 'light';
-  const next = cur === 'light' ? 'paper' : (cur === 'paper' ? 'dark' : 'light');
-  root.classList.add('sj-theme-fade');
-  clearTimeout(window.__sjThemeFadeT);
-  window.__sjThemeFadeT = setTimeout(() => root.classList.remove('sj-theme-fade'), 380);
-  root.setAttribute('data-theme', next);
-  const m = document.getElementById('themeColorMeta');
-  if (m) m.setAttribute('content', next === 'dark' ? '#14120F' : (next === 'paper' ? '#D9CEB8' : '#EBE6DA'));
-  try { localStorage.setItem('theme', next); } catch (e) { /* 저장 실패 시 이번 방문에서만 적용 */ }
+  // 색은 한 번에 바꾸고, 부드러운 넘김은 화면 사진 두 장을 겹쳐 흐리는 방식(View Transition)으로만 한다.
+  // 모든 요소에 transition 을 거는 예전 방식은 글이 많은 화면에서 심하게 끊겼다(2027-01-01).
+  const apply = () => {
+    const cur = root.getAttribute('data-theme') || 'light';
+    const next = cur === 'light' ? 'paper' : (cur === 'paper' ? 'dark' : 'light');
+    root.classList.add('sj-theme-snap');           // 요소마다 따로 있던 transition 은 이번 전환에서 끈다
+    root.setAttribute('data-theme', next);
+    const m = document.getElementById('themeColorMeta');
+    if (m) m.setAttribute('content', next === 'dark' ? '#14120F' : (next === 'paper' ? '#D9CEB8' : '#EBE6DA'));
+    try { localStorage.setItem('theme', next); } catch (e) { /* 저장 실패 시 이번 방문에서만 적용 */ }
+    void getComputedStyle(root).backgroundColor;   // 새 색을 transition 없이 바로 확정
+    requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove('sj-theme-snap')));
+  };
+  const still = root.getAttribute('data-motion') === 'off' || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  if (still || !document.startViewTransition) apply();
+  else document.startViewTransition(apply);
 }
 
 function toggleShelf(shelfId) {
@@ -22767,7 +22774,9 @@ html.sj-boot,html.sj-boot-out{background:#EBE6DA}
   --text-main:#211911;--text-sub:#574B38;--text-faint:#544937}
 html[data-theme="paper"].sj-boot,html[data-theme="paper"].sj-boot-out{background:#D9CEB8}
 :root[data-theme="paper"] :is(#view-vocab,#view-vocab-work,#view-vocab-practice,#vocabFlashModalOverlay){--cv-stone:#D0C5AD;--cv-joint:#B3A489}
-html.sj-theme-fade,html.sj-theme-fade *,html.sj-theme-fade *::before,html.sj-theme-fade *::after{transition:background-color .35s cubic-bezier(.22,1,.36,1),color .35s cubic-bezier(.22,1,.36,1),border-color .35s cubic-bezier(.22,1,.36,1),fill .35s cubic-bezier(.22,1,.36,1),stroke .35s cubic-bezier(.22,1,.36,1),box-shadow .35s cubic-bezier(.22,1,.36,1)!important}
+html.sj-theme-snap,html.sj-theme-snap *,html.sj-theme-snap *::before,html.sj-theme-snap *::after{transition:none!important}
+::view-transition{pointer-events:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.24s;animation-timing-function:ease-out}
 </style>
 <style id="sj-word-scan-fix-css">
 /* 2026-12-26: ① 단어 밑줄을 언어/작품별 테마 색(--accent) + 얇은 선(1px/1.25px)으로, 클릭 시 두꺼워지는 애니메이션 제거 ② 선택(.active)·단어장(.has-vocab) 박스 크기를 중간 크기(line-height:1.42)로 통일 ③ 스캔션 기호 분리·대비 강화 */
