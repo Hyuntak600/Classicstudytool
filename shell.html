@@ -18740,14 +18740,14 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
 }
 /* 2026-12-18 운영자 ① 기호 줄 높이만큼만 행이 위로 늘게(여백 줄임) ② 한 낱말 안 음절이 붙어 기호가 뭉치지 않게 음절마다 최소 폭
    ③ 바꿀 때만 잠깐 파랗게 빛나고 끝나면 사라짐(누른 뒤에도 마우스가 그 위에 있어 파란 칸이 남던 것) */
-.sj-scanned .greek-word[data-scan-txt]{padding-top:.86em}
+.sj-scanned .greek-word[data-scan-txt]{padding-top:0;margin-top:.86em}
 .sj-scanned .sy .sm,.sj-scanned .sy .sd{height:.9em;bottom:calc(100% - .04em)}
 .sj-scanned .greek-word[data-scan-txt] .sy{display:inline-block;min-width:.66em;text-align:center}
 .sj-scanned .sy .sm:hover,.sj-scanned .sy .sd:hover{background:transparent;color:var(--text-main)}
 .sj-scanned .sy .sm.flash,.sj-scanned .sy .sd.flash{animation:sjScanFlash .55s ease-out}
 @keyframes sjScanFlash{0%{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent)}100%{background:transparent}}
 @media (pointer:coarse){
-  .sj-scanned .greek-word[data-scan-txt]{padding-top:1.02em}
+  .sj-scanned .greek-word[data-scan-txt]{padding-top:0;margin-top:1.02em}
   .sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1.06em}
 }
 @media not all{.sj-scanned .sy .sm.flash,.sj-scanned .sy .sd.flash{animation-duration:.25s}}
