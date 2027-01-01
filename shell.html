@@ -22150,9 +22150,6 @@ function merged(localV, serverV, v) {
           var ul = el('ul', 'sj-store-list');
           [['사용 중', sz(me.store.bytes)], ['남은 공간', sz(Math.max(0, me.store.maxBytes - me.store.bytes))], ['전체 한도', sz(me.store.maxBytes)]].forEach(function (r) { var li = el('li'); li.appendChild(el('span', '', T(r[0]))); li.appendChild(el('span', '', r[1])); ul.appendChild(li); });
           var ur = el('div', 'sj-store-row'); ur.appendChild(um); ur.appendChild(ul); us.appendChild(ur);
-          us.appendChild(el('p', 'sj-ac-note', '메모·내 번역·단어장·복습 기록이 이 계정에 보관돼요.'));
-          // 크기 감각(운영자 2026-12-30): 한글 성경 한 권을 글자만 4MB 쯤으로 어림
-          if (me.store.maxBytes === 52428800) us.appendChild(el('p', 'sj-ac-note', '50MB면 글자로 성경 12권 반 분량이에요. 다 채우신다면 중세 수도원의 필경사가 되셔도 되겠어요.'));
         }
         // 두 기기에서 고쳐 덮인 메모·내 번역(동기화 규칙 2026-12-21): 있을 때만 보인다
         var oth = window.SJ_sync && SJ_sync.others ? SJ_sync.others() : [];
