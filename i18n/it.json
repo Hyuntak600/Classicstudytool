@@ -2883,5 +2883,13 @@
   "아직 없어요": "Ancora nessuna",
   "남은 공간": "Libero",
   "전체 한도": "Limite totale",
-  "튜토리얼 다시 보기": "Rivedi il tutorial"
+  "튜토리얼 다시 보기": "Rivedi il tutorial",
+  "어디에 얼마나 썼나": "Come è stato usato lo spazio",
+  "완독 인장": "Sigilli dei libri finiti",
+  "얻은 업적 {0} / {1}": "Ottenuti {0} / {1}",
+  "{0}권 완독": "{0} libri finiti",
+  "{0}일 연속 공부": "{0} giorni di fila",
+  "공부한 날 {0}일": "{0} giorni di studio",
+  "단어 {0}개 저장": "{0} parole salvate",
+  "아직 완독한 권이 없어요. 끝까지 읽으면 여기에 인장이 찍혀요.": "Nessun libro finito finora. Leggine uno fino alla fine e qui comparirà il suo sigillo."
 }

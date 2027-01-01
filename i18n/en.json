@@ -2883,5 +2883,13 @@
   "아직 없어요": "None yet",
   "남은 공간": "Free",
   "전체 한도": "Total limit",
-  "튜토리얼 다시 보기": "Replay tutorial"
+  "튜토리얼 다시 보기": "Replay tutorial",
+  "어디에 얼마나 썼나": "Where the space went",
+  "완독 인장": "Finished-book seals",
+  "얻은 업적 {0} / {1}": "Earned {0} / {1}",
+  "{0}권 완독": "{0} book(s) finished",
+  "{0}일 연속 공부": "{0}-day streak",
+  "공부한 날 {0}일": "{0} study days",
+  "단어 {0}개 저장": "{0} words saved",
+  "아직 완독한 권이 없어요. 끝까지 읽으면 여기에 인장이 찍혀요.": "No finished books yet. Read one to the end and its seal appears here."
 }
