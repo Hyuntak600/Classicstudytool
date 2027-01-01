@@ -2788,7 +2788,6 @@
   "로그인 전 자료 {0}개. 올리면 이 기기에서는 지워져요.": "{0} itens de antes do login. Ao enviar, são apagados deste dispositivo.",
   "{0} 사용 / 보통 약 5 MB까지": "{0} usados / normalmente até cerca de 5 MB",
   "내 정보": "Meus dados",
-  "선호 언어": "Idioma preferido",
   "연속 공부": "Sequência de estudo",
   "{0}일째 공부하고 있어요": "Você estuda há {0} dias seguidos",
   "오늘 공부하면 {0}일째예요": "Estude hoje e serão {0} dias",
@@ -2879,5 +2878,10 @@
   "소리 켜기": "Ativar som",
   "어느 기기에서나 단어장과 메모가 이어져요.": "Suas palavras e notas acompanham você em qualquer aparelho.",
   "첫 로그인 뒤 14일은 Pro 무료, 카드는 필요 없어요.": "Pro grátis por 14 dias após o primeiro login, sem cartão.",
-  "이메일과 이름은 받지 않아요.": "Não pedimos seu e-mail nem seu nome."
+  "이메일과 이름은 받지 않아요.": "Não pedimos seu e-mail nem seu nome.",
+  "주로 공부하는 언어": "Idioma que você mais estuda",
+  "아직 없어요": "Ainda nenhum",
+  "남은 공간": "Livre",
+  "전체 한도": "Limite total",
+  "튜토리얼 다시 보기": "Ver o tutorial de novo"
 }

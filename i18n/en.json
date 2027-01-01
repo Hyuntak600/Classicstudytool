@@ -2788,7 +2788,6 @@
   "로그인 전 자료 {0}개. 올리면 이 기기에서는 지워져요.": "{0} items from before you signed in. Uploading removes them from this device.",
   "{0} 사용 / 보통 약 5 MB까지": "{0} used / usually up to about 5 MB",
   "내 정보": "My info",
-  "선호 언어": "Preferred language",
   "연속 공부": "Study streak",
   "{0}일째 공부하고 있어요": "Studying {0} days in a row",
   "오늘 공부하면 {0}일째예요": "Study today to make it {0} days",
@@ -2879,5 +2878,10 @@
   "소리 켜기": "Turn sound on",
   "어느 기기에서나 단어장과 메모가 이어져요.": "Your words and notes follow you on any device.",
   "첫 로그인 뒤 14일은 Pro 무료, 카드는 필요 없어요.": "Pro is free for 14 days after your first sign-in. No card needed.",
-  "이메일과 이름은 받지 않아요.": "We don’t collect your email or name."
+  "이메일과 이름은 받지 않아요.": "We don’t collect your email or name.",
+  "주로 공부하는 언어": "Main study language",
+  "아직 없어요": "None yet",
+  "남은 공간": "Free",
+  "전체 한도": "Total limit",
+  "튜토리얼 다시 보기": "Replay tutorial"
 }

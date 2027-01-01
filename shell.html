@@ -4774,6 +4774,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
           <label for="sjMotionBtn">애니메이션</label>
           <button type="button" class="sj-sw" id="sjMotionBtn" role="switch" aria-checked="true" aria-label="애니메이션"><i></i></button>
         </div>
+        <button type="button" class="site-nav-link" id="sjTourAgain" hidden>튜토리얼 다시 보기</button>
       </div>
     </div>
   </div>
@@ -9519,15 +9520,22 @@ function setupBackupControls() {
 /* ---------- 화면 테마 (라이트 → 종이 → 야간 열람실) ---------- */
 function toggleTheme() {
   const root = document.documentElement;
-  const cur = root.getAttribute('data-theme') || 'light';
-  const next = cur === 'light' ? 'paper' : (cur === 'paper' ? 'dark' : 'light');
-  root.classList.add('sj-theme-fade');
-  clearTimeout(window.__sjThemeFadeT);
-  window.__sjThemeFadeT = setTimeout(() => root.classList.remove('sj-theme-fade'), 380);
-  root.setAttribute('data-theme', next);
-  const m = document.getElementById('themeColorMeta');
-  if (m) m.setAttribute('content', next === 'dark' ? '#14120F' : (next === 'paper' ? '#D9CEB8' : '#EBE6DA'));
-  try { localStorage.setItem('theme', next); } catch (e) { /* 저장 실패 시 이번 방문에서만 적용 */ }
+  // 색은 한 번에 바꾸고, 부드러운 넘김은 화면 사진 두 장을 겹쳐 흐리는 방식(View Transition)으로만 한다.
+  // 모든 요소에 transition 을 거는 예전 방식은 글이 많은 화면에서 심하게 끊겼다(2027-01-01).
+  const apply = () => {
+    const cur = root.getAttribute('data-theme') || 'light';
+    const next = cur === 'light' ? 'paper' : (cur === 'paper' ? 'dark' : 'light');
+    root.classList.add('sj-theme-snap');           // 요소마다 따로 있던 transition 은 이번 전환에서 끈다
+    root.setAttribute('data-theme', next);
+    const m = document.getElementById('themeColorMeta');
+    if (m) m.setAttribute('content', next === 'dark' ? '#14120F' : (next === 'paper' ? '#D9CEB8' : '#EBE6DA'));
+    try { localStorage.setItem('theme', next); } catch (e) { /* 저장 실패 시 이번 방문에서만 적용 */ }
+    void getComputedStyle(root).backgroundColor;   // 새 색을 transition 없이 바로 확정
+    requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove('sj-theme-snap')));
+  };
+  const still = root.getAttribute('data-motion') === 'off' || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  if (still || !document.startViewTransition) apply();
+  else document.startViewTransition(apply);
 }
 
 function toggleShelf(shelfId) {
@@ -19378,7 +19386,7 @@ html:not([data-ui="ko"]) .sj-titled .mac-tile small,html:not([data-ui="ko"]) .sj
   var theme = $('themeToggle'), themeRow = theme && theme.closest('.nav-more-row'), lang = menu.querySelector('.sj-lang');
   var order = [
     head('내 기록'), $('memoViewBtn'), $('bookmarkViewBtn'), $('sjPrintMenuBtn'),
-    head('화면'), themeRow, $('sjMotionRow'), $('sjSizeBtn'), sub('sjBgSubBtn', '배경 그림', [$('bgToggle'), $('artSetBtn'), $('artViewBtn')]), lang
+    head('화면'), themeRow, $('sjMotionRow'), $('sjTourAgain'), $('sjSizeBtn'), sub('sjBgSubBtn', '배경 그림', [$('bgToggle'), $('artSetBtn'), $('artViewBtn')]), lang
   ];
   var add = $('addInfoBtn');
   var frag = document.createDocumentFragment();
@@ -22136,13 +22144,14 @@ function merged(localV, serverV, v) {
         if (me.store && me.store.maxBytes) {
           var sz = function (n) { return n < 1048576 ? Math.max(n > 0 ? 1 : 0, Math.round(n / 1024)) + ' KB' : (Math.round(n / 104857.6) / 10) + ' MB'; };
           var us = sec('내 저장 공간'); us.id = 'sjStoreSec';
-          var uv = el('p', 'sj-ac-val sm'); uv.textContent = sz(me.store.bytes) + ' / ' + sz(me.store.maxBytes);
-          // 원 그래프(2026-12-31 운영자): 위 '백업' 칸의 원과 같은 모양
+          // 원 그래프(2026-12-31 운영자): '백업' 칸의 원과 같은 모양. 값은 원 옆에 항목으로 한 줄씩(2027-01-01)
           var pc = Math.min(100, me.store.bytes / me.store.maxBytes * 100), C = 2 * Math.PI * 52, dash = (me.store.bytes > 0 ? Math.max(2, pc) : 0) / 100 * C;
           var um = el('div', 'st-ring sj-store-ring'); um.setAttribute('aria-hidden', 'true');
           um.innerHTML = '<svg viewBox="0 0 132 132"><circle class="st-ring-bg" cx="66" cy="66" r="52"/><circle class="st-ring-arc" cx="66" cy="66" r="52" stroke-dasharray="' + dash.toFixed(1) + ' ' + C.toFixed(1) + '"/></svg><div class="st-ring-c"><span></span></div>';
           um.querySelector('span').textContent = me.store.bytes > 0 && pc < 1 ? '<1%' : Math.round(pc) + '%';
-          var ur = el('div', 'sj-store-row'); ur.appendChild(um); ur.appendChild(uv); us.appendChild(ur);
+          var ul = el('ul', 'sj-store-list');
+          [['사용 중', sz(me.store.bytes)], ['남은 공간', sz(Math.max(0, me.store.maxBytes - me.store.bytes))], ['전체 한도', sz(me.store.maxBytes)]].forEach(function (r) { var li = el('li'); li.appendChild(el('span', '', T(r[0]))); li.appendChild(el('span', '', r[1])); ul.appendChild(li); });
+          var ur = el('div', 'sj-store-row'); ur.appendChild(um); ur.appendChild(ul); us.appendChild(ur);
           us.appendChild(el('p', 'sj-ac-note', '메모·내 번역·단어장·복습 기록이 이 계정에 보관돼요.'));
           // 크기 감각(운영자 2026-12-30): 한글 성경 한 권을 글자만 4MB 쯤으로 어림
           if (me.store.maxBytes === 52428800) us.appendChild(el('p', 'sj-ac-note', '50MB면 글자로 성경 12권 반 분량이에요. 다 채우신다면 중세 수도원의 필경사가 되셔도 되겠어요.'));
@@ -22774,7 +22783,9 @@ html.sj-boot,html.sj-boot-out{background:#EBE6DA}
   --text-main:#211911;--text-sub:#574B38;--text-faint:#544937}
 html[data-theme="paper"].sj-boot,html[data-theme="paper"].sj-boot-out{background:#D9CEB8}
 :root[data-theme="paper"] :is(#view-vocab,#view-vocab-work,#view-vocab-practice,#vocabFlashModalOverlay){--cv-stone:#D0C5AD;--cv-joint:#B3A489}
-html.sj-theme-fade,html.sj-theme-fade *,html.sj-theme-fade *::before,html.sj-theme-fade *::after{transition:background-color .35s cubic-bezier(.22,1,.36,1),color .35s cubic-bezier(.22,1,.36,1),border-color .35s cubic-bezier(.22,1,.36,1),fill .35s cubic-bezier(.22,1,.36,1),stroke .35s cubic-bezier(.22,1,.36,1),box-shadow .35s cubic-bezier(.22,1,.36,1)!important}
+html.sj-theme-snap,html.sj-theme-snap *,html.sj-theme-snap *::before,html.sj-theme-snap *::after{transition:none!important}
+::view-transition{pointer-events:none}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.24s;animation-timing-function:ease-out}
 </style>
 <style id="sj-word-scan-fix-css">
 /* 2026-12-26: ① 단어 밑줄을 언어/작품별 테마 색(--accent) + 얇은 선(1px/1.25px)으로, 클릭 시 두꺼워지는 애니메이션 제거 ② 선택(.active)·단어장(.has-vocab) 박스 크기를 중간 크기(line-height:1.42)로 통일 ③ 스캔션 기호 분리·대비 강화 */
@@ -27354,12 +27365,6 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
 #view-account #sjAcctMe li{font:12px/1.4 var(--sans);text-align:center;color:#A8A299}
 #view-account #sjAcctMe li i{display:block;height:20px;margin-bottom:5px;box-sizing:border-box;border:1px solid rgba(255,255,255,.12);border-radius:3px;background:#252320}
 #view-account #sjAcctMe li.y i{background:#A8D5BA;border-color:#A8D5BA}#view-account #sjAcctMe li.t{color:#EDE9E2}
-#view-account #sjAcctStore .st-ring-row{flex-direction:row;align-items:center;gap:16px;margin:0;padding:0;background:none}
-#view-account #sjAcctStore .st-ring{width:56px;height:56px;margin:0}
-#view-account #sjAcctStore .st-ring .st-ring-c{font-size:15px}#view-account #sjAcctStore .st-ring .st-ring-c small{display:none}
-#view-account #sjAcctStore .st-text{margin:0 0 2px}
-#view-account #sjAcctStore .st-list{display:flex;flex-wrap:wrap;gap:0 16px}
-#view-account #sjAcctStore .st-list li{gap:6px;padding:0;border:0}
 #view-account #sjAcctStore #vhMore .vocab-backup-btn{min-height:36px;border:1px solid rgba(255,255,255,.18)!important}
 #view-account #sjAcctStore .vocab-backup-hint{line-height:1.6}
 /* 동기화·이 기기 자료: 한 줄씩 */
@@ -27444,7 +27449,16 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
   function put(id, parent, before) { var e = document.getElementById(id); if (!e) { e = el('div'); e.id = id; } if (e.parentNode !== parent) parent.insertBefore(e, before || null); return e; }
   function words() { var n = 0, v = {}; try { v = loadVocabData(); } catch (e) {} for (var w in v) for (var b in v[w]) if (Array.isArray(v[w][b])) n += v[w][b].length; return n; }
   function memos() { try { return collectMemos().length; } catch (e) { return 0; } }
-  function lang() { var L = window.UI_LANG || 'ko'; try { return new Intl.DisplayNames([L], { type: 'language' }).of(L); } catch (e) { return L; } }
+  // 주로 공부하는 언어(2027-01-01 운영자. 화면 언어가 아니다): 저장한 단어가 가장 많은 원문 언어, 단어가 없으면 첫 안내에서 고른 언어
+  function lang() {
+    var NAME = { grc: '그리스어', la: '라틴어', hbo: '히브리어', he: '히브리어', lzh: '한문', zh: '한문', es: '스페인어', pt: '포르투갈어' };
+    var count = {}, v = {}, best = '';
+    try { v = loadVocabData(); } catch (e) {}
+    for (var w in v) { var code = SJ_workLang(w); if (!NAME[code]) continue; for (var b in v[w]) if (Array.isArray(v[w][b]) && v[w][b].length) count[code] = (count[code] || 0) + v[w][b].length; }
+    Object.keys(count).forEach(function (c) { if (!best || count[c] > count[best]) best = c; });
+    if (!best) try { best = LS.getItem('sjStudyLang') || ''; } catch (e) {}
+    return T(NAME[best] || '아직 없어요');
+  }
   function info(store, me) {
     var box = put('sjAcctMe', store, store.firstChild), log = loadStudyLog(), did = function (d) { var r = log[dayKey(d)]; return !!(r && r[0] > 0); };
     box.textContent = '';
@@ -27452,7 +27466,7 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
     box.className = me ? '' : 'solo';
     if (me) {
       var a = el('div'), dl = el('dl'); a.appendChild(el('h3', '', T('내 정보'))); a.appendChild(dl); box.appendChild(a);
-      [['저장한 단어', words()], ['메모', memos()], ['선호 언어', lang()]].forEach(function (r) { dl.appendChild(el('dt', '', T(r[0]))); var d = el('dd', '', String(r[1])); d.setAttribute('data-noi18n', ''); dl.appendChild(d); });
+      [['저장한 단어', words()], ['메모', memos()], ['주로 공부하는 언어', lang()]].forEach(function (r) { dl.appendChild(el('dt', '', T(r[0]))); var d = el('dd', '', String(r[1])); d.setAttribute('data-noi18n', ''); dl.appendChild(d); });
     }
     var n = studyStreak(), today = did(new Date()), b = el('div'), ul = el('ul'); b.appendChild(el('h3', '', T('연속 공부'))); box.appendChild(b);
     b.appendChild(el('p', '', today ? F('{0}일째 공부하고 있어요', n) : n ? F('오늘 공부하면 {0}일째예요', n + 1) : T('오늘부터 시작해 보세요')));
@@ -27652,16 +27666,46 @@ html[data-theme="dark"] #sjProg i{background:#7FA0FC}
 #sjNickGate :focus-visible{outline:2px solid #EDE9E2!important;outline-offset:3px}
 </style>
 <style id="sj-tour-css">
-#sjStoreSec .sj-store-row{display:flex;align-items:center;gap:16px;margin:4px 0 10px}
-#view-account #sjStoreSec .st-ring{width:56px;height:56px;margin:0}
-#view-account #sjStoreSec .st-ring .st-ring-c{font-size:14px}
-/* 내 계정 검은 판은 동기화 구획을 가로 한 줄로 배치한다. 저장 공간 칸만 세로로 쌓는다 */
-#view-account #sjStoreSec:not([hidden]){display:block;margin:4px -12px;padding:12px}
-#view-account #sjStoreSec .sj-ac-lbl{width:auto;margin:0 0 6px}
+#sjTourAgain[hidden]{display:none!important}
+/* 저장 공간 탭(2027-01-01 운영자): 구획 셋을 칸으로 나누고 제목 크게, 원은 단어장처럼 두껍게, 값은 원 옆에 한 줄씩. 동기화 칸은 내용만큼만 */
+#view-account #sjAcctStore>h3,#view-account #sjStoreSec h3.sj-ac-lbl,#view-account #sjAcctSync h3.sj-ac-lbl{margin:0 0 16px;font:700 21px/1.35 var(--serif);letter-spacing:.01em;color:#F4F1EA}
+#view-account #sjStoreSec:not([hidden]){display:block;margin:16px 0 0;padding:20px 22px;border:0;border-radius:10px;background:#252320}
+#view-account #sjAcctStore>h3:first-of-type{font-size:21px}#view-account #sjAcctStore>h3{margin:16px 0 0;padding:20px 22px 0;border:0;border-radius:10px 10px 0 0;background:#252320}
+#view-account #sjAcctStore #vhMore{margin:0!important;padding:16px 22px 20px!important;border-radius:0 0 10px 10px!important;background:#252320!important}
+#view-account #sjAcctSync{margin:16px 0 0;padding:0;border:0}
+#view-account #sjAcctSync:empty{margin:0;padding:0}
+#view-account #sjAcctSync .sj-ac-sec:not([hidden]){justify-content:space-between;gap:6px 16px;min-height:0;padding:14px 22px;border-radius:10px;background:#252320}
+#view-account #sjAcctSync .sj-ac-sec:not([hidden])~.sj-ac-sec:not([hidden]){margin-top:16px}
+#view-account #sjAcctSync .sj-ac-lbl{flex:none;width:auto;margin:0}
+#view-account #sjAcctSync .sj-ac-sec>:is(p,.sj-ac-syncrow){flex:0 1 auto}
+#view-account #sjAcctStore :is(.st-ring-row,.sj-store-row){display:flex;flex-direction:row;align-items:center;gap:26px;margin:0;padding:0;background:none}
+#view-account #sjAcctStore .st-ring{width:118px;height:118px;margin:0}
+#view-account #sjAcctStore .st-ring circle{stroke-width:16}
+#view-account #sjAcctStore .st-ring .st-ring-c{font-size:22px}
+#view-account #sjAcctStore .st-ring .st-ring-c small{display:none}
+#view-account #sjAcctStore :is(.st-ring-info,.sj-store-list){flex:1;min-width:0}
+#view-account #sjAcctStore .st-text{margin:0 0 4px;font:600 15px/1.5 var(--sans);color:#F4F1EA}
+#view-account #sjAcctStore :is(.st-list,.sj-store-list){display:block;margin:0;padding:0;list-style:none}
+#view-account #sjAcctStore :is(.st-list,.sj-store-list) li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:8px 0;border:0;border-bottom:1px solid var(--border-soft);font:13.5px/1.45 var(--sans);color:#A8A299}
+#view-account #sjAcctStore .st-list li:nth-child(n+4),#view-account #sjAcctStore .st-list li:is(.st-top,.st-idb){display:none}
+#view-account #sjAcctStore :is(.st-list,.sj-store-list) li:is(:last-child,:nth-child(3),:has(+.st-top),:has(+.st-idb)){border-bottom:0}
+#view-account #sjAcctStore :is(.st-list,.sj-store-list) li>span:last-child{flex:none;color:#EDE9E2;font-weight:600;font-variant-numeric:tabular-nums}
 #view-account #sjStoreSec .sj-ac-note{margin:4px 0 0;font:13px/1.6 var(--sans);color:#A8A299}
-#view-account #sjStoreSec .sj-ac-val{margin:0;font:600 15px/1.5 var(--sans);color:#EDE9E2;font-variant-numeric:tabular-nums}
+#view-account #sjStoreSec .sj-store-row+.sj-ac-note{margin-top:14px}
+@media(max-width:560px){
+  #view-account #sjStoreSec:not([hidden]){padding:16px}
+  #view-account #sjAcctStore>h3{padding:16px 16px 0}
+  #view-account #sjAcctStore #vhMore{padding:14px 16px 16px!important}
+  #view-account #sjAcctSync .sj-ac-sec:not([hidden]){padding:14px 16px}
+  #view-account #sjAcctStore :is(.st-ring-row,.sj-store-row){flex-direction:column;align-items:stretch;gap:14px}
+  #view-account #sjAcctStore .st-ring{margin:0 auto}
+}
 /* ===== 첫 안내(2026-12-29 운영자): 닉네임을 정한 직후 축하 한 장면 → 언어 고르기 → 책 → 1장 → 단어 → 직접 쓰기 → 저장. 색은 단어장(먹색·청금)과 같게, 금색 없음 ===== */
 #sjTour{--tr-ink:#1b1a18;--tr-on:#EDE9E2;--tr-on2:#A8A299;--tr-lap:139,164,224}
+#sjTour{position:relative;z-index:8000}
+#sjTour.tr-in{animation:trFade .3s ease-out}
+@keyframes trFade{from{opacity:0}}
+html[data-motion="off"] #sjTour.tr-in{animation:none}
 #sjGreet{position:fixed;inset:0;z-index:8001;width:100%;margin:0;padding:0 20px;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#1b1a18;cursor:pointer;--k:1.2;transition:opacity .45s}
 #sjGreet.out{opacity:0;pointer-events:none}
 .tg-shelf{display:flex;align-items:flex-end;gap:3px}
@@ -27729,7 +27773,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
   var CODE = { langHe: 'he', langGrc: 'grc', langLa: 'la', langEs: 'es', langPt: 'pt', langZh: 'zh' };
   var BOOKS6 = [['א', 42, 160, '#3b342a', '217,203,174'], ['Ω', 46, 186, '#2c4d3d', '133,211,171'], ['L', 38, 170, '#66221d', '239,138,127'],
     ['Ñ', 44, 150, '#543b29', '227,173,116'], ['Ã', 40, 178, '#344f7c', '143,176,245'], ['文', 44, 164, '#413c4e', '191,176,240']];
-  var N = 11, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0;
+  var N = 11, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0, ready = '', lastAt = '', waited = 0, again = false;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function visible(n) { if (!n || !n.isConnected) return false; var r = n.getBoundingClientRect(); return r.width > 2 && r.height > 2 && getComputedStyle(n).visibility !== 'hidden'; }
@@ -27788,7 +27832,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     hole = el('div', 'tr-hole'); ring = el('div', 'tr-ring'); box = el('div', 'tr-box'); box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite');
     hole.hidden = ring.hidden = box.hidden = true;
     root.appendChild(hole); root.appendChild(ring); root.appendChild(box); document.body.appendChild(root);
-    step = 0; lang = ''; shown = ''; missing = 0;
+    step = 0; lang = ''; shown = ''; missing = 0; ready = lastAt = ''; waited = 0;
     greet(name, function () {
       if (!root) return;
       if (typeof showView === 'function') showView('view-hub');
@@ -27800,11 +27844,11 @@ html[data-motion="off"] .tr-cell.on{animation:none}
   }
   function stop(quiet) {
     // 한 번 보면 끝: 언어를 고르지 않고 닫았으면 'none' 을 남겨 다른 기기에서도 다시 띄우지 않는다
-    if (root && !window.SJ_mockMe && quiet !== true) {
+    if (root && !window.SJ_mockMe && quiet !== true && !again) {
       try { localStorage.setItem('sjTourSeen', who); } catch (e) {}
       if (!lang) try { fetch('/api/me/study-lang', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ lang: 'none' }) }).catch(function () {}); } catch (e) {}
     }
-    returning = false;
+    var was2 = again; returning = again = false;
     clearInterval(timer); timer = 0;
     var g = $('#sjGreet'); if (g) g.remove();
     var was = !!root;
@@ -27812,10 +27856,11 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     if (root) root.remove(); root = null;
     if (!was || quiet === true) return;
     if (window.SJ_mockMe) { delete window.SJ_mockMe; var u = new URL(location.href); u.searchParams.delete('tour'); location.replace(u.href); return; }
-    if (window.SJ_askUpload) setTimeout(SJ_askUpload, 600);
+    if (window.SJ_askUpload && !was2) setTimeout(SJ_askUpload, 600);
   }
   function remember(id) {
     lang = id;
+    if (again) return;   // 다시 보기에서는 고른 언어를 남기지 않는다(처음 고른 값이 그대로 있게)
     var code = CODE[id];
     try { localStorage.setItem('sjStudyLang', code); } catch (e) {}
     // 계정에도 남긴다. 서버에 칸이 아직 없거나 로그인 전이면 조용히 넘어간다
@@ -27844,7 +27889,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       var target = closed ? closed.querySelector(':scope > .lang-head') : shelf.querySelector(':scope > .shelf-head');
       return { key: 'book' + (closed ? closed.id : ''), spot: [target], ring: target,
         title: closed ? T('여기를 눌러 보세요') : F('{0}를 눌러 보세요', bookName()),
-        lines: T('공부할 언어를 저장했어요') + '\n' + F('튜토리얼로 {0}에 가 볼게요', bookName()) };
+        lines: (again ? '' : T('공부할 언어를 저장했어요') + '\n') + F('튜토리얼로 {0}에 가 볼게요', bookName()) };
     }
     if (step === 3) {
       if (reading()) { step = 4; return look(); }
@@ -27962,6 +28007,27 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     }
   }
 
+  // 화면이 아직 움직이는 중인지(들어오는 애니메이션). 끝없이 도는 것과 손을 올릴 때의 전환(transition)은 치지 않는다
+  function moving(n) {
+    if (!document.getAnimations) return false;
+    var v = n.closest('.view') || n;
+    return document.getAnimations().some(function (a) {
+      var e = a.effect, t = e && e.target;
+      if (!t || a.playState !== 'running' || (window.CSSTransition && a instanceof CSSTransition)) return false;
+      return v.contains(t) && e.getComputedTiming().iterations !== Infinity;
+    });
+  }
+  // 새 단계의 파란 테두리는 화면이 다 들어와 멈춘 뒤에 띄운다(2027-01-01 운영자: 테두리가 먼저 뜨고 그 안이 채워져 어색했다). 5초가 지나면 그냥 띄운다
+  function settling(s, first) {
+    var sig = s.key + '|' + lang; if (sig === ready) return false;
+    var u = union(s.spot), at = sig + [u.left, u.top, u.right, u.bottom].map(Math.round).join(',');
+    var busy = !!$('#sjGreet') || at !== lastAt || moving(first); lastAt = at;
+    if (busy && ++waited < 34) return true;
+    ready = sig; waited = 0;
+    root.classList.remove('tr-in'); void root.offsetWidth; root.classList.add('tr-in');
+    return false;
+  }
+
   function tick() {
     if (!root || !step) return;
     var s = look(); if (!s || !root) return;
@@ -27976,6 +28042,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       return;
     }
     missing = 0;
+    if (settling(s, first)) { hole.hidden = ring.hidden = box.hidden = true; cells([]); return; }
     draw(s); box.hidden = false;
     var vh = window.innerHeight, vw = window.innerWidth, r = union(s.spot);
     // 책장이 펼쳐지며 대상이 화면 밖으로 밀린 채 1초쯤 있으면 다시 데려온다
@@ -28013,7 +28080,20 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     if (arrow) { box.setAttribute('data-arrow', arrow); box.style.setProperty('--ax', Math.max(16, Math.min(cx - x, w - 16)) + 'px'); } else box.removeAttribute('data-arrow');
   }
 
-  window.SJ_tour = { start: start, stop: stop, due: due };   // stop(true): 본 것으로 치지 않는다
+  // 설정(⋯) 메뉴의 '튜토리얼 다시 보기'(2027-01-01 운영자). 로그인한 사람에게만. 본 기록·공부 언어는 건드리지 않는다
+  function signedIn() { try { return window.__SJ_SPACE === 'acct' || localStorage.getItem('sjSyncOn') === '1'; } catch (e) { return false; } }
+  function replay() {
+    stop(true);
+    function run(name) { if (root) return; again = returning = true; start(name || ''); }
+    fetch('/api/me', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (m) { run(m && m.nickname); }, function () { run(''); });
+  }
+  (function () {
+    var b = document.getElementById('sjTourAgain'), menu = document.getElementById('navMoreBtn'); if (!b) return;
+    function sync() { b.hidden = !signedIn(); }
+    sync(); if (menu) menu.addEventListener('click', sync, true);
+    b.addEventListener('click', function () { var m = document.getElementById('navMore'); if (m) m.classList.remove('open'); replay(); });
+  })();
+  window.SJ_tour = { start: start, stop: stop, due: due, replay: replay };   // stop(true): 본 것으로 치지 않는다
   try {
     if (new URLSearchParams(location.search).get('tour') === '1') {
       var run = function () { setTimeout(function () { start('책벌레'); }, 600); };
