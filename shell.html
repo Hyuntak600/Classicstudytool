@@ -16216,8 +16216,7 @@ function ensureDlg() {
   d.setAttribute('data-cite-mode', 'in');
   d.innerHTML = '<div class="sj-card" role="dialog" aria-modal="true" aria-label="인용"><div class="sj-hd"><div class="sj-hd-t"><h3>인용</h3><p class="sj-cite" id="sjCite" data-noi18n></p></div><button class="sj-x" type="button" aria-label="닫기">×</button></div><div class="sj-bd"><p class="sj-st" id="sjNone">구절은 작품의 권 화면에서 열면 내보낼 수 있어요.</p><div id="sjPass">' +
     '<div class="sj-hero-box"><div class="sj-hero-top"><b id="sjHeroLbl">본문 인용</b><span class="sj-edit-hint">클릭해 직접 수정</span></div><div class="sj-hero-body"><div class="sj-out-v" id="sjInText" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" data-noi18n></div><div class="sj-out-v" id="sjBib" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" data-noi18n></div></div><div class="sj-hero-bot"><button type="button" class="sj-cite-swap" id="sjCiteSwap" aria-label="인용 형식 전환">⇄ 참고문헌</button></div></div>' +
-    '<div class="sj-cfg"><div class="sj-row sj-row-rng"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label></div>' +
-    '<div class="sj-row sj-row-2"><label>인용할 글 <select id="sjTr"><option value="none">원문</option><option value="mine">원문과 내 번역</option></select></label><label>양식 <select id="sjStyle">' + CITE_STYLES.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + '</option>'; }).join('') + '</select></label></div>' +
+    '<div class="sj-cfg"><div class="sj-row sj-cfg-4"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label><label>인용할 글 <select id="sjTr"><option value="none">원문</option><option value="mine">원문과 내 번역</option></select></label><label>양식 <select id="sjStyle">' + CITE_STYLES.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + '</option>'; }).join('') + '</select></label></div>' +
     '<div class="sj-row" id="sjNameRow"><label>번역자 <input id="sjName" type="text" maxlength="120" autocomplete="name" placeholder="비우면 ‘필자 역’"></label></div></div>' +
     '<div class="sj-ft"><p class="sj-st" id="sjSt" aria-live="polite"></p><div class="sj-btns"><button type="button" class="sj-btn sj-btn-sec" id="sjMd">.md</button><button type="button" class="sj-btn sj-btn-sec" id="sjDocx">.docx (대역 표)</button><button type="button" class="sj-btn sj-btn-pri" id="sjCopyMain" data-copy="in">복사</button></div></div></div></div>' +
     '</div>';
@@ -23163,8 +23162,7 @@ dialog.sj-ask button:focus-visible{outline:2px solid var(--text-main);outline-of
 #sjExpOv .sj-cfg{margin:16px 0 0;padding-top:16px;border-top:1px solid var(--border-soft,var(--border))}
 #sjExpOv .sj-row{display:flex;gap:10px;align-items:flex-end;margin:0 0 10px}
 #sjExpOv .sj-row:last-child{margin-bottom:0}
-#sjExpOv .sj-row-rng{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:end}
-#sjExpOv .sj-row-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:10px;align-items:end}
+#sjExpOv .sj-cfg-4{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,.72fr) minmax(0,1.4fr) minmax(0,1.06fr);gap:10px;align-items:end}
 #sjExpOv .sj-row label{gap:5px;font:600 11px/1.2 var(--sans);letter-spacing:.03em;color:var(--text-sub)}
 #sjExpOv .sj-row label select,#sjExpOv .sj-row label input,#sjExpOv .sj-row .mac-dd-btn{width:100%;box-sizing:border-box;min-height:40px;padding:0 12px;border:1px solid var(--border)!important;border-radius:6px!important;background:var(--bg);color:var(--text-main);font:400 13.5px var(--sans);transition:border-color .15s,box-shadow .15s}
 #sjExpOv .sj-row label select:focus,#sjExpOv .sj-row label input:focus,#sjExpOv .sj-row .mac-dd-btn:focus{outline:0;border-color:var(--text-main)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--text-main) 10%,transparent)}
@@ -23183,7 +23181,7 @@ dialog.sj-ask button:focus-visible{outline:2px solid var(--text-main);outline-of
   #sjExpOv .sj-bd{padding:16px 14px 14px}
   #sjExpOv .sj-hero-box{min-height:175px;padding:14px 14px 10px}
   #sjExpOv .sj-hero-body .sj-out-v{font-size:15.5px;line-height:1.65}
-  #sjExpOv .sj-row-2{grid-template-columns:1fr}
+  #sjExpOv .sj-cfg-4{grid-template-columns:1fr 1fr}
   #sjExpOv .sj-ft{justify-content:flex-end}
   #sjExpOv .sj-btns{width:100%}
   #sjExpOv .sj-btns button{flex:1}
