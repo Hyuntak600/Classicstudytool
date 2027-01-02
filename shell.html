@@ -23560,11 +23560,11 @@ body #view-hub .bookshelf{row-gap:0;margin-top:0}
 .st-ring-info .st-list li:nth-child(n+4),.st-ring-info .st-list li.st-top,.st-ring-info .st-list li.st-idb{display:none}
 /* Anki 내보내기 단추는 '저장한 단어 · 외움' 옆(2026-12-31 운영자) */
 #vhMore .sj-anki{display:none}
-#vFull .v12-tot{flex-wrap:wrap;align-items:center;row-gap:10px}
-#vFull .v12-tot .sj-anki{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:6px;margin:0 0 0 auto}
+#vFull .v12-tot{position:relative;flex-wrap:wrap;align-items:center;row-gap:10px}
+#vFull .v12-tot .sj-anki{display:flex;flex-wrap:nowrap;flex:0 0 auto;align-items:center;justify-content:flex-end;gap:6px;margin:0 0 0 auto}
 #vFull .v12-tot .sj-anki .vocab-backup-btn{min-height:30px;margin:0;padding:4px 9px;border:1px solid rgba(255,255,255,.24);border-radius:4px;background:rgba(255,255,255,.07);color:#EDE9E2;font:600 11.5px var(--sans);white-space:nowrap;cursor:pointer}
 #vFull .v12-tot .sj-anki .vocab-backup-btn:hover{background:rgba(255,255,255,.16);color:#fff}
-#vFull .v12-tot .sj-anki .sj-st{flex-basis:100%;margin:0;text-align:right;color:#A8A299;font-size:12px}
+#vFull .v12-tot .sj-anki .sj-st{position:absolute;left:0;right:0;top:calc(100% + 6px);margin:0;text-align:right;color:#A8A299;font-size:12px;line-height:1.4;white-space:normal}
 #vFull .v12-tot .sj-anki .sj-st:empty{display:none}
 @media(max-width:560px){#sjAcctStore{padding:18px 16px}.st-ring-row{flex-direction:column;align-items:stretch;gap:14px;padding:14px}.st-ring{margin:0 auto;width:88px;height:88px}.st-ring .st-ring-c{font-size:21px}}
 </style>
