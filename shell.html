@@ -15800,8 +15800,12 @@ html:not([lang="ko"]) button[id^="transToggle"]:not(.sj-has-tr),html:not([lang="
   /* 휴대폰: 번호 바는 위아래로 움직일 때만 보이고 1.2초 뒤 사라짐. 손가락을 대고 있으면 그대로 */
   .jump-nav{opacity:0;pointer-events:none;transition:opacity .3s ease}
   html.sj-jn-show .jump-nav{opacity:1;pointer-events:auto;transition-duration:.12s}
-  /* 위 버튼은 번역·내 번역·모두 닫기·Aa 넷만. 인용·인쇄는 ⋯ 메뉴로, 나란히 보기는 좁은 화면에서 쓸 수 없어 숨김 */
-  .controls-row .cite-open,.controls-row .split-open{display:none!important}
+  /* 휴대폰(<=640px): ← · 번역 · 내 번역 · 인용하기 · Aa 를 한 줄에 다 표시. 모두 닫기·인쇄·나란히·뒤로 글자는 숨김 */
+  .controls-row .cite-open:not(.sj-print-open){display:inline-flex!important}
+  .controls-row .sj-print-open,.controls-row .split-open,.controls-row [id^="closeAllInfo"],.controls-row button.cr-back .cr-back-l{display:none!important}
+  .controls-row button.cr-back{padding:0 6px 0 2px!important;min-width:28px!important}
+  .controls-row .ctl-scroll{gap:4px!important}
+  .controls-row .ctl-scroll>button{padding:6px 8px!important;font-size:13px!important;white-space:nowrap!important}
   .controls-row .lbl-full{display:none}.controls-row .lbl-short{display:inline}
 }
 @media not all{.jump-nav{transition:none!important}}
@@ -28681,6 +28685,30 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
     var head = openLang.querySelector(":scope > .lang-head");
     if (head) head.click();
   });
+})();
+</script>
+<script id="sj-swipe-back-js">
+/* 휴대폰/터치 기기: 읽기 화면 왼쪽 끝에서 오른쪽으로 스와이프하면 뒤로(서재로) 이동(2027-01-02) */
+(function () {
+  var sx = 0, sy = 0, tracking = false;
+  document.addEventListener("touchstart", function (e) {
+    if (!e.touches || e.touches.length !== 1) { tracking = false; return; }
+    var t = e.touches[0];
+    if (t.clientX > 28) { tracking = false; return; }
+    var sv = document.querySelector(".study-view.active");
+    if (!sv || document.querySelector("dialog[open], .sj-ov.show, #sjPrintDlg, #sjRecall, #sjTour, .word-sheet.open, #navMore.open")) { tracking = false; return; }
+    sx = t.clientX; sy = t.clientY; tracking = true;
+  }, { passive: true });
+  document.addEventListener("touchend", function (e) {
+    if (!tracking || !e.changedTouches || !e.changedTouches.length) { tracking = false; return; }
+    var t = e.changedTouches[0], dx = t.clientX - sx, dy = Math.abs(t.clientY - sy);
+    tracking = false;
+    if (dx > 72 && dy < 54) {
+      var back = document.querySelector(".study-view.active .cr-back");
+      if (back) back.click();
+      else if (typeof goBackView === "function") goBackView();
+    }
+  }, { passive: true });
 })();
 </script>
 </body>
