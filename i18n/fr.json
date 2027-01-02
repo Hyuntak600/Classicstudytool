@@ -2934,5 +2934,7 @@
   "연습하기와 시험보기": "Pratique et test",
   "책을 누르면 플래시카드 연습과 시험보기를 골라 복습할 수 있어요": "Touchez un livre pour choisir cartes ou test",
   "종료": "Quitter",
-  "개 단어를 내려받았어요. 플래시카드 앱에서 가져올 때 \"HTML 허용\"을 켜 주세요.": " mots téléchargés. Lors de l’import dans une appli de cartes, activez « Autoriser le HTML »."
+  "개 단어를 내려받았어요. 플래시카드 앱에서 가져올 때 \"HTML 허용\"을 켜 주세요.": " mots téléchargés. Lors de l’import dans une appli de cartes, activez « Autoriser le HTML ».",
+  "표기 언어": "Langue",
+  "기본": "Défaut"
 }

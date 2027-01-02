@@ -16163,8 +16163,13 @@ var MLA_MON = ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'June', 'July', 'Aug.', 'S
 var EN_MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 /* 인용 두 가지를 html(기울임 포함)로 만든다. 글만 필요하면 htmlText() */
+function citeLang(st) {
+  var sel = $('#sjCiteLang'), v = sel ? sel.value : 'auto';
+  if (v === 'ko' || v === 'en') return v;
+  return uiL() === 'ko' ? 'ko' : styleLang(st);
+}
 function buildCite(rows) {
-  var st = $('#sjStyle').value, l = styleLang(st), m = workMeta(S.workKey), I = function (t) { return '<i>' + esc(t) + '</i>'; };
+  var st = $('#sjStyle').value, l = citeLang(st), m = workMeta(S.workKey), I = function (t) { return '<i>' + esc(t) + '</i>'; };
   var T = titleIn(m, l), A = authorIn(m, l), ED = editionIn(m, l), L = locOf(rows), AB = abbrOf(rows);
   if (st === 'sbl' && m.bible) AB = AB.replace(/\./g, '');
   var trRows = trMode() === 'none' ? [] : rows.filter(function (x) { return x.tr; }), who = '';
@@ -16177,7 +16182,7 @@ function buildCite(rows) {
   switch (st) {
     case 'classics': inText = quote + ' (' + (AB ? esc(AB) : I(T)) + ' ' + esc(L) + (w ? '; ' + w : '') + ')'; break;
     case 'sbl': inText = quote + ' (' + (AB ? esc(AB) : Tb) + ' ' + esc(L) + (w ? ', ' + w : '') + ')'; break;
-    case 'apa': inText = quote + ' (' + (m.bible ? (edName ? I(edName) : Tb) + ', n.d., ' + esc(T) + ' ' : (A ? esc(A) : I(T)) + ', n.d., ') + esc(L) + (w ? '; ' + w : '') + ')'; break;
+    case 'apa': inText = quote + ' (' + (m.bible ? (edName ? I(edName) : Tb) + (l === 'ko' ? ', 연도 미상, ' : ', n.d., ') + esc(T) + ' ' : (A ? esc(A) : I(T)) + (l === 'ko' ? ', 연도 미상, ' : ', n.d., ')) + esc(L) + (w ? '; ' + w : '') + ')'; break;
     case 'mla': inText = quote + ' (' + (m.bible ? (edName ? I(edName) + ', ' : '') + esc(AB || T) : (A ? esc(A) + ', ' : '') + I(T)) + ' ' + esc(L) + (w ? '; ' + w : '') + ')'; break;
     case 'gbt': inText = quote + '（' + (A ? esc(A) : '') + (m.bible ? esc(T) : '《' + esc(T) + '》') + esc(L) + (w ? '，' + w : '') + '）'; break;
     case 'iso': inText = quote + ' (' + (A ? esc(A) + ', ' : '') + Tb + ' ' + esc(L) + (w ? ', ' + w : '') + ')'; break;
@@ -16192,15 +16197,21 @@ function buildCite(rows) {
   var url = SITE + (l === 'ko' ? '' : '/en') + '/' + S.workKey + '/' + S.book + '/', U = esc(url), E = ED ? esc(ED) : '';
   var orig = m.orig && m.orig !== T ? ' (' + esc(m.orig) + ')' : '', bib;
   switch (st) {
-    case 'apa': bib = (A ? esc(invName(A, m, 'init')).replace(/\.$/, '') + '. (n.d.). ' + I(T) + (E ? ' [' + E + ']' : '') + '. ' : I(T) + (E ? ' [' + E + ']' : '') + '. (n.d.). ') + 'Unstolen. Retrieved ' + EN_MON[M] + ' ' + D + ', ' + Y + ', from ' + U; break;
-    case 'mla': bib = (A ? esc(invName(A, m, 'full')) + '. ' : '') + I(T) + '. ' + (E ? E + ', ' : '') + 'Unstolen, ' + esc(url.replace(/^https?:\/\//, '')) + '. Accessed ' + D + ' ' + MLA_MON[M] + ' ' + Y + '.'; break;
+    case 'apa':
+      if (l === 'ko') { bib = (A ? esc(A) + '. (연도 미상). ' + '『' + esc(T) + '』' + (E ? ' [' + E + ']' : '') + '. ' : '『' + esc(T) + '』' + (E ? ' [' + E + ']' : '') + '. (연도 미상). ') + 'Unstolen. ' + Y + '년 ' + (M + 1) + '월 ' + D + '일 접속, ' + U; break; }
+      bib = (A ? esc(invName(A, m, 'init')).replace(/\.$/, '') + '. (n.d.). ' + I(T) + (E ? ' [' + E + ']' : '') + '. ' : I(T) + (E ? ' [' + E + ']' : '') + '. (n.d.). ') + 'Unstolen. Retrieved ' + EN_MON[M] + ' ' + D + ', ' + Y + ', from ' + U; break;
+    case 'mla':
+      if (l === 'ko') { bib = (A ? esc(A) + '. ' : '') + '『' + esc(T) + '』. ' + (E ? E + ', ' : '') + 'Unstolen, ' + esc(url.replace(/^https?:\/\//, '')) + '. ' + Y + '년 ' + (M + 1) + '월 ' + D + '일 접속.'; break; }
+      bib = (A ? esc(invName(A, m, 'full')) + '. ' : '') + I(T) + '. ' + (E ? E + ', ' : '') + 'Unstolen, ' + esc(url.replace(/^https?:\/\//, '')) + '. Accessed ' + D + ' ' + MLA_MON[M] + ' ' + Y + '.'; break;
     case 'ko': bib = (A ? esc(A) + '. ' : '') + (m.bible ? esc(T) : '『' + esc(T) + '』') + orig + '. ' + (E ? E + '. ' : '') + 'Unstolen. ' + U + ' (' + Y + '년 ' + (M + 1) + '월 ' + D + '일 접속).'; break;
     case 'gbt': bib = (A ? esc(A) + '. ' : '') + esc(T) + '[EB/OL]. ' + (E ? E + '. ' : '') + 'Unstolen. [' + Y + '-' + p2(M + 1) + '-' + p2(D) + ']. ' + U + '.'; break;
     case 'iso':
       if (l === 'ru') { bib = (A ? esc(A) + '. ' : '') + esc(T) + ' [Электронный ресурс]. ' + (E ? E + '. ' : '') + 'Unstolen. URL: ' + U + ' (дата обращения: ' + p2(D) + '.' + p2(M + 1) + '.' + Y + ').'; break; }
       var iw = ISOW[l] || ISOW.en, ds; try { ds = new Intl.DateTimeFormat(l === 'en' ? 'en-GB' : l, { day: 'numeric', month: 'long', year: 'numeric' }).format(d); } catch (e) { ds = Y + '-' + p2(M + 1) + '-' + p2(D); }
       bib = (A ? esc(invName(A, m, 'iso')) + '. ' : '') + I(T) + ' [' + iw[0] + ']. ' + (E ? E + '. ' : '') + 'Unstolen. [' + iw[1] + ' ' + esc(ds) + ']. ' + esc(iw[2]) + U; break;
-    default: bib = (A ? esc(invName(A, m, 'full')) + '. ' : '') + I(T) + orig + '. ' + (E ? E + '. ' : '') + 'Unstolen. Accessed ' + EN_MON[M] + ' ' + D + ', ' + Y + '. ' + U + '.';   // 고전학·Chicago·SBL
+    default:
+      if (l === 'ko') { bib = (A ? esc(A) + '. ' : '') + (m.bible ? esc(T) : '『' + esc(T) + '』') + orig + '. ' + (E ? E + '. ' : '') + 'Unstolen. ' + Y + '년 ' + (M + 1) + '월 ' + D + '일 접속. ' + U + '.'; break; }
+      bib = (A ? esc(invName(A, m, 'full')) + '. ' : '') + I(T) + orig + '. ' + (E ? E + '. ' : '') + 'Unstolen. Accessed ' + EN_MON[M] + ' ' + D + ', ' + Y + '. ' + U + '.';   // 고전학·Chicago·SBL
   }
   return { inText: inText, bib: bib, l: l };
 }
@@ -16221,17 +16232,19 @@ function ensureDlg() {
   d.innerHTML = '<div class="sj-card" role="dialog" aria-modal="true" aria-label="인용"><div class="sj-hd"><div class="sj-hd-t"><h3>인용</h3><p class="sj-cite" id="sjCite" data-noi18n></p></div><button class="sj-x" type="button" aria-label="닫기">×</button></div><div class="sj-bd"><p class="sj-st" id="sjNone">구절은 작품의 권 화면에서 열면 내보낼 수 있어요.</p><div id="sjPass">' +
     '<div class="sj-hero-box"><div class="sj-hero-top"><b id="sjHeroLbl">본문 인용</b><span class="sj-edit-hint">클릭해 직접 수정</span></div><div class="sj-hero-body"><div class="sj-out-v" id="sjInText" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" data-noi18n></div><div class="sj-out-v" id="sjBib" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" data-noi18n></div></div><div class="sj-hero-bot"><button type="button" class="sj-cite-swap" id="sjCiteSwap" aria-label="인용 형식 전환">⇄ 참고문헌</button></div></div>' +
     '<div class="sj-cfg"><div class="sj-row sj-cfg-4"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label><label>인용할 글 <select id="sjTr"><option value="none">원문</option><option value="mine">원문과 내 번역</option></select></label><label>양식 <select id="sjStyle">' + CITE_STYLES.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + '</option>'; }).join('') + '</select></label></div>' +
-    '<div class="sj-row" id="sjNameRow"><label>번역자 <input id="sjName" type="text" maxlength="120" autocomplete="name" placeholder="비우면 ‘필자 역’"></label></div></div>' +
+    '<div class="sj-row sj-cfg-2"><label class="sj-lang-fld">표기 언어 <select id="sjCiteLang"><option value="auto">기본</option><option value="ko">한국어</option><option value="en">English</option></select></label><label id="sjNameRow">번역자 <input id="sjName" type="text" maxlength="120" autocomplete="name" placeholder="비우면 ‘필자 역’"></label></div></div>' +
     '<div class="sj-ft"><p class="sj-st" id="sjSt" aria-live="polite"></p><div class="sj-btns"><button type="button" class="sj-btn sj-btn-sec" id="sjMd">.md</button><button type="button" class="sj-btn sj-btn-sec" id="sjDocx">.docx (대역 표)</button><button type="button" class="sj-btn sj-btn-pri" id="sjCopyMain" data-copy="in">복사</button></div></div></div></div>' +
     '</div>';
   document.body.appendChild(d);
   d.addEventListener('click', function (e) { if (e.target === d || e.target.className === 'sj-x') d.classList.remove('show'); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.classList.remove('show'); });
-  ['sjFrom', 'sjTo', 'sjTr', 'sjStyle'].forEach(function (id) { $('#' + id).addEventListener('change', function () {
+  if ($('#sjCiteLang')) $('#sjCiteLang').value = lsGet('sjCiteLang', 'auto');
+  ['sjFrom', 'sjTo', 'sjTr', 'sjStyle', 'sjCiteLang'].forEach(function (id) { if (!$('#' + id)) return; $('#' + id).addEventListener('change', function () {
     if (id === 'sjFrom' && +$('#sjTo').value < +$('#sjFrom').value) $('#sjTo').value = $('#sjFrom').value;
     if (id === 'sjTo' && +$('#sjTo').value < +$('#sjFrom').value) $('#sjFrom').value = $('#sjTo').value;
     if (id === 'sjStyle') lsSet('sjCiteStyle', $('#sjStyle').value);
     if (id === 'sjTr') lsSet('sjCiteTr', $('#sjTr').value);
+    if (id === 'sjCiteLang') lsSet('sjCiteLang', $('#sjCiteLang').value);
     refresh();
   }); });
   $('#sjName').value = lsGet('sjCiteName', '');
@@ -28585,7 +28598,8 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
 /* 설정 섹션: 미리보기 아래 컴팩트하게 */
 #sjExpOv .sj-cfg{margin:16px 0 0;padding-top:16px;border-top:1px solid var(--border-soft,var(--border))}
 #sjExpOv .sj-row{display:flex;gap:10px;align-items:flex-end;margin:0 0 10px}
-#sjExpOv .sj-row[hidden]{display:none!important}
+#sjExpOv .sj-row[hidden],#sjExpOv #sjNameRow[hidden]{display:none!important}
+#sjExpOv .sj-cfg-2>.sj-lang-fld{flex:0 0 148px}
 #sjExpOv .sj-row:last-child{margin-bottom:0}
 #sjExpOv .sj-cfg-4{display:grid;grid-template-columns:minmax(0,.58fr) minmax(0,.58fr) minmax(0,1.95fr) minmax(0,.95fr);gap:10px;align-items:end}
 #sjExpOv .sj-row label{gap:5px;font:600 11px/1.2 var(--sans);letter-spacing:.03em;color:var(--text-sub)}
