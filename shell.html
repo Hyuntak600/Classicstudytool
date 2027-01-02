@@ -26262,8 +26262,8 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 #view-vocab-quiz-detail .vqt-r{display:grid;grid-template-columns:28px minmax(0,.9fr) minmax(0,1.3fr) 96px;gap:16px;align-items:center;padding:14px 6px;border-bottom:1px solid var(--border-soft,var(--border))}
 #view-vocab-quiz-detail .vqt-r[hidden]{display:none}
 #view-vocab-quiz-detail .vqt-r .vqt-n{font:500 13px var(--sans);font-variant-numeric:tabular-nums;color:var(--text-faint,var(--text-sub))}
-#view-vocab-quiz-detail .vqt-g{min-width:0;font-size:22px;line-height:1.3;color:var(--text-main);overflow-wrap:anywhere}
-#view-vocab-quiz-detail .vqt-g small{display:block;margin-top:2px;font:12px var(--sans);color:var(--text-sub)}
+#view-vocab-quiz-detail .vqt-g{min-width:0;font-family:"Gentium Book Plus","Gentium Plus","GFS Didot","Noto Serif",var(--serif);font-size:22px;line-height:1.35;color:var(--text-main);overflow-wrap:anywhere}
+#view-vocab-quiz-detail .vqt-g small{display:block;margin-top:3px;font-family:"Gentium Book Plus","Gentium Plus","GFS Didot","Noto Serif",var(--sans);font-size:12.5px;line-height:1.45;color:var(--text-sub)}
 #view-vocab-quiz-detail .vqt-a{min-width:0}
 #view-vocab-quiz-detail .vqt-a p{margin:0}
 #view-vocab-quiz-detail .vqt-gl{font:15.5px/1.55 var(--serif);color:var(--text-main)}
@@ -26274,15 +26274,12 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
 #view-vocab-quiz-detail .vqt-r[data-s="no"] .vqt-mine span{color:#B5524A;text-decoration:line-through;text-decoration-color:color-mix(in srgb,#B5524A 55%,transparent)}
 #view-vocab-quiz-detail .vqt-r[data-s="part"] .vqt-mine span{color:#A87412}
 #view-vocab-quiz-detail .vqt-mine small{margin-left:6px;color:var(--text-sub)}
-#view-vocab-quiz-detail .vqt-mk{justify-self:end;display:inline-flex;align-items:center;gap:8px;font:500 13px var(--sans);white-space:nowrap}
-#view-vocab-quiz-detail .vqt-mk i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal}
-#view-vocab-quiz-detail .vqt-mk svg{width:14px;height:14px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#view-vocab-quiz-detail .vqt-mk{justify-self:end;display:inline-flex;align-items:center;gap:6px;font:600 13px var(--sans);letter-spacing:.01em;white-space:nowrap}
+#view-vocab-quiz-detail .vqt-mk i{display:none;place-items:center;width:auto;height:auto;border-radius:0;background:none!important;font-style:normal}
+#view-vocab-quiz-detail .vqt-mk svg{width:14px;height:14px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
 #view-vocab-quiz-detail .vqt-r[data-s="ok"] .vqt-mk{color:#2F7D4B}
-#view-vocab-quiz-detail .vqt-r[data-s="ok"] .vqt-mk i{background:color-mix(in srgb,#2FA05B 14%,transparent)}
 #view-vocab-quiz-detail .vqt-r[data-s="part"] .vqt-mk{color:#A87412}
-#view-vocab-quiz-detail .vqt-r[data-s="part"] .vqt-mk i{background:color-mix(in srgb,#E0A01E 18%,transparent)}
 #view-vocab-quiz-detail .vqt-r[data-s="no"] .vqt-mk{color:#B5524A}
-#view-vocab-quiz-detail .vqt-r[data-s="no"] .vqt-mk i{background:color-mix(in srgb,#D2483D 13%,transparent)}
 #view-vocab-quiz-detail .vqt-empty{margin:0;padding:28px 6px;font:14px var(--sans);color:var(--text-sub)}
 :root[data-theme="dark"] #view-vocab-quiz-detail .vqt-hero{box-shadow:inset 0 0 0 1px rgba(255,255,255,.06)}
 :root[data-theme="dark"] #view-vocab-quiz-detail .vqt-r[data-s="ok"] .vqt-mk{color:#8fc0a0}
@@ -26299,6 +26296,7 @@ details[open]>:not(summary){animation:dtOpen .22s ease-out both}
   #view-vocab-quiz-detail .vqt-r{grid-template-columns:22px minmax(0,1fr) 34px;gap:6px 12px}
   #view-vocab-quiz-detail .vqt-r .vqt-a{grid-column:2/-1;grid-row:2}
   #view-vocab-quiz-detail .vqt-mk b{display:none}
+  #view-vocab-quiz-detail .vqt-mk i{display:grid}
 }
 /* --- 시험 끝 화면: 점수를 같은 원그래프로 --- */
 #view-vocab-quiz-session .quiz-result-score .vqt-ring{width:132px;height:132px;margin:0 auto 6px}
