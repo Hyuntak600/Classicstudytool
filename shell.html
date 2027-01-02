@@ -18219,7 +18219,7 @@ body:has(#view-hub.active) .site-footer>p:first-child{display:none}
 /* ② 갈래 = 계통도. 상자 없이 종이 위에 줄기와 가지 */
 #view-hub .bookshelf .sub-list{--uv-t0:.15s;display:block;position:relative;margin:0;padding:12px 0 6px 46px;border:0;background:none;transform:none}
 #view-hub .bookshelf>.lang>.lang-body>.lang-body-inner>.sub-list{--uv-t0:.5s;padding:calc(22px * var(--bs,1)) 0 calc(14px * var(--bs,1)) 46px}
-#view-hub .bookshelf .lang.sub>.lang-head{position:relative;display:block;width:100%;aspect-ratio:auto!important;height:auto;min-height:0;margin:0;padding:6px 0 12px;border-radius:0!important;background:none!important;box-shadow:none!important;outline:0;color:var(--uv-ink);text-align:left}
+#view-hub .bookshelf .lang.sub>.lang-head{position:relative;display:block;width:100%;aspect-ratio:auto!important;height:auto;min-height:0;margin:0;padding:9px 0;border-radius:0!important;background:none!important;box-shadow:none!important;outline:0;color:var(--uv-ink);text-align:left}
 #view-hub .bookshelf .lang.sub>.lang-head::before{content:"";position:absolute;left:-26px;top:0;bottom:0;width:1.5px;background:var(--uv-lapis);transform-origin:top}
 #view-hub .bookshelf .lang.sub>.lang-head::after{content:"";position:absolute;left:-26px;top:21px;width:20px;height:1.5px;background:var(--uv-lapis);transform-origin:left;transition:height .2s,top .2s}
 #view-hub .bookshelf .sub-list>.lang.sub:first-child>.lang-head::before{top:-12px}
@@ -27928,7 +27928,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
 .tr-box .tr-h{display:block;margin:0 0 6px;font:700 20px/1.38 var(--serif);color:#fff;word-break:keep-all}
 .tr-box .tr-p{display:block;font-size:15px;line-height:1.55;color:#E4DFD6;white-space:pre-line;word-break:keep-all}
 .tr-foot{display:flex;justify-content:flex-end;margin-top:6px}
-.tr-skip{min-height:32px;padding:0 4px;border:0;background:none;color:#A8A299;font:12px var(--sans);text-decoration:underline;cursor:pointer}
+.tr-skip{min-height:32px;padding:0 4px;border:0;background:none;color:#A8A299;font:12px var(--sans);text-decoration:none;cursor:pointer}
 .tr-box .tr-note{display:block;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.18);font-size:13.5px;line-height:1.55;color:#D8D2C8;white-space:pre-line;word-break:keep-all}
 .tr-foot.go{flex-direction:column;align-items:stretch;gap:2px;margin-top:12px}
 .tr-foot.go .tr-end{min-height:44px}
@@ -27956,7 +27956,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
   var CODE = { langHe: 'he', langGrc: 'grc', langLa: 'la', langEs: 'es', langPt: 'pt', langZh: 'zh' };
   var BOOKS6 = [['א', 42, 160, '#3b342a', '217,203,174'], ['Ω', 46, 186, '#2c4d3d', '133,211,171'], ['L', 38, 170, '#66221d', '239,138,127'],
     ['Ñ', 44, 150, '#543b29', '227,173,116'], ['Ã', 40, 178, '#344f7c', '143,176,245'], ['文', 44, 164, '#413c4e', '191,176,240']];
-  var N = 14, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0, ready = '', lastAt = '', waited = 0, again = false;
+  var N = 14, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', chosenShelf = '', inMany = false, missing = 0, shown = '', scrolled = null, lost = 0, ready = '', lastAt = '', waited = 0, again = false;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function visible(n) { if (!n || !n.isConnected) return false; var r = n.getBoundingClientRect(); return r.width > 2 && r.height > 2 && getComputedStyle(n).visibility !== 'hidden'; }
@@ -28016,7 +28016,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     hole = el('div', 'tr-hole'); ring = el('div', 'tr-ring'); box = el('div', 'tr-box'); box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite');
     hole.hidden = ring.hidden = box.hidden = true;
     root.appendChild(hole); root.appendChild(ring); root.appendChild(box); document.body.appendChild(root);
-    step = 0; lang = ''; shown = ''; missing = 0; ready = lastAt = ''; waited = 0;
+    step = 0; lang = ''; chosenShelf = ''; inMany = false; shown = ''; missing = 0; ready = lastAt = ''; waited = 0;
     greet(name, function () {
       if (!root) return;
       if (typeof showView === 'function') showView('view-hub');
@@ -28051,7 +28051,8 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     try { fetch('/api/me/study-lang', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ lang: code }) }).catch(function () {}); } catch (e) {}
   }
 
-  function bookName() { var t = document.querySelector('#' + BOOK[lang] + ' > .shelf-head .work-title'); return t && t.firstChild ? t.firstChild.textContent.trim() : ''; }   // 뒤에 붙는 저자 이름은 뺀다
+  function activeShelf() { var el = chosenShelf && document.getElementById(chosenShelf); if (el && !folded(el)) return el; return document.getElementById(BOOK[lang]); }
+  function bookName() { var sh = activeShelf(); var t = sh && sh.querySelector(':scope > .shelf-head .work-title'); return t && t.firstChild ? t.firstChild.textContent.trim() : ''; }   // 뒤에 붙는 저자 이름은 뺀다
   function folded(n) { for (var p = n.parentElement; p; p = p.parentElement) if (p.classList && p.classList.contains('lang') && !p.classList.contains('open')) return true; return false; }
   function reading() { var v = $('.view.active'); return v && v.id !== 'view-hub' && v.querySelector('.greek-word') ? v : null; }
   function panel() { var b = pick('.info-panel .vocab-save-btn'); return b ? b.closest('.info-panel') : null; }
@@ -28062,23 +28063,33 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       var open = $('#view-hub .bookshelf > .lang.open');
       if (open && BOOK[open.id]) { remember(open.id); step = 2; return look(); }
       var heads = document.querySelectorAll('#view-hub .bookshelf > .lang > .lang-head');
-      return { key: 'lang', spot: [].slice.call(heads).filter(visible), title: T('공부하고 싶은 언어를 선택하세요'), lines: '' };
+      return { key: 'lang', many: true, spot: [].slice.call(heads).filter(visible), title: T('공부하고 싶은 언어를 선택하세요'), lines: '' };
     }
     if (step === 2) {
-      var shelf = document.getElementById(BOOK[lang]);
-      if (!shelf) { step = 8; return look(); }
-      if (reading() || (shelf.classList.contains('open') && !folded(shelf))) { step = 3; return look(); }
-      var closed = null;   // 책이 접힌 갈래 안에 있으면 바깥 갈래부터
-      for (var p = shelf.parentElement; p; p = p.parentElement) if (p.classList && p.classList.contains('lang') && !p.classList.contains('open')) closed = p;
-      var target = closed ? closed.querySelector(':scope > .lang-head') : shelf.querySelector(':scope > .shelf-head');
+      if (reading()) { step = 4; return look(); }
+      var openLang = document.getElementById(lang);
       var subQ = lang === 'langLa' ? '공부하고 싶은 시대를 선택하세요' : lang === 'langGrc' ? '공부하고 싶은 방언을 선택하세요' : lang === 'langZh' ? '공부하고 싶은 문체를 선택하세요' : '공부하고 싶은 갈래를 선택하세요';
-      return { key: 'book' + (closed ? closed.id : ''), spot: [target], ring: target,
-        title: closed ? T(subQ) : T('같이 한번 들어가 봐요'),
-        lines: closed ? '' : F('예시로 {0}를 열어 볼게요', bookName()) };
+      var subOpen = openLang && openLang.querySelector('.lang.sub.open');
+      var subHeads = openLang ? [].slice.call(openLang.querySelectorAll(':scope > .lang-body > .lang-body-inner > .sub-list > .lang.sub > .lang-head')).filter(visible) : [];
+      if (!subOpen && subHeads.length) {
+        chosenShelf = '';   // 세부 시대·방언·문체는 DB에 저장하지 않고 안내 안에서만 고르게 한다
+        return { key: 'sub:' + lang, many: true, spot: subHeads, title: T(subQ), lines: '' };
+      }
+      var anyOpenShelf = openLang && [].slice.call(openLang.querySelectorAll('.shelf.open')).filter(function (x) { return !folded(x); })[0];
+      if (anyOpenShelf) { chosenShelf = anyOpenShelf.id; step = 3; return look(); }
+      var shelf = null;
+      if (subOpen) shelf = subOpen.querySelector('.shelf');
+      if (!shelf) shelf = document.getElementById(BOOK[lang]);
+      if (!shelf) { step = 8; return look(); }
+      chosenShelf = shelf.id;
+      var target = shelf.querySelector(':scope > .shelf-head');
+      return { key: 'book' + shelf.id, spot: [target], ring: target,
+        title: T('같이 한번 들어가 봐요'),
+        lines: F('예시로 {0}를 열어 볼게요', bookName()) };
     }
     if (step === 3) {
       if (reading()) { step = 4; return look(); }
-      var sh = document.getElementById(BOOK[lang]);
+      var sh = activeShelf();
       if (!sh || !sh.classList.contains('open') || folded(sh)) { step = 2; return look(); }   // 옆 갈래를 눌러 책이 접혔으면 한 단계 돌아간다
       var tile = sh.querySelector('.book-grid .mac-tile');   // 첫 칸이 1장. 삼국지연의처럼 칸에 회목이 함께 적히는 책이 있어 글자로 찾지 않는다
       var chapTxt = lang === 'langZh' ? '1회로 들어가 봐요' : lang === 'langHe' ? '1장으로 들어가 봐요' : '1권으로 들어가 봐요';
@@ -28148,11 +28159,26 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     return { key: 'pro-on', spot: [store], end: true, title: T('Pro 체험 중이에요'), lines: free || T('카드 없음 · 자동 결제 없음') };
   }
 
+  function spotBox(n) {
+    var base = n.getBoundingClientRect();
+    if (!n.matches || !n.matches('#view-hub .bookshelf .lang.sub > .lang-head')) return base;
+    var r = null, nodes = n.querySelectorAll('.work-title, .uv-ko, .work-lang');
+    [].forEach.call(nodes, function (el) {
+      if (!visible(el)) return;
+      var rg = document.createRange(); rg.selectNodeContents(el);
+      var tr = rg.getBoundingClientRect();
+      if (!tr || !tr.width) tr = el.getBoundingClientRect();
+      r = r ? { left: Math.min(r.left, tr.left), top: Math.min(r.top, tr.top), right: Math.max(r.right, tr.right), bottom: Math.max(r.bottom, tr.bottom) } : { left: tr.left, top: tr.top, right: tr.right, bottom: tr.bottom };
+    });
+    if (!r) return base;
+    var px = 12, py = 7;
+    return { left: r.left - px, top: r.top - py, right: r.right + px, bottom: r.bottom + py, width: (r.right - r.left) + px * 2, height: (r.bottom - r.top) + py * 2 };
+  }
   function union(list) {
     var r = null;
     list.forEach(function (n) {
       if (!visible(n)) return;
-      var b = n.getBoundingClientRect();
+      var b = spotBox(n);
       r = r ? { left: Math.min(r.left, b.left), top: Math.min(r.top, b.top), right: Math.max(r.right, b.right), bottom: Math.max(r.bottom, b.bottom) } : { left: b.left, top: b.top, right: b.right, bottom: b.bottom };
     });
     return r;
@@ -28161,7 +28187,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
   function unhi() { [].forEach.call(document.querySelectorAll('.sj-tr-hi'), function (n) { n.classList.remove('sj-tr-hi'); }); }
   function hook(h) {   // 마우스는 올리면, 터치는 누르는 동안 강조
     if (h._trHook) return; h._trHook = 1;
-    function set(v) { if (!root || step !== 1) v = false; h.classList.toggle('sj-tr-hi', v); if (h._trCell) h._trCell.classList.toggle('on', v); }
+    function set(v) { if (!root || !inMany) v = false; h.classList.toggle('sj-tr-hi', v); if (h._trCell) h._trCell.classList.toggle('on', v); }
     ['pointerenter', 'pointerdown', 'focus'].forEach(function (n) { h.addEventListener(n, function () { set(true); }); });
     ['pointerleave', 'pointercancel', 'blur'].forEach(function (n) { h.addEventListener(n, function () { set(false); }); });
   }
@@ -28169,12 +28195,12 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     while (cellEls.length < list.length) { var c = el('div', 'tr-cell'); root.insertBefore(c, box); cellEls.push(c); }
     while (cellEls.length > list.length) cellEls.pop().remove();
     if (!list.length) unhi();
-    list.forEach(function (h, i) { hook(h); h._trCell = cellEls[i]; place(cellEls[i], h.getBoundingClientRect(), 3); cellEls[i].classList.toggle('on', h.classList.contains('sj-tr-hi')); });
+    list.forEach(function (h, i) { hook(h); h._trCell = cellEls[i]; place(cellEls[i], spotBox(h), 3); cellEls[i].classList.toggle('on', h.classList.contains('sj-tr-hi')); });
   }
   function cut(list, vw, vh) {   // 화면 전체를 덮고 칸마다 둥근 구멍
     var d = 'M0 0H' + vw + 'V' + vh + 'H0Z';
     list.forEach(function (h) {
-      var b = h.getBoundingClientRect(), x = b.left - 3, y = b.top - 3, w = b.width + 6, t = b.height + 6, q = 5;
+      var b = spotBox(h), x = b.left - 3, y = b.top - 3, w = b.width + 6, t = b.height + 6, q = 5;
       d += 'M' + (x + q) + ' ' + y + 'H' + (x + w - q) + 'Q' + (x + w) + ' ' + y + ' ' + (x + w) + ' ' + (y + q) + 'V' + (y + t - q) + 'Q' + (x + w) + ' ' + (y + t) + ' ' + (x + w - q) + ' ' + (y + t) +
         'H' + (x + q) + 'Q' + x + ' ' + (y + t) + ' ' + x + ' ' + (y + t - q) + 'V' + (y + q) + 'Q' + x + ' ' + y + ' ' + (x + q) + ' ' + y + 'Z';
     });
@@ -28202,7 +28228,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       bar.appendChild(el('span', '', at + ' / ' + N)); box.appendChild(bar);
       box.appendChild(el('strong', 'tr-h', s.title)); box.appendChild(el('span', 'tr-p', s.lines));
       if (s.note) box.appendChild(el('span', 'tr-note', s.note));
-      var foot = el('div', 'tr-foot'), b = el('button', s.end ? 'tr-end' : 'tr-skip', T(s.end ? '끝내기' : '건너뛰기')); b.type = 'button';
+      var foot = el('div', 'tr-foot'), b = el('button', s.end ? 'tr-end' : 'tr-skip', T(s.end ? '끝내기' : '종료')); b.type = 'button';
       foot.appendChild(b); b.onclick = function () { stop(); };
       if (s.btn) {
         var nx = el('button', 'tr-end', s.btn); nx.type = 'button'; nx.onclick = s.onBtn;
@@ -28267,7 +28293,8 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     if (lost > 6) { lost = 0; scrolled = null; }
     // 화면보다 큰 대상은 보이는 만큼만
     r = { left: Math.max(r.left, 4), top: Math.max(r.top, 4), right: Math.min(r.right, vw - 4), bottom: Math.min(r.bottom, vh - 4) };
-    var many = s.key === 'lang', heads = many ? s.spot.filter(visible) : [];
+    var many = !!s.many, heads = many ? s.spot.filter(visible) : [];
+    inMany = many;
     cells(heads);
     hole.classList.toggle('many', many);
     hole.classList.toggle('bare', !many && s.spot.length === 1 && s.ring === s.spot[0]);
