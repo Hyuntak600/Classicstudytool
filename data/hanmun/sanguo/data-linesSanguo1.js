@@ -5811,7 +5811,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "집 가, 가운데 중",
     "syntax": "[NP [NP 家中] [NP 大門上]] 대문의 소속 범위를 한정한다.",
     "meaning": "집안, 자기 집",
-    "background": "각 신도의 집을 가리킨다.",
+    "background": "태평도(太平道) 신도들이 각자의 집안에 장각의 위패나 이름을 모셔 두고 아침저녁으로 공양하던 신앙 풍경을 가리킨다. 종교적 결속이 순식간에 대규모 군사 봉기로 번진 배경을 압축해 보여 준다.",
     "etymology": "家는 宀(집) 아래 豕(돼지)를 둔 회의·형성자로 《說文解字》(설문해자)에 '거처(居)'로 풀이된다.",
     "simplified": "家中"
    },
@@ -6843,7 +6843,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "베풀 장, 보배 보",
     "syntax": "[NP 張寶] 삽입절의 주어이다.",
     "meaning": "장보",
-    "background": "장각의 둘째 아우이다.",
+    "background": "장보(張寶, ?~184)는 거록 사람 장각의 둘째 아우로, 황건 봉기 때 스스로 지공장군(地公將軍)을 칭했다. 형 장각이 천공장군, 아우 장량이 인공장군을 맡아 천·지·인 삼재(三才)의 구도로 신도들을 통솔하였다.",
     "etymology": "張과 寶의 고유명사이다.",
     "simplified": "张宝"
    },
@@ -6879,7 +6879,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "베풀 장, 들보 량",
     "syntax": "[NP 張梁] 병렬 삽입절의 주어이다.",
     "meaning": "장량",
-    "background": "장각의 셋째 아우이다.",
+    "background": "장량(張梁, ?~184)은 장각의 막내 아우로 인공장군(人公將軍)을 칭했다. 184년 황보숭(皇甫嵩)이 이끄는 한나라 관군과의 광종(廣宗) 전투에서 전사하며 황건적의 주력이 무너지게 된다.",
     "etymology": "張과 梁의 고유명사이다.",
     "simplified": "张梁"
    },
@@ -7203,7 +7203,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "베풀 장, 뿔 각",
     "syntax": "[NP 張角] 동사 從의 목적어이다.",
     "meaning": "장각",
-    "background": "황건적의 총수 장각이다.",
+    "background": "장각(張角, ?~184)은 기주 거록 사람으로 태평도를 창시하고 대현량사(大賢良師)를 자처한 인물이다. '창천이사 황천당립(蒼天已死 黃天當立)'의 구호 아래 184년 황건의 난을 일으켜 후한 붕괴의 결정적 계기를 만들었다.",
     "etymology": "張과 角의 고유명사이다.",
     "simplified": "张角"
    },
@@ -7335,7 +7335,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "임금 제",
     "syntax": "[NP 帝] 奏의 목적어이자 降詔의 의미상 주어이다.",
     "meaning": "황제(영제)",
-    "background": "후한 영제를 가리킨다.",
+    "background": "후한 제12대 황제 영제(靈帝, 재위 168~189)를 가리킨다. 십상시(十常侍)의 전횡과 매관매직, 거듭된 기근 속에서 황건의 난이 일어나자 마지못해 각지 호걸의 의병 모집을 허락하였다.",
     "etymology": "帝는 군주를 뜻하는 명사이다.",
     "simplified": "帝"
    },
@@ -8685,7 +8685,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "성씨 류, 이길 승",
     "syntax": "[NP [NP 劉勝] 之 [N 子] [Name 劉貞]] 중산정왕 유승이다.",
     "meaning": "유승",
-    "background": "전한 경제의 아들이다.",
+    "background": "유승(劉勝, ?~기원전 113)은 전한 경제(景帝)의 아들로 중산정왕(中山靖王)에 봉해졌다. 유비(劉備)가 자신의 가계 정통성을 내세울 때마다 언급하는 선조이며, 하북성 만성(滿城) 한묘의 주인공으로 널리 알려져 있다.",
     "etymology": "劉와 勝의 고유명사이다.",
     "simplified": "刘胜"
    },
@@ -9393,7 +9393,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "이 차, 집 가",
     "syntax": "[NP [Dem 此] [N 家]] 서술어 必出貴人의 처소 주어이다.",
     "meaning": "이 집에서",
-    "background": "유비의 생가를 가리킨다.",
+    "background": "유비가 태어난 탁군 누상촌의 생가를 가리킨다. 집 동남쪽에 수레 덮개처럼 무성한 큰 뽕나무가 서 있었다는 전승이 정사 『삼국지』 선주전에도 전하며, 이는 유비가 훗날 제위에 오를 길조(吉兆)로 해석된다.",
     "etymology": "此와 家의 결합이다.",
     "simplified": "此家"
    },
@@ -9483,7 +9483,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "시골 향, 가운데 중",
     "syntax": "[NP [NP 鄉中] [NP 小兒]] 아이들의 소속을 누상촌 마을로 한정한다.",
     "meaning": "마을 안의",
-    "background": "고향 누상촌을 가리킨다.",
+    "background": "유주의 탁군 탁현 누상촌(樓桑村)을 가리킨다. 유비의 가문은 한실의 후예였으나 이미 몰락하여 어머니와 함께 짚신과 돗자리를 짜며 생계를 잇고 있었다.",
     "etymology": "鄉은 두 사람이 마주 앉아 식사하는 회의자로 《說文解字》(설문해자)에 '고향·행정 구역'이라 풀이된다.",
     "simplified": "乡中"
    },
@@ -9783,7 +9783,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "검을 현, 큰 덕",
     "syntax": "[NP [NP 玄德] [N 家]] 종속절의 소유 주어이다.",
     "meaning": "현덕",
-    "background": "유비를 가리킨다.",
+    "background": "유비(劉備, 161~223)의 자(字)인 현덕(玄德)이다. 조조·손권과 천하를 삼분하여 촉한(蜀漢)을 세운 인물로, 나관중의 『삼국지연의』는 그를 인덕과 한실 부흥의 정통 군주로 형상화한다.",
     "etymology": "玄과 德의 고유명사이다.",
     "simplified": "玄德"
    },
@@ -10623,7 +10623,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "성 성, 베풀 장",
     "syntax": "[VP [V 姓] [NP 張]] 성씨를 밝힌다.",
     "meaning": "성은 장이요",
-    "background": "장비의 성씨이다.",
+    "background": "장비(張飛, ?~221)의 성씨이다. 탁군 사람으로 자는 익덕(翼德)이며, 『삼국지연의』에서는 술을 팔고 돼지를 잡던 호걸로 묘사되나 정사에서는 유비의 가장 오래된 심복이자 용맹한 명장으로 기록된다.",
     "etymology": "姓과 張의 동목구이다.",
     "simplified": "姓张"
    },
@@ -14439,7 +14439,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "두 이, 손 객",
     "syntax": "[NP [Num 二] [N 客]] 동사 謝別의 목적어이다.",
     "meaning": "두 손님에게",
-    "background": "장세평과 소쌍을 가리킨다.",
+    "background": "중산의 큰 상인 장세평(張世平)과 소쌍(蘇雙)을 가리킨다. 정사 『삼국지』 선주전에도 이들이 유비의 비범함을 알아보고 막대한 재물과 말을 지원해 거병을 도왔다는 기록이 실려 있다.",
     "etymology": "二는 숫자 둘 지사자이고 客은 손님 형성자이다. 《說文解字》(설문해자)에 客은 나그네로 풀이된다.",
     "simplified": "二客"
    },
@@ -19077,7 +19077,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "도둑 적",
     "syntax": "[NP 賊] 동사 圍의 목적어로 장각의 황건적 본대를 가리킨다.",
     "meaning": "도적(장각 군)",
-    "background": "관군 측의 호칭이다.",
+    "background": "황건적(黃巾賊)을 조정과 관군의 시각에서 일컬은 말이다. 누런 두건을 쓴 태평도 봉기군을 반란 도적으로 규정하여, 토벌의 정당성을 강조한다.",
     "etymology": "賊은 貝·戈·則의 결합으로 반란군을 뜻한다.",
     "simplified": "贼"
    },
@@ -19113,7 +19113,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "베풀 장, 들보 량",
     "syntax": "[NP 張梁] 주어 열거의 첫 인물이다.",
     "meaning": "장량",
-    "background": "황건적 인공장군이다.",
+    "background": "황건적의 인공장군 장량(張梁)이다. 형 장각이 병사한 뒤에도 광종 일대에서 관군에 맞서 끝까지 항전했으나 황보숭의 기습에 패해 전사한다.",
     "etymology": "張과 梁의 고유명사이다.",
     "simplified": "张梁"
    },
@@ -19125,7 +19125,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "베풀 장, 보배 보",
     "syntax": "[NP 張寶] 주어 열거의 둘째 인물이다.",
     "meaning": "장보",
-    "background": "황건적 지공장군이다.",
+    "background": "황건적의 지공장군 장보(張寶)이다. 형제의 전사 후 하곡양(下曲陽)에서 수성했으나, 역시 황보숭에게 패해 목숨을 잃으며 황건의 주력이 평정된다.",
     "etymology": "張과 寶의 고유명사이다.",
     "simplified": "张宝"
    },
@@ -19185,7 +19185,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "붉을 주, 뛰어날 준",
     "syntax": "[NP 朱雋] 황보숭과 함께 영천을 맡은 관군 장수이다.",
     "meaning": "주준",
-    "background": "우중랑장이다.",
+    "background": "주준(朱儁, ?~195)은 회계 상우 사람으로 자는 공위(公偉)이다. 황건의 난 때 우중랑장으로 출정해 황보숭·손견 등과 함께 남양·영천 일대의 황건적을 격파한 후한의 명장이다.",
     "etymology": "朱와 雋의 고유명사이다.",
     "simplified": "朱隽"
    },
@@ -19275,7 +19275,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo1'] = [
     "kr_reading": "나 아",
     "syntax": "[NP 我] 助의 주어이다.",
     "meaning": "내가",
-    "background": "노식 자신을 가리킨다.",
+    "background": "유비의 스승 노식(盧植, ?~192)이 자신을 가리키는 말이다. 탁군 출신의 대학자이자 명장으로, 젊은 유비와 공손찬에게 경학을 가르쳤으며 황건의 난 토벌을 지휘하다 환관의 모함으로 파직되었다.",
     "etymology": "我는 1인칭 대명사이다.",
     "simplified": "我"
    },

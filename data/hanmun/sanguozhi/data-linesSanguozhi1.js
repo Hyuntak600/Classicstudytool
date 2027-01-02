@@ -3678,7 +3678,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "처음 초, 평평할 평",
     "syntax": "[NP [MOD 初平] 元年] 元年를 꾸미는 관형어다.",
     "meaning": "초평",
-    "background": "한 헌제의 연호다.",
+    "background": "후한 헌제(獻帝)가 190년 정월에 새로 쓴 연호이다. 동탁(董卓)이 소제(少帝)를 폐하고 헌제를 옹립한 뒤 정국을 재편하며 연호를 고쳤고, 바로 이 해에 관동 제후들의 반동탁 연합군이 일어난다.",
     "etymology": "初는 衣와 刀의 회의자이고 平은 평정됨을 뜻한다. 《說文解字》(설문해자)는 初를 始也로 풀이한다.",
     "simplified": "初平"
    },
@@ -3690,7 +3690,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "으뜸 원, 해 년",
     "syntax": "[NP [ADV 元年]] 때를 나타내는 말이다.",
     "meaning": "원년",
-    "background": "서기 190년이다.",
+    "background": "초평 원년, 곧 서기 190년이다. 동탁의 전횡에 맞서 관동(關東)의 여러 군벌이 동시에 거병함으로써 사실상 후한 말 군웅할거의 서막이 열린 해이다.",
     "etymology": "元은 二(위)와 儿(사람)의 회의자로 사람의 머리를 가리켜 '으뜸·처음'을 뜻한다. 《說文解字》(설문해자)에 '시작(始)'이라 풀이되며 Baxter-Sagart *ŋo[r]로 재구된다.",
     "simplified": "元年"
    },
@@ -3726,7 +3726,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "뒤 후, 장수 장, 군사 군",
     "syntax": "[NP [MOD 後將軍] 袁術] 袁術를 꾸미는 관형어다.",
     "meaning": "후장군",
-    "background": "원술의 관직이다.",
+    "background": "한대(漢代)에 상장군 다음가는 고위 무관직인 사방 장군(전·후·좌·우장군) 중 하나이다. 원술(袁術)은 동탁의 회유로 후장군 벼슬을 받았으나 곧 남양으로 피해 반동탁 연합에 가담하였다.",
     "etymology": "後는 뒤이고 將軍은 군사 통수관이다. 《說文解字》(설문해자)는 後를 遲也로 풀이한다.",
     "simplified": "后将军"
    },
@@ -3738,7 +3738,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "성 원, 재주 술",
     "syntax": "[S [SUBJ 袁術] [PRED 起]] 起의 주어다.",
     "meaning": "원술",
-    "background": "남양에 주둔한 군벌이다.",
+    "background": "원술(袁術, ?~199)은 사세삼공(四世三公)을 배출한 여남 원씨 가문 출신으로, 원소의 이복(또는 종형제) 아우이자 후한 말 남양·회남 일대를 장악한 유력 군벌이다. 뒤에 스스로 황제를 칭하다가 천하의 지탄을 받고 몰락한다.",
     "etymology": "袁은 衣와 𡊄 생략 성부의 형성자, 術은 行(길)과 朮의 형성자로 《說文解字》(설문해자)가 고을 안의 길을 본의로 풀이한다. 《廣韻》(광운)은 術을 입성 術운에 둔다.",
     "simplified": "袁术"
    },
@@ -3750,7 +3750,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "바랄 기, 고을 주, 칠 목",
     "syntax": "[NP [MOD 冀州牧] 韓馥] 韓馥를 꾸미는 관형어다.",
     "meaning": "기주목",
-    "background": "기주의 장관이다.",
+    "background": "기주(冀州)의 최고 지방 장관직이다. 영제 말기 지방 통제를 강화하려 설치한 주(州)의 목(牧)은 군사·행정을 아우르는 막강한 권한을 가졌으며, 당시 기주목 한복(韓馥)은 반동탁 연합군의 군량을 담당했다.",
     "etymology": "冀: 《說文解字》(설문해자)는 北과 異의 합자로 본래 북방 기주(冀州)에서 '바라다'로 가차되었다. 州: 州는 물 가운데 땅의 상형자이다.",
     "simplified": "冀州牧"
    },
@@ -3786,7 +3786,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "찌를 자, 사기 사",
     "syntax": "[NP [MOD 刺史] 孔伷] 孔伷를 꾸미는 관형어다.",
     "meaning": "자사",
-    "background": "주의 감찰 장관이다.",
+    "background": "주(州) 단위로 파견되어 군(郡)과 국(國)의 수령을 감찰하던 지방관이다. 후한 말에는 단순 감찰관을 넘어 군사권까지 쥐게 되면서 사실상 군벌의 기반으로 변모하였다.",
     "etymology": "刺(살펴 적발하다, 朿+刀 형성자)와 史(기록관, 又+中 회의자)가 결합해 감찰 보고관을 뜻한다. 《說文解字》(설문해자)는 史를 記事者로 풀이한다.",
     "simplified": "刺史"
    },
@@ -3798,7 +3798,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "구멍 공, 투구 주",
     "syntax": "[S [SUBJ 孔伷] [PRED 起]] 起의 주어다.",
     "meaning": "공주",
-    "background": "청담에 능했다는 인물이다.",
+    "background": "공주(孔伷, ?~190)는 진류 사람으로 자는 공서(公緖)이다. 동탁이 정권을 잡은 뒤 예주자사로 임명했으나 반동탁 연합에 가담하였고, 연합군 안에서 청담(淸談)에 뛰어나다는 평을 들었다.",
     "etymology": "예주자사를 지낸 인물의 성명이다.",
     "simplified": "孔伷"
    },
@@ -3822,7 +3822,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "찌를 자, 사기 사",
     "syntax": "[NP [MOD 刺史] 劉岱] 劉岱를 꾸미는 관형어다.",
     "meaning": "자사",
-    "background": "관직이다.",
+    "background": "여기서는 연주(兗州)를 관할하던 자사(刺史) 직책을 가리킨다. 유대는 동탁이 중앙 인사로 파견한 자사였으나 지방에 내려간 뒤 반동탁 연합에 합류하였다.",
     "etymology": "刺(살펴 적발하다, 朿+刀 형성자)와 史(기록관, 又+中 회의자)가 결합해 감찰 보고관을 뜻한다. 《說文解字》(설문해자)는 史를 記事者로 풀이한다.",
     "simplified": "刺史"
    },
@@ -3834,7 +3834,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "죽일 류, 태산 대",
     "syntax": "[S [SUBJ 劉岱] [PRED 起]] 起의 주어다.",
     "meaning": "유대",
-    "background": "뒤에 황건적에게 죽는다.",
+    "background": "유대(劉岱, ?~192)는 동래 모평 사람으로 한나라 종실 출신이며 유요(劉繇)의 형이다. 연주자사로 반동탁 연합에 참여했으나 연합군이 흩어진 뒤 192년 청주 황건적과 싸우다 전사하였다.",
     "etymology": "劉: 본래 ‘베다’의 뜻이며 성씨로 쓴다. 岱: 岱는 山과 代(성부)의 형성자로 동악 태산을 뜻한다.",
     "simplified": "刘岱"
    },
@@ -3846,7 +3846,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "강 하, 안 내",
     "syntax": "[NP [MOD 河內] 太守] 太守를 꾸미는 관형어다.",
     "meaning": "하내",
-    "background": "낙양 북쪽 군이다.",
+    "background": "황하 북쪽, 수도 낙양 바로 건너편에 자리한 전략적 요충 군이다. 동탁을 압박하는 연합군의 최전선 거점 역할을 하였다.",
     "etymology": "河: 水와 可의 결합으로 본래 황하를 가리켰다. 內: 《說文解字》(설문해자)는 冂(경계)과 入의 회의자로 안으로 들어감을 뜻한다.",
     "simplified": "河内"
    },
@@ -3858,7 +3858,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "클 태, 지킬 수",
     "syntax": "[NP [MOD 太守] 王匡] 王匡를 꾸미는 관형어다.",
     "meaning": "태수",
-    "background": "군의 장관이다.",
+    "background": "한대 지방 행정 단위인 군(郡)의 최고 행정·군사 책임자이다. 중앙 정부가 임명하는 이천석(二千石) 고관으로, 후한 말에는 자립적 세력가로 성장하였다.",
     "etymology": "太는 큼을, 守는 宀(집)과 寸(법도)의 회의자로 《說文解字》(설문해자)에 '관청을 지키다'로 풀이된다.",
     "simplified": "太守"
    },
@@ -3870,7 +3870,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "임금 왕, 바를 광",
     "syntax": "[S [SUBJ 王匡] [PRED 起]] 起의 주어다.",
     "meaning": "왕광",
-    "background": "하내에서 거병하였다.",
+    "background": "왕광(王匡)은 태산 사람으로 자는 공절(公節)이다. 하내태수로서 하양진(河陽津)에 주둔해 동탁과 맞섰으나, 동탁의 기습에 패한 뒤 고향으로 돌아갔다가 원한의 화를 입어 목숨을 잃는다.",
     "etymology": "王: 큰 도끼를 본뜬 글자로 임금이다. 匡: 네모난 그릇 모양에서 ‘바로잡다’가 되었다.",
     "simplified": "王匡"
    },
@@ -3882,7 +3882,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "일어날 발, 바다 해",
     "syntax": "[NP [MOD 勃海] 太守] 太守를 꾸미는 관형어다.",
     "meaning": "발해",
-    "background": "군 이름이다.",
+    "background": "기주(冀州) 동북쪽 발해만 연안에 있던 군으로, 원소가 동탁을 피해 부임해 거병의 발판으로 삼은 곳이다. 뒤에 공손찬과 기주 쟁탈전을 벌이는 배경이 된다.",
     "etymology": "발해만에 접한 군 이름이다.",
     "simplified": "勃海"
    },
@@ -3894,7 +3894,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "클 태, 지킬 수",
     "syntax": "[NP [MOD 太守] 袁紹] 袁紹를 꾸미는 관형어다.",
     "meaning": "태수",
-    "background": "관직이다.",
+    "background": "여기서는 발해군을 다스리던 태수(太守) 직책으로, 동탁이 원소를 달래기 위해 임명했으나 오히려 원소가 연합군의 맹주로 서는 기반이 되었다.",
     "etymology": "太는 큼을, 守는 宀(집)과 寸(법도)의 회의자로 《說文解字》(설문해자)에 '관청을 지키다'로 풀이된다.",
     "simplified": "太守"
    },
@@ -3906,7 +3906,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "성 원, 이을 소",
     "syntax": "[S [SUBJ 袁紹] [PRED 起]] 起의 주어다.",
     "meaning": "원소",
-    "background": "연합의 중심이다.",
+    "background": "원소(袁紹, ?~202)는 사세삼공 명문 여남 원씨의 대표 인물로, 반동탁 연합군의 맹주로 추대되었다. 이후 하북 사주를 석권하며 화북 최강의 군벌로 성장했으나, 200년 관도대전에서 조조에게 패한다.",
     "etymology": "袁(衣+口·성부 형성자, 긴 옷·성씨)과 紹(糸+召 형성자, 잇다)의 인명이다. 《說文解字》(설문해자)는 紹를 繼也로 풀이한다.",
     "simplified": "袁绍"
    },
@@ -3918,7 +3918,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "베풀 진, 머무를 류",
     "syntax": "[NP [MOD 陳留] 太守] 太守를 꾸미는 관형어다.",
     "meaning": "진류",
-    "background": "조조가 거병한 군이다.",
+    "background": "연주 남부에 위치한 군으로, 중원의 교통 요충지이자 조조가 가산을 털어 처음으로 의병을 일으킨 곳이다. 뒤에 조조·장막·여포 사이의 격전지가 된다.",
     "etymology": "陳(阜+木+申 형성자, 옛 진나라 땅)과 留(田+丣 형성자, 머무르다)의 합성 지명이다. 《說文解字》(설문해자)는 留를 止也로 풀이한다.",
     "simplified": "陈留"
    },
@@ -3930,7 +3930,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "클 태, 지킬 수",
     "syntax": "[NP [MOD 太守] 張邈] 張邈를 꾸미는 관형어다.",
     "meaning": "태수",
-    "background": "관직이다.",
+    "background": "진류군의 행정·군사 장관인 태수 직책이다. 진류태수 장막은 조조의 오랜 지기이자 연합군의 핵심 가담자였다.",
     "etymology": "太는 큼을, 守는 宀(집)과 寸(법도)의 회의자로 《說文解字》(설문해자)에 '관청을 지키다'로 풀이된다.",
     "simplified": "太守"
    },
@@ -3942,7 +3942,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "베풀 장, 멀 막",
     "syntax": "[S [SUBJ 張邈] [PRED 起]] 起의 주어다.",
     "meaning": "장막",
-    "background": "조조의 옛 벗이다.",
+    "background": "장막(張邈, ?~195)은 동평 수장 사람으로 자는 맹탁(孟卓)이다. 조조·원소와 절친한 벗이었으나, 뒤에 원소와 사이가 틀어지자 진궁과 손잡고 여포를 연주로 맞아들여 조조에게 반기를 들었다가 패망한다.",
     "etymology": "진류태수를 지낸 인물의 성명이다.",
     "simplified": "张邈"
    },
@@ -3954,7 +3954,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "동녘 동, 고을 군",
     "syntax": "[NP [MOD 東郡] 太守] 太守를 꾸미는 관형어다.",
     "meaning": "동군",
-    "background": "군 이름이다.",
+    "background": "연주 북부, 황하 하류에 접한 군으로 복양(濮陽)을 치소로 삼았다. 뒤에 조조가 흑산적을 격파한 공로로 동군태수에 오르며 본격적인 세력 기반을 다지는 곳이다.",
     "etymology": "東(해가 나무에 걸린 동쪽, 상형자)과 郡(君+邑 형성자, 행정구역)의 합성 지명이다. 《說文解字》(설문해자)는 郡을 周制 행정구획으로 풀이한다.",
     "simplified": "东郡"
    },
@@ -3966,7 +3966,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "클 태, 지킬 수",
     "syntax": "[NP [MOD 太守] 橋瑁] 橋瑁를 꾸미는 관형어다.",
     "meaning": "태수",
-    "background": "관직이다.",
+    "background": "동군의 최고 지방관인 태수 직책이다. 여기서 언급된 동군태수는 교모(橋瑁)로, 삼공의 격문을 위조해 각지 제후의 궐기를 이끌었다는 전승이 전한다.",
     "etymology": "太는 큼을, 守는 宀(집)과 寸(법도)의 회의자로 《說文解字》(설문해자)에 '관청을 지키다'로 풀이된다.",
     "simplified": "太守"
    },
@@ -3990,7 +3990,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "메 산, 볕 양",
     "syntax": "[NP [MOD 山陽] 太守] 太守를 꾸미는 관형어다.",
     "meaning": "산양",
-    "background": "군 이름이다.",
+    "background": "연주 남부의 군으로, 창읍(昌邑)을 치소로 삼았다. 서주와 예주로 통하는 교통로상에 있어 관동 연합의 주요 병력·보급 거점이었다.",
     "etymology": "山: 봉우리 셋을 본뜬 상형자다. 陽: 阜와 昜의 결합으로 언덕의 볕 드는 쪽이다.",
     "simplified": "山阳"
    },
@@ -4002,7 +4002,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "클 태, 지킬 수",
     "syntax": "[NP [MOD 太守] 袁遺] 袁遺를 꾸미는 관형어다.",
     "meaning": "태수",
-    "background": "관직이다.",
+    "background": "산양군의 행정·군사 장관직이다. 명문 원씨 가문 출신 원유가 이 자리를 맡아 반동탁 연합에 가담하였다.",
     "etymology": "太는 큼을, 守는 宀(집)과 寸(법도)의 회의자로 《說文解字》(설문해자)에 '관청을 지키다'로 풀이된다.",
     "simplified": "太守"
    },
@@ -4014,7 +4014,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "성 원, 남길 유",
     "syntax": "[S [SUBJ 袁遺] [PRED 起]] 起의 주어다.",
     "meaning": "원유",
-    "background": "원소의 종형이다.",
+    "background": "원유(袁遺, ?~192)는 원소의 사촌형으로 자는 백업(伯業)이다. 독서를 즐기고 학식이 풍부해 조조조차 높이 평가했으나, 뒤에 양주자사로 갔다가 원술의 공격을 받아 패하고 살해되었다.",
     "etymology": "袁: 옷이 긴 모양이며 성씨로 쓴다. 遺: 遺는 辶과 貴(소리)의 형성자로 《說文解字》(설문해자)에 '잃다·남기다(亡)'로 풀이된다.",
     "simplified": "袁遗"
    },
@@ -4026,7 +4026,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "건널 제, 북녘 북",
     "syntax": "[NP [MOD 濟北] 相] 相를 꾸미는 관형어다.",
     "meaning": "제북",
-    "background": "제후국 이름이다.",
+    "background": "연주 동북부에 자리한 한나라 제후국(王國)이다. 태산 서쪽에 인접해 청주와 맞닿은 요지로, 후한 말 황건적의 침입을 자주 받았다.",
     "etymology": "濟: 濟는 氵와 齊(소리)의 형성자로 《說文解字》(설문해자)에 제수(濟水)와 건넘으로 풀이된다. 北: 《說文解字》(설문해자)는 두 사람이 등을 맞댄 회의자(背의 본자)에서 방위 '북쪽'으로 가차되었다.",
     "simplified": "济北"
    },
@@ -4038,7 +4038,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguozhi1'] = [
     "kr_reading": "서로 상",
     "syntax": "[NP [MOD 相] 鮑信] 鮑信를 꾸미는 관형어다.",
     "meaning": "상",
-    "background": "제후국의 행정 장관이다.",
+    "background": "제후왕국(王國)에 중앙 정부가 파견해 실질적인 행정·군사를 총괄하던 장관으로, 일반 군(郡)의 태수와 동격이다. 여기서는 제북상 포신(鮑信)이 이 직을 맡아 조조와 긴밀히 협력한다.",
     "etymology": "나무 목(木)과 눈 목(目)이 결합한 회의자이다. 나무를 자세히 살펴보는 눈의 모습에서 '자세히 보다, 살피다'라는 뜻이 나왔고, 이후 서로 마주 보며 살핀다는 데서 '서로'라는 상호성의 부사로 확장되었다. 오늘날에도 상호(相互), 상담(相談) 등 '서로'라는 의미를 지닌 단어에 두루 쓰인다.",
     "simplified": "相"
    },
