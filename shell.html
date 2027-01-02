@@ -18737,15 +18737,15 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
 /* 2026-12-18 운영자: 기호는 작고 가볍게(원문이 주인), 음보 막대는 기호와 같은 줄 가운데에, 기호 줄 전체가 기호 누르는 칸(낱말 여백이 낱말 창을 열지 않게) */
 .sj-scanned .greek-word[data-scan-txt]{padding-top:1.18em;pointer-events:none}
 .sj-scanned .greek-word[data-scan-txt] .sy{pointer-events:auto;padding:0}
-.sj-scanned .sy .sm,.sj-scanned .sy .sd{bottom:calc(100% - .08em);height:1.22em;align-items:center;padding:0;color:var(--text-sub)}
+.sj-scanned .sy .sm,.sj-scanned .sy .sd{bottom:calc(100% - .08em);height:1.22em;align-items:center;padding:0;color:var(--text-main)}
 .sj-scanned .sy .sd{right:-.15em;width:.3em;z-index:1}
-.sj-scanned .sy .sm::before{font:400 .6em/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif}
-.sj-scanned .sy .sm[data-m="⏑"]::before{font-size:.56em}
-.sj-scanned .sy .sm[data-m="×"]::before{font-size:.5em}
-.sj-scanned .sy .sm[data-m=""]::before{font-size:.3em;opacity:.5}
-.sj-scanned .sy .sd::before{font:400 .62em/1 var(--serif),"Segoe UI Symbol",serif}
-.sj-scanned .sy .sd[data-d=""]::before{height:.5em}
-.sj-scanned .sy.el .sm[data-m=""]::before{font-size:.5em}
+.sj-scanned .sy .sm::before{font:600 .78em/1 var(--serif),"Segoe UI Symbol","Noto Sans Symbols 2",serif}
+.sj-scanned .sy .sm[data-m="⏑"]::before{font-size:.74em}
+.sj-scanned .sy .sm[data-m="×"]::before{font-size:.64em}
+.sj-scanned .sy .sm[data-m=""]::before{font-size:.46em;opacity:.55}
+.sj-scanned .sy .sd::before{font:600 .76em/1 var(--serif),"Segoe UI Symbol",serif}
+.sj-scanned .sy .sd[data-d=""]::before{height:.56em}
+.sj-scanned .sy.el .sm[data-m=""]::before{font-size:.64em;opacity:.88}
 @media (pointer:coarse){
   .sj-scanned .greek-word[data-scan-txt]{padding-top:1.32em}
   .sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1.36em}
@@ -18753,15 +18753,15 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
 }
 /* 2026-12-18 운영자 ① 기호 줄 높이만큼만 행이 위로 늘게(여백 줄임) ② 한 낱말 안 음절이 붙어 기호가 뭉치지 않게 음절마다 최소 폭
    ③ 바꿀 때만 잠깐 파랗게 빛나고 끝나면 사라짐(누른 뒤에도 마우스가 그 위에 있어 파란 칸이 남던 것) */
-.sj-scanned .greek-word[data-scan-txt]{padding-top:0;margin-top:.86em}
-.sj-scanned .sy .sm,.sj-scanned .sy .sd{height:.9em;bottom:calc(100% - .04em)}
-.sj-scanned .greek-word[data-scan-txt] .sy{display:inline-block;min-width:.66em;text-align:center}
-.sj-scanned .sy .sm:hover,.sj-scanned .sy .sd:hover{background:transparent;color:var(--text-main)}
-.sj-scanned .sy .sm.flash,.sj-scanned .sy .sd.flash{animation:sjScanFlash .55s ease-out}
-@keyframes sjScanFlash{0%{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent)}100%{background:transparent}}
+.sj-scanned .greek-word[data-scan-txt]{padding-top:0;margin-top:1.02em}
+.sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1em;bottom:calc(100% - .02em)}
+.sj-scanned .greek-word[data-scan-txt] .sy{display:inline-block;min-width:.74em;text-align:center}
+.sj-scanned .sy .sm:hover,.sj-scanned .sy .sd:hover{background:transparent;color:var(--accent)}
+.sj-scanned .sy .sm.flash,.sj-scanned .sy .sd.flash{background:transparent!important;animation:sjScanFlash .34s ease-out}
+@keyframes sjScanFlash{0%{color:var(--accent);transform:scale(1.18)}100%{color:var(--text-main);transform:none}}
 @media (pointer:coarse){
-  .sj-scanned .greek-word[data-scan-txt]{padding-top:0;margin-top:1.02em}
-  .sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1.06em}
+  .sj-scanned .greek-word[data-scan-txt]{padding-top:0;margin-top:1.18em}
+  .sj-scanned .sy .sm,.sj-scanned .sy .sd{height:1.16em}
 }
 @media not all{.sj-scanned .sy .sm.flash,.sj-scanned .sy .sd.flash{animation-duration:.25s}}
 .sj-scan-btn{height:18px;min-width:24px;margin:-2px 0 -2px 2px;padding:0 4px;border-radius:5px;font-size:11px}
