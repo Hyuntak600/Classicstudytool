@@ -23308,7 +23308,7 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
 @media (max-width:430px){.site-header .cur-line{display:none!important}}
 .sj-pro-pill.on{background:var(--text-main,#1b1a18);color:var(--bg,#fdfcfa);border-color:var(--text-main,#1b1a18)}
 /* 휴대폰: 글 먼저, 단추는 그 아래 한 줄로 가득(예전에는 Pro 표지가 있던 자리 때문에 단추가 글 위로 떴다) */
-@media (max-width:560px){.sj-pro-band{flex-direction:column;align-items:stretch;gap:12px;margin-top:12px;padding:16px;border-radius:2px;box-shadow:0 1px 1px rgba(20,12,4,.3),0 8px 14px -10px rgba(20,12,4,.55)}.sj-pro-band p{flex:none;font-size:14.5px;text-wrap:pretty}.sj-pro-band p:lang(ko){word-break:keep-all}.sj-pro-band button{width:100%;min-height:44px;margin:0;border-radius:2px}}
+@media (max-width:560px){.sj-pro-band{flex-direction:row;align-items:center;gap:10px;margin-top:10px;padding:10px 14px;border-radius:6px;box-shadow:0 1px 1px rgba(20,12,4,.22),0 6px 12px -10px rgba(20,12,4,.45)}.sj-pro-band p{flex:1;min-width:0;font-size:13px;line-height:1.35;text-wrap:pretty}.sj-pro-band p:lang(ko){word-break:keep-all}.sj-pro-band button{flex:none;width:auto;min-height:36px;padding:0 14px;margin:0;font-size:13px;white-space:nowrap;border-radius:5px}#view-hub .hub-kicker{display:none}#view-hub .hub-header .uv-hub-sub{margin-top:6px;font-size:13.5px;line-height:1.45}.site-footer{padding:18px 14px 22px}.site-footer .sj-foot-ai{font-size:11px;line-height:1.5;margin:6px auto}.site-footer a{font-size:12px;margin:0 6px}}
 </style>
 <script id="sj-lsmove-js">
 /* localStorage 5MB 를 비우는 1회 이전(2026-12-23): 읽는 코드가 없는 옛 보관분을 IndexedDB('kv' 'ls:<키>')로 옮긴다.
@@ -23386,7 +23386,7 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
       shelf.parentNode.insertBefore(b, shelf.nextSibling);
     }
     b.hidden = false;
-    b.querySelector('p').textContent = plan === 'free' ? T('체험이 끝나 동기화가 멈췄어요. 구독하면 다시 이어져요. 자료는 그대로 남아 있어요.') : F('체험이 {0}일 남았어요. 이어서 쓰려면 구독해 주세요.', left);
+    b.querySelector('p').textContent = plan === 'free' ? T('체험 종료 · 구독하면 동기화 이어짐') : F('체험 {0}일 남음', left);
     b.querySelector('.go').textContent = T('구독하기');
   }
   var plan0 = '', end0 = 0; try { plan0 = inAcct ? (localStorage.getItem('sjPlan') || '') : ''; end0 = inAcct ? (+localStorage.getItem('sjTrialEnd') || 0) : 0; } catch (e) {}
@@ -23395,7 +23395,7 @@ body :is(#view-vocab-work,#view-vocab-practice) .vp-row>.vp-sc{grid-column:3!imp
   if (!inAcct && shelf && shelf.parentNode && !document.getElementById('sjProBand')) {
     var d = document.createElement('div'); d.id = 'sjProBand'; d.className = 'sj-pro-band';
     d.innerHTML = '<p></p><button type="button"></button>';
-    d.querySelector('p').textContent = T('로그인하면 메모·단어장·읽던 위치가 모든 기기에서 이어져요. 처음 14일은 카드 없이 써 볼 수 있어요.');
+    d.querySelector('p').textContent = T('모든 기기에서 이어 읽기 · 14일 무료');
     var bt = d.querySelector('button'); bt.textContent = T('로그인'); bt.onclick = openAcct;
     try { if (localStorage.getItem('sjSyncOn') === '1') d.hidden = true; } catch (e) {}   // 이미 로그인해 쓰는 사람에게는 띠를 보이지 않는다
     shelf.parentNode.insertBefore(d, shelf.nextSibling);
