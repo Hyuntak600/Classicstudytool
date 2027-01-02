@@ -28735,7 +28735,13 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
     if (!isBlank) return;
     var openLang = hub.querySelector(".bookshelf > .lang.open");
     if (!openLang) return;
-    var head = openLang.querySelector(":scope > .lang-head");
+    var openShelves = openLang.querySelectorAll(".shelf.open");
+    var head = openShelves.length ? openShelves[openShelves.length - 1].querySelector(":scope > .shelf-head") : null;
+    if (!head) {
+      var openSubs = openLang.querySelectorAll(".lang.sub.open");
+      if (openSubs.length) head = openSubs[openSubs.length - 1].querySelector(":scope > .lang-head");
+    }
+    if (!head) head = openLang.querySelector(":scope > .lang-head");
     if (head) head.click();
   });
 })();
