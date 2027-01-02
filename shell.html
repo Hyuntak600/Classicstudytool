@@ -28120,7 +28120,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       if (inVocab) { step = 9; return look(); }
       if (inAcct) { step = 13; return look(); }
       var vb = $('.site-header [onclick="openVocabHome()"]');
-      return { key: 'done', spot: [visible(vb) ? vb : null], ring: visible(vb) ? vb : null, btn: T('다음'), onBtn: function () { if (typeof openVocabHome === 'function') openVocabHome(); step = 9; }, title: T('단어장을 열어 보세요'), lines: '' };
+      return { key: 'done', spot: [visible(vb) ? vb : null], ring: visible(vb) ? vb : null, btn: visible(vb) ? '' : T('다음'), onBtn: function () { if (typeof openVocabHome === 'function') openVocabHome(); step = 9; }, title: T('단어장을 열어 보세요'), lines: '' };
     }
     if (step === 9) {
       if (inAcct) { step = 13; return look(); }
