@@ -1884,7 +1884,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "베풀 장, 날 비",
     "syntax": "[VP 使 [OBJ 張飛]] 使의 목적어다.",
     "meaning": "장비",
-    "background": "선봉의 맹장이다.",
+    "background": "장보의 부장 고승에 맞서 유비가 내보낸 맹장 장비(張飛)이다. 전투의 서막을 여는 호쾌한 일기토의 주역으로, 곧 몇 합도 안 되어 적장을 말에서 떨어뜨린다.",
     "etymology": "張은 弓과 長의 형성자이고 飛는 날아오르는 새의 상형자이다. 《說文解字》(설문해자)에 張은 활시위를 매어 당김으로 풀이된다.",
     "simplified": "张飞"
    },
@@ -1974,7 +1974,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "오를 승",
     "syntax": "[PP 與 [NP 昇]] 전치사 與의 목적어다.",
     "meaning": "고승",
-    "background": "황건의 부장이다.",
+    "background": "고승(高昇)은 정사에는 없는 가공 장수로, 장비의 무용을 돋보이게 하고 곧바로 장보가 요술(妖法)을 쓰도록 유도하는 극적 장치이다.",
     "etymology": "해가 떠오름을 뜻하며 여기서는 이름이다.",
     "simplified": "升"
    },
@@ -2142,7 +2142,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "베풀 장, 보배 보",
     "syntax": "[S [SUBJ 張寶]] 주어다.",
     "meaning": "장보",
-    "background": "황건의 장수다.",
+    "background": "부장이 쓰러지고 본진이 밀리자 머리를 풀어 헤치고 칼을 짚어 술법을 부리는 장보(張寶)이다. 종교적 지도자라는 역사적 태평도 이미지에 도교·민간 방술적 상상력이 결합되어 있다.",
     "etymology": "寶는 宀(집)·玉(옥)·貝(조개)·缶(소리)가 결합해 《說文解字》(설문해자)에 '진귀한 보물(珍)'이라 풀이된다.",
     "simplified": "张宝"
    },
@@ -2214,7 +2214,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "요사할 요, 법 법",
     "syntax": "[VP 作起 [OBJ 妖法]] 作起의 목적어다.",
     "meaning": "요술",
-    "background": "태평도의 술법이다.",
+    "background": "장보가 부리는 요법(妖法)이다. 정사 『후한서』의 태평도는 부적수(符水)와 치병·참회 중심의 종교 운동이었으나, 『삼국지연의』는 원·명대 연극과 강담의 흥미를 살려 바람과 우레를 부르는 환술로 각색하였다.",
     "etymology": "妖: 女를 뜻으로 해 괴이함이다. 法: 옛 자형 灋은 水·廌(해치)·去로 이루어져 공평한 판결을 상징한다.",
     "simplified": "妖法"
    }
@@ -2244,7 +2244,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "바람 풍, 우레 뢰",
     "syntax": "[S [SUBJ 風雷] [PRED 大作]] 大作의 주어다.",
     "meaning": "바람과 우레",
-    "background": "술법의 징조다.",
+    "background": "장보의 주문과 함께 몰아치는 바람과 우레이다. 초자연적 기상이 전장의 사기를 한순간에 뒤흔드는 고전 장회소설 특유의 환상적 전투 연출이다.",
     "etymology": "風: 무릇 범(凡)과 벌레 충(虫)이 결합한 형성자로 본다. 雷: 비(雨)와 번개 모양의 결합이다.",
     "simplified": "风雷"
    },
@@ -2280,7 +2280,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "검을 흑, 기운 기",
     "syntax": "[NP [HEAD 黑氣]] 出現의 주체다.",
     "meaning": "검은 기운",
-    "background": "요술의 형상이다.",
+    "background": "하늘에서 내려오는 한 줄기 검은 기운(黑氣)이다. 음양·도교 전통에서 사악한 술법과 불길한 요기(妖氣)를 상징하는 시각적 표지이다.",
     "etymology": "黑은 굴뚝에 불(灬)이 그을린 형상의 회의자이고, 氣는 《說文解字》(설문해자)에서 구름 기운(气)과 쌀(米)이 합쳐진 글자로 풀이된다.",
     "simplified": "黑气"
    },
@@ -2406,7 +2406,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "사람 인, 말 마",
     "syntax": "[VP 有 [OBJ 人馬]] 有의 목적어다.",
     "meaning": "군마와 병사",
-    "background": "환상의 군대다.",
+    "background": "검은 기운 속에서 쏟아져 나오는 듯한 환영의 군대이다. 실제 병력이 아닌 집단적 공포와 혼란이 관군의 진형을 무너뜨리는 심리전의 극적 표현이다.",
     "etymology": "人과 馬의 병렬 합성어이다.",
     "simplified": "人马"
    },
@@ -2544,7 +2544,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "붉을 주, 뛰어날 준",
     "syntax": "[PP 與 [NP 朱雋]] 전치사 與의 목적어다.",
     "meaning": "주준",
-    "background": "토벌군 주장이다.",
+    "background": "패퇴한 유비가 대책을 상의하는 총사령관 주준(朱儁)이다. 당황하는 유비와 침착하게 파훼법을 내놓는 노련한 장수 주준의 대비가 돋보인다.",
     "etymology": "朱는 나무 줄기 가운데 점을 찍은 지사자로 붉은 심재를 뜻하며, 雋은 隹와 弓의 회의자로 《說文解字》(설문해자)에 '살찐 고기·뛰어남'이라 풀이된다.",
     "simplified": "朱隽"
    },
@@ -2622,7 +2622,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "요사할 요, 꾀 술",
     "syntax": "[VP 用 [OBJ 妖術]] 用의 목적어다.",
     "meaning": "요술",
-    "background": "태평도의 술법이다.",
+    "background": "주준이 간파한 장보의 요술(妖術)이다. 정통 유교 관료와 장수의 시각에서 태평도의 술법을 이단적 사술(邪術)로 규정하여 제압의 정당성을 세운다.",
     "etymology": "妖(訞)는 女와 夭(소리)의 형성자로 《說文解字》(설문해자)에 '기이하고 요사함'이라 풀이된다.",
     "simplified": "妖术"
    },
@@ -2682,7 +2682,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "돼지 저",
     "syntax": "[VP 宰 [OBJ 豬]] 宰의 목적어다.",
     "meaning": "돼지",
-    "background": "제물이다.",
+    "background": "돼지·양·개의 피(오물·혈액)로 음기(陰氣)와 사술을 깨뜨리는 민간 벽사(辟邪) 풍습이다. 중국 고대·명청대 병서와 소설에서는 더러운 피를 부어 요술을 무력화하는 모티프가 자주 등장한다.",
     "etymology": "豕를 뜻으로 한 글자다.",
     "simplified": "猪"
    },
