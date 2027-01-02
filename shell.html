@@ -28139,7 +28139,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
     greet(name, function () {
       if (!root) return;
       if (typeof showView === 'function') showView('view-hub');
-      window.scrollTo(0, 0);
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
       // 이미 펼쳐 둔 언어 칸은 접고 시작한다
       [].forEach.call(document.querySelectorAll('#view-hub .bookshelf > .lang.open > .lang-head'), function (h) { h.click(); });
       step = 1; timer = setInterval(tick, 150);
@@ -28192,7 +28192,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       var target = closed ? closed.querySelector(':scope > .lang-head') : shelf.querySelector(':scope > .shelf-head');
       return { key: 'book' + (closed ? closed.id : ''), spot: [target], ring: target,
         title: closed ? T('여기를 눌러 보세요') : F('{0}를 눌러 보세요', bookName()),
-        lines: (again ? '' : T('공부할 언어를 저장했어요') + '\n') + F('튜토리얼로 {0}에 가 볼게요', bookName()) };
+        lines: closed ? '' : (again ? '' : T('공부할 언어를 저장했어요')) };
     }
     if (step === 3) {
       if (reading()) { step = 4; return look(); }
@@ -28345,22 +28345,23 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       return;
     }
     missing = 0;
-    if (settling(s, first)) { hole.hidden = ring.hidden = box.hidden = true; cells([]); return; }
-    draw(s); box.hidden = false;
-    var vh = window.innerHeight, vw = window.innerWidth, r = union(s.spot);
-    // 책장이 펼쳐지며 대상이 화면 밖으로 밀린 채 1초쯤 있으면 다시 데려온다
-    var now = first.getBoundingClientRect();
-    var sb = stickyBottom(), pinned = !!first.closest('.site-header, .word-sheet');   // 작은 대상이 머리줄·도구줄 밑에 숨어도 다시 데려온다
-    lost = now.bottom < 60 || now.top > vh - 40 || (!pinned && s.key !== 'lang' && now.height < vh / 2 && now.top < sb - 2) ? lost + 1 : 0;
-    if (lost > 6) { lost = 0; scrolled = null; }
-    if (scrolled !== first) {   // 대상이 바뀌면 한 번만 화면 안으로 데려온다
+    var vh = window.innerHeight, vw = window.innerWidth;
+    var sb = stickyBottom(), pinned = !!first.closest('.site-header, .word-sheet');
+    // 대상이 바뀌면 페이지를 부드럽게 끌어올리지 않고 즉시(instant) 제자리에 맞춘 뒤 테두리·말풍선을 동시에 띄운다
+    if (scrolled !== first) {
       scrolled = first;
+      if (s.key === 'word' && window.scrollY > 40) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
       var fr = first.getBoundingClientRect();
       var fixed = !!first.closest('.site-header, .word-sheet');
-      var short = vh < 560;   // 낮은 가로 화면은 고정 머리줄·도구줄이 대상을 가리지 않게 조금 아래에 둔다
-      if (!fixed && s.key !== 'lang' && (short || fr.top < sb + 12 || fr.bottom > vh - 190)) window.scrollBy(0, fr.top - Math.max(sb + 12, short ? Math.min(170, vh - fr.height - 20) : Math.max(80, (vh - fr.height) / 3)));
-      r = union(s.spot);
+      var short = vh < 560;
+      if (!fixed && s.key !== 'lang' && (short || fr.top < sb + 12 || fr.bottom > vh - 190)) window.scrollBy({ top: fr.top - Math.max(sb + 12, short ? Math.min(170, vh - fr.height - 20) : Math.max(80, (vh - fr.height) / 3)), left: 0, behavior: 'instant' });
     }
+    if (settling(s, first)) { hole.hidden = ring.hidden = box.hidden = true; cells([]); return; }
+    draw(s); box.hidden = false;
+    var r = union(s.spot);
+    var now = first.getBoundingClientRect();
+    lost = now.bottom < 60 || now.top > vh - 40 || (!pinned && s.key !== 'lang' && now.height < vh / 2 && now.top < sb - 2) ? lost + 1 : 0;
+    if (lost > 6) { lost = 0; scrolled = null; }
     // 화면보다 큰 대상은 보이는 만큼만
     r = { left: Math.max(r.left, 4), top: Math.max(r.top, 4), right: Math.min(r.right, vw - 4), bottom: Math.min(r.bottom, vh - 4) };
     var many = s.key === 'lang', heads = many ? s.spot.filter(visible) : [];
@@ -28646,6 +28647,16 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
 @media (max-width:560px){
   .sj-pro-band button{min-height:38px}
 }
+
+  /* 영어·유럽어 UI: 좁은 책 표지(Romance of the Three Kingdoms 등)에서 단어 중간이 쪼개지거나 한 줄로 넘치지 않게 자연스러운 단어 줄바꿈 */
+  html:not([data-ui="ko"]) #view-hub .bookshelf .book-row .shelf-head .work-title,
+  html:not([data-ui="ko"]) #view-hub .bookshelf .book-row .shelf-head.has-orig .work-title{word-break:normal!important;overflow-wrap:break-word!important;hyphens:auto;line-height:1.32!important}
+  html:not([data-ui="ko"]) #sjTour .tr-box{word-break:normal!important;overflow-wrap:break-word!important}
+  @media (max-width:640px){
+    #sjTour .tr-box{max-width:min(300px,calc(100vw - 24px))!important;padding:12px 14px!important}
+    #view-hub .bookshelf .book-row .shelf-head .work-lang{font-size:10.5px!important;line-height:1.3!important}
+    #view-hub .bookshelf .lang.sub>.lang-head .work-lang{font-size:11.5px!important}
+  }
 </style>
 </body>
 </html>
