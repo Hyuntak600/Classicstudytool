@@ -27593,6 +27593,7 @@ html[data-motion="off"]:not(#_):not(#_):not(#_):not(#_) *::backdrop,html[data-mo
 #view-account #sjAcct>#sjAcctMe{margin:0 32px;padding:22px 0 20px;border:0}
 #view-account #sjAcct.sj-acct-pg>#sjAcctMe+.sj-acct-row .sj-ac-sub{padding-top:20px!important;border-top:1px solid rgba(255,255,255,.12)!important}
 #view-account.sj-tab1 #sjAcctStore{display:none}
+#view-account.sj-tab1 #sjAcct{border-radius:6px}
 #view-account.sj-tab2 #sjAcct>.sj-acct-row,#view-account.sj-tab2 #sjAcct>#sjAcctMe,#view-account.sj-tab2 #sjAcctFoot{display:none!important}
 #view-account.sj-tab2 #sjAcctStore{padding-top:8px;padding-bottom:24px;border-radius:0 0 6px 6px}
 #view-account.sj-tab2 #sjAcctStore>:first-child,#view-account.sj-tab2 #sjAcctStore>h3:first-of-type:nth-child(1){margin-top:8px;border-top:0}
@@ -27698,9 +27699,9 @@ footer.site-footer[data-ver]::after{content:attr(data-ver);display:block;margin-
     if (prev !== n && !(window.SJ_still && SJ_still())) { void view.offsetWidth; view.classList.add(n > prev ? 'sj-slide-r' : 'sj-slide-l'); }
     paint(view, prev !== n);
   };
-  function tabBar(view) {
+  function tabBar(view, ready) {
     var bar = el('div', 'sj-tabs has-ind'); bar.setAttribute('role', 'tablist');
-    [[1, '내 정보'], [2, '저장 공간'], [3, '업적']].forEach(function (t) {
+    [[1, ready === false ? '로그인' : '내 정보'], [2, '저장 공간'], [3, '업적']].forEach(function (t) {
       var b = el('button', '', T(t[1])); b.type = 'button'; b.setAttribute('role', 'tab'); b.setAttribute('data-tab', t[0]);
       b.onclick = function () { window.SJ_acctTab(t[0]); };
       b.onkeydown = function (e) { if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return; e.preventDefault(); var nx = (t[0] + (e.key === 'ArrowRight' ? 0 : 1)) % 3 + 1; window.SJ_acctTab(nx); var o = bar.querySelector('[data-tab="' + nx + '"]'); if (o) o.focus(); };
@@ -27802,7 +27803,15 @@ footer.site-footer[data-ver]::after{content:attr(data-ver);display:block;margin-
     info(store, ready ? me : null);
     var hint = document.getElementById('backupHint');
     if (hint) hint.textContent = T(!ready ? '단어장·시험 기록·메모·내 번역이 전부 이 브라우저에만 저장됩니다. 기기를 바꾸거나 캐시를 지우기 전에 내보내기로 백업해두세요.' : me.canPush ? '자료는 계정에 저장돼요. 파일로도 받아 둘 수 있어요.' : '새 자료는 이 기기에만 저장돼요. 파일로 백업해 두세요.');
-    if (!ready) return;
+    if (!ready) {
+      storeRework(store, false, null);
+      var gMine = document.getElementById('sjAcctMe');
+      dlg.insertBefore(tabBar(view, false), box);
+      if (gMine) { gMine.remove(); }
+      window.SJ_achPaint();
+      paint(view);
+      return;
+    }
     var secs = box.querySelectorAll(':scope > .sj-ac-sec'), sub = secs[0], pill = dlg.querySelector('h2 .sj-hero-b'), val = sub && sub.querySelector('.sj-ac-val');
     for (var i = 1; i < secs.length; i++) sync.appendChild(secs[i]);
     if (sub) {
@@ -27821,7 +27830,7 @@ footer.site-footer[data-ver]::after{content:attr(data-ver);display:block;margin-
     storeRework(store, live, ss);
     // 첫 탭: 내 정보가 위, 구독 상태가 아래
     var mine = document.getElementById('sjAcctMe');
-    dlg.insertBefore(tabBar(view), box); if (mine) dlg.insertBefore(mine, box);
+    dlg.insertBefore(tabBar(view, true), box); if (mine) dlg.insertBefore(mine, box);
     window.SJ_achPaint();
     paint(view);
   };
