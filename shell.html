@@ -28657,6 +28657,12 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
     #view-hub .bookshelf .book-row .shelf-head .work-lang{font-size:10.5px!important;line-height:1.3!important}
     #view-hub .bookshelf .lang.sub>.lang-head .work-lang{display:none!important}
   }
+
+/* 10개국어 글자 길이 차이에도 레이아웃을 일정하게 유지(2027-01-02) */
+#view-account #sjAcct .sj-tabs button{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#sjExpOv .sj-row label select,#sjExpOv .sj-row .mac-dd-btn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#sjPrintDlg .pr-rng span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sj-pro-band button{white-space:nowrap}
 </style>
 <script id="sj-hub-margin-fold-js">
 /* 데스크톱/넓은 화면에서 책이 많은 언어(예: 히브리어)를 열었을 때 좌우 여백을 누르면 바로 접힌다(2027-01-02) */
