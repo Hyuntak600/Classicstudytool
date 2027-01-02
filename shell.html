@@ -27513,7 +27513,7 @@ footer.site-footer[data-ver]::after{content:attr(data-ver);display:block;margin-
    백업 칸(#sjAcctStore)은 #sjAcct 안에 넣지 않는다 — 결제·동의 단계가 그 안을 비울 때 같이 지워지기 때문 */
 (function () {
   // 앱 버전(2026-12-31 운영자). 버전은 여기 한 곳에서만 올린다. 내 계정 화면 맨 아래에 작게 보인다
-  window.SJ_VERSION = '1.1.0';
+  window.SJ_VERSION = '1.1.1';
   var foot = document.querySelector('footer.site-footer'); if (foot) foot.setAttribute('data-ver', 'v' + window.SJ_VERSION);
   function T(k) { return window.SJ_t ? SJ_t(k) : k; }
   function F(k, n) { return window.SJ_f ? SJ_f(k, n) : k.replace('{0}', n); }
@@ -27900,6 +27900,7 @@ html[data-motion="off"] #sjTour.tr-in{animation:none}
 .tg-in b{position:absolute;left:0;right:0;top:19%;text-align:center;font:600 calc(21px * var(--k))/1.3 var(--serif);color:rgba(var(--c),.78)}
 .tg-line{display:block;width:calc(340px * var(--k));max-width:92vw;height:1px;background:rgba(237,233,226,.4);animation:trDraw .5s ease-out both}
 .tg-words{display:block;margin-top:calc(36px * var(--k));text-align:center;font:700 clamp(21px,5.6vw,34px)/1.5 var(--serif);color:#EDE9E2;word-break:keep-all;overflow-wrap:anywhere;animation:trRise .7s ease-out 1.6s both}
+.tg-sub{display:block;margin-top:calc(12px * var(--k));text-align:center;font:500 clamp(14px,3.6vw,18px)/1.5 var(--sans);color:rgba(237,233,226,.78);animation:trRise .7s ease-out 1.9s both}
 @media (min-width:700px){#sjGreet{--k:1.55}}
 @media (max-width:359px){#sjGreet{--k:1}}
 .tr-hole,.tr-ring{position:fixed;z-index:8000;box-sizing:border-box;pointer-events:none;border:1px solid rgb(139,164,224);border-radius:8px}
@@ -27955,7 +27956,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
   var CODE = { langHe: 'he', langGrc: 'grc', langLa: 'la', langEs: 'es', langPt: 'pt', langZh: 'zh' };
   var BOOKS6 = [['א', 42, 160, '#3b342a', '217,203,174'], ['Ω', 46, 186, '#2c4d3d', '133,211,171'], ['L', 38, 170, '#66221d', '239,138,127'],
     ['Ñ', 44, 150, '#543b29', '227,173,116'], ['Ã', 40, 178, '#344f7c', '143,176,245'], ['文', 44, 164, '#413c4e', '191,176,240']];
-  var N = 12, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0, ready = '', lastAt = '', waited = 0, again = false;
+  var N = 14, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0, ready = '', lastAt = '', waited = 0, again = false;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function visible(n) { if (!n || !n.isConnected) return false; var r = n.getBoundingClientRect(); return r.width > 2 && r.height > 2 && getComputedStyle(n).visibility !== 'hidden'; }
@@ -27970,7 +27971,8 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       var inner = el('span', 'tg-in'); inner.appendChild(el('b', '', b[0])); s.appendChild(inner); shelf.appendChild(s);
     });
     g.appendChild(shelf); g.appendChild(el('span', 'tg-line'));
-    g.appendChild(el('span', 'tg-words', returning ? (name ? F('{0}님, 잠깐 둘러볼까요?', name) : T('잠깐 둘러볼까요?')) : name ? F('{0}님, 가입을 축하해요', name) : T('가입을 축하해요')));
+    g.appendChild(el('span', 'tg-words', name ? F('{0}님, 가입을 축하해요', name) : T('가입을 축하해요')));
+    g.appendChild(el('span', 'tg-sub', T('간단히 둘러볼까요?')));
     document.body.appendChild(g);
     var over = false, t = setTimeout(go, 3800);
     function go() { if (over) return; over = true; clearTimeout(t); done(); g.classList.add('out'); setTimeout(function () { g.remove(); }, 500); }
@@ -28060,7 +28062,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       var open = $('#view-hub .bookshelf > .lang.open');
       if (open && BOOK[open.id]) { remember(open.id); step = 2; return look(); }
       var heads = document.querySelectorAll('#view-hub .bookshelf > .lang > .lang-head');
-      return { key: 'lang', spot: [].slice.call(heads).filter(visible), title: T('언어를 선택하세요'), lines: '' };
+      return { key: 'lang', spot: [].slice.call(heads).filter(visible), title: T('공부하고 싶은 언어를 선택하세요'), lines: '' };
     }
     if (step === 2) {
       var shelf = document.getElementById(BOOK[lang]);
@@ -28069,59 +28071,73 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       var closed = null;   // 책이 접힌 갈래 안에 있으면 바깥 갈래부터
       for (var p = shelf.parentElement; p; p = p.parentElement) if (p.classList && p.classList.contains('lang') && !p.classList.contains('open')) closed = p;
       var target = closed ? closed.querySelector(':scope > .lang-head') : shelf.querySelector(':scope > .shelf-head');
+      var subQ = lang === 'langLa' ? '공부하고 싶은 시대를 선택하세요' : lang === 'langGrc' ? '공부하고 싶은 방언을 선택하세요' : lang === 'langZh' ? '공부하고 싶은 문체를 선택하세요' : '공부하고 싶은 갈래를 선택하세요';
       return { key: 'book' + (closed ? closed.id : ''), spot: [target], ring: target,
-        title: closed ? T('여기를 누르세요') : F('{0}를 누르세요', bookName()),
-        lines: '' };
+        title: closed ? T(subQ) : T('같이 한번 들어가 봐요'),
+        lines: closed ? '' : F('예시로 {0}를 열어 볼게요', bookName()) };
     }
     if (step === 3) {
       if (reading()) { step = 4; return look(); }
       var sh = document.getElementById(BOOK[lang]);
       if (!sh || !sh.classList.contains('open') || folded(sh)) { step = 2; return look(); }   // 옆 갈래를 눌러 책이 접혔으면 한 단계 돌아간다
       var tile = sh.querySelector('.book-grid .mac-tile');   // 첫 칸이 1장. 삼국지연의처럼 칸에 회목이 함께 적히는 책이 있어 글자로 찾지 않는다
-      return { key: 'chap', spot: [tile], ring: tile, title: T('1번 칸을 누르세요'), lines: '' };
+      var chapTxt = lang === 'langZh' ? '1회로 들어가 봐요' : lang === 'langHe' ? '1장으로 들어가 봐요' : '1권으로 들어가 봐요';
+      return { key: 'chap', spot: [tile], ring: tile, title: T(chapTxt), lines: '' };
     }
     if (step >= 4 && step <= 7) {
       var v = reading(), pn = panel();
       if (step === 4 && pn) { step = 5; return look(); }
       var word = v && v.querySelector('.greek-word');
-      if (!pn) return { key: 'word', spot: [word], ring: word, title: T('첫 단어를 누르세요'), lines: '', at: 4 };
+      if (!pn) return { key: 'word', spot: [word], ring: word, title: T('단어를 눌러요'), lines: T('뜻과 문법을 바로 공부할 수 있어요'), at: 4 };
       var swap = pn.querySelector('.sj-swap'), mine = pn.querySelector('.sj-mine-view'), save = pn.querySelector('.vocab-save-btn');
       if (step < 7 && !swap) { step = 7; return look(); }
       var saved = function () { step = 8; if (typeof closeSheet === 'function') closeSheet(); return look(); };   // 폰은 시트가 머리줄 단추를 가린다
       if (step === 5) {
         if (mine && !mine.hidden) { step = 6; return look(); }
-        return { key: 'try', spot: [swap], ring: swap, title: T('⇄ 를 눌러 직접 써 보세요'), lines: '' };
+        return { key: 'try', spot: [swap], ring: swap, title: T('⇄ 를 눌러요'), lines: T('빈칸과 정답칸을 번갈아 보여줘요') };
       }
       if (step === 6) {
         if (!mine || mine.hidden) { step = 7; return look(); }
-        return { key: 'check', spot: [pn], ring: swap, title: T('⇄ 를 다시 눌러 비교하세요'), lines: '' };
+        return { key: 'check', spot: [pn], ring: swap, title: T('⇄ 를 다시 눌러요'), lines: T('다시 돌아올 수 있어요') };
       }
       if (save.classList.contains('saved')) return saved();
-      return { key: 'keep', spot: [save], ring: save, title: T('단어장에 저장하세요'), lines: '' };
+      return { key: 'keep', spot: [save], ring: save, title: T('단어장에 저장'), lines: '' };
     }
     var act = $('.view.active'), inAcct = !!(act && act.id === 'view-account');
     var inVocab = !!(act && act.id === 'view-vocab');
     if (step === 8) {
       if (inVocab) { step = 9; return look(); }
-      if (inAcct) { step = 11; return look(); }
+      if (inAcct) { step = 13; return look(); }
       var vb = $('.site-header [onclick="openVocabHome()"]');
       return { key: 'done', spot: [visible(vb) ? vb : null], ring: visible(vb) ? vb : null, btn: T('다음'), onBtn: function () { if (typeof openVocabHome === 'function') openVocabHome(); step = 9; }, title: T('단어장을 열어 보세요'), lines: '' };
     }
     if (step === 9) {
-      if (inAcct) { step = 11; return look(); }
+      if (inAcct) { step = 13; return look(); }
       if (!inVocab) { step = 8; return look(); }
       var vSpot = pick('#vFull .v12-today') || pick('#vFull') || pick('#vEmpty') || act;
-      return { key: 'vocab', spot: [vSpot], ring: vSpot, btn: T('다음'), onBtn: function () { step = 10; }, title: T('여기서 복습해요'), lines: '' };
+      return { key: 'vocab', spot: [vSpot], ring: vSpot, btn: T('다음'), onBtn: function () { step = 10; }, title: T('오늘 복습'), lines: T('복습할 차례와 새 단어를 매일 모아 보여 줘요') };
     }
     if (step === 10) {
-      if (inAcct) { step = 11; return look(); }
+      if (inAcct) { step = 13; return look(); }
+      if (!inVocab) { step = 8; return look(); }
+      var sSpot = pick('#vFull .v12-tot') || pick('#vFull .v9-list') || pick('#vFull') || pick('#vEmpty') || act;
+      return { key: 'vscore', spot: [sSpot], ring: sSpot, btn: T('다음'), onBtn: function () { step = 11; }, title: T('외움 점수'), lines: T('연습·시험으로 점수가 오르고, 90점이 넘으면 시험보기로만 복습해요') };
+    }
+    if (step === 11) {
+      if (inAcct) { step = 13; return look(); }
+      if (!inVocab) { step = 8; return look(); }
+      var pSpot = pick('#vFull .v9-list .v9-p') || pick('#vwPracticeBtn') || pick('#vFull') || pick('#vEmpty') || act;
+      return { key: 'vmodes', spot: [pSpot], ring: pSpot, btn: T('다음'), onBtn: function () { step = 12; }, title: T('연습하기와 시험보기'), lines: T('책을 누르면 플래시카드 연습과 시험보기를 골라 복습할 수 있어요') };
+    }
+    if (step === 12) {
+      if (inAcct) { step = 13; return look(); }
       var more = pick('#navMoreBtn'), to = pick('#sjAcctBtn') || pick('#sjProPill') || more;
       return { key: 'acct' + (to && to.id), spot: [to], ring: to, title: T('내 계정을 열어 보세요'), lines: to === more ? T('⋯ → 내 계정') : '' };
     }
-    if (!inAcct) { step = 10; return look(); }
+    if (!inAcct) { step = 12; return look(); }
     if (window.SJ_acctTab) SJ_acctTab(2);   // 내 저장 공간은 둘째 탭에 있다
     var store = document.getElementById('sjStoreSec');
-    if (step === 11) return { key: 'store', spot: [store], ring: store, btn: T('다음'), onBtn: function () { step = 12; }, title: T('내 저장 공간'), lines: '' };
+    if (step === 13) return { key: 'store', spot: [store], ring: store, btn: T('다음'), onBtn: function () { step = 14; }, title: T('내 저장 공간'), lines: '' };
     var pl = plan(), title = T('Pro · 모든 기기 동기화'), lines = '';
     if (pl === 'pro') return { key: 'pro-has', spot: [store], end: true, title: title, lines: lines, note: T('지금 Pro를 쓰고 있어요') };
     if (pl === 'free') return { key: 'pro-buy' + priceLine(), spot: [store], btn: T('구독 보기'), primary: true, title: title, lines: lines, note: [priceLine(), T('구독하면 해지할 때까지 자동 갱신돼요')].filter(Boolean).join('\n'),
