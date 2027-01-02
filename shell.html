@@ -28658,5 +28658,24 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
     #view-hub .bookshelf .lang.sub>.lang-head .work-lang{font-size:11.5px!important}
   }
 </style>
+<script id="sj-hub-margin-fold-js">
+/* 데스크톱/넓은 화면에서 책이 많은 언어(예: 히브리어)를 열었을 때 좌우 여백을 누르면 바로 접힌다(2027-01-02) */
+(function () {
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented) return;
+    var hub = document.getElementById("view-hub");
+    if (!hub || !hub.classList.contains("active")) return;
+    if (document.querySelector("dialog[open], .sj-ov.show, #sjPrintDlg, #sjRecall, #sjTour, #navMore.open, #qsOverlay.show")) return;
+    var t = e.target;
+    if (!t || (t.closest && t.closest("button, a, input, select, textarea, label, .lang-head, .shelf-head, .book-grid, .mac-tiles, .site-header, .site-footer, .sj-pro-band, .hub-header"))) return;
+    var isBlank = t === document.body || t === document.documentElement || t === hub || (t.classList && (t.classList.contains("bookshelf") || t.classList.contains("book-row") || t.classList.contains("lang-body") || t.classList.contains("lang-body-inner") || t.classList.contains("sub-list")));
+    if (!isBlank) return;
+    var openLang = hub.querySelector(".bookshelf > .lang.open");
+    if (!openLang) return;
+    var head = openLang.querySelector(":scope > .lang-head");
+    if (head) head.click();
+  });
+})();
+</script>
 </body>
 </html>
