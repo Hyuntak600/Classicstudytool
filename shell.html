@@ -16164,7 +16164,7 @@ var EN_MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'A
 
 /* 인용 두 가지를 html(기울임 포함)로 만든다. 글만 필요하면 htmlText() */
 function citeLang(st) {
-  var sel = $('#sjCiteLang'), v = sel ? sel.value : 'auto';
+  var sel = $('#sjCiteLang'), v = sel ? sel.value : '';
   if (v === 'ko' || v === 'en') return v;
   return uiL() === 'ko' ? 'ko' : styleLang(st);
 }
@@ -16253,13 +16253,13 @@ function ensureDlg() {
   d.innerHTML = '<div class="sj-card" role="dialog" aria-modal="true" aria-label="인용"><div class="sj-hd"><div class="sj-hd-t"><h3>인용</h3><p class="sj-cite" id="sjCite" data-noi18n></p></div><button class="sj-x" type="button" aria-label="닫기">×</button></div><div class="sj-bd"><p class="sj-st" id="sjNone">구절은 작품의 권 화면에서 열면 내보낼 수 있어요.</p><div id="sjPass">' +
     '<div class="sj-hero-box"><div class="sj-hero-top"><b id="sjHeroLbl">본문 인용</b><span class="sj-edit-hint">클릭해 직접 수정</span></div><div class="sj-hero-body"><div class="sj-out-v" id="sjInText" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" data-noi18n></div><div class="sj-out-v" id="sjBib" contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-multiline="true" data-noi18n></div></div><div class="sj-hero-bot"><button type="button" class="sj-cite-swap" id="sjCiteSwap" aria-label="인용 형식 전환">⇄ 참고문헌</button></div></div>' +
     '<div class="sj-cfg"><div class="sj-row sj-cfg-4"><label>시작 <select id="sjFrom"></select></label><label>끝 <select id="sjTo"></select></label><label>인용할 글 <select id="sjTr"><option value="none">원문</option><option value="mine">원문과 내 번역</option></select></label><label>양식 <select id="sjStyle">' + CITE_STYLES.map(function (s) { return '<option value="' + s[0] + '">' + s[1] + '</option>'; }).join('') + '</select></label></div>' +
-    '<div class="sj-row sj-cfg-2"><label class="sj-lang-fld">표기 언어 <select id="sjCiteLang"><option value="auto">기본</option><option value="ko">한국어</option><option value="en">English</option></select></label><label id="sjNameRow">번역자 <input id="sjName" type="text" maxlength="120" autocomplete="name" placeholder="비우면 ‘필자 역’"></label></div></div>' +
+    '<div class="sj-row sj-cfg-2"><label class="sj-lang-fld">표기 언어 <select id="sjCiteLang"><option value="ko">한국어</option><option value="en">English</option></select></label><label id="sjNameRow">번역자 <input id="sjName" type="text" maxlength="120" autocomplete="name" placeholder="비우면 ‘필자 역’"></label></div></div>' +
     '<div class="sj-ft"><p class="sj-st" id="sjSt" aria-live="polite"></p><div class="sj-btns"><button type="button" class="sj-btn sj-btn-sec" id="sjMd">.md</button><button type="button" class="sj-btn sj-btn-sec" id="sjDocx">.docx (대역 표)</button><button type="button" class="sj-btn sj-btn-pri" id="sjCopyMain" data-copy="in">복사</button></div></div></div></div>' +
     '</div>';
   document.body.appendChild(d);
   d.addEventListener('click', function (e) { if (e.target === d || e.target.className === 'sj-x') d.classList.remove('show'); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') d.classList.remove('show'); });
-  if ($('#sjCiteLang')) $('#sjCiteLang').value = lsGet('sjCiteLang', 'auto');
+  if ($('#sjCiteLang')) $('#sjCiteLang').value = lsGet('sjCiteLang', uiL() === 'ko' ? 'ko' : 'en');
   ['sjFrom', 'sjTo', 'sjTr', 'sjStyle', 'sjCiteLang'].forEach(function (id) { if (!$('#' + id)) return; $('#' + id).addEventListener('change', function () {
     if (id === 'sjFrom' && +$('#sjTo').value < +$('#sjFrom').value) $('#sjTo').value = $('#sjFrom').value;
     if (id === 'sjTo' && +$('#sjTo').value < +$('#sjFrom').value) $('#sjFrom').value = $('#sjTo').value;
