@@ -4475,6 +4475,7 @@ window.SJ_f = function (k) { var a = [].slice.call(arguments, 1), t = window.SJ_
   }
 })();
 </script>
+
 </head>
 <body>
 <script id="sj-notify-js">
@@ -28617,5 +28618,34 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
   window.SJ_bindPlainEdit = bindPlainEdit;
 })();
 </script>
+
+<style id="sj-mobile-polish-css">
+/* 모바일 전수조사 다듬기(2027-01-02): iOS 입력 자동 확대 방지(16px), 터치 영역 확보, 가로 넘침 방지 */
+@media (max-width:640px){
+  /* iPhone Safari 입력칸 터치 시 화면이 확 확대되는 현상 방지 */
+  .my-trans-box .mt-grow textarea,
+  .sj-panel .sj-plain textarea.sj-fmemo,
+  .sj-panel .sj-plain textarea.memo-box,
+  .sj-panel .sj-ai-view textarea.sj-fmemo,
+  #sjExpOv .sj-row label select,
+  #sjExpOv .sj-row label input,
+  #sjExpOv .sj-row .mac-dd-btn,
+  #sjPrintDlg .pr-rng,
+  #sjPrintDlg .pr-step input[type=number],
+  #sjPrintDlg input[type=number]{font-size:16px!important}
+  /* 엄지 터치 영역 최소 38~44px 확보 */
+  #sjExpOv .sj-cite-swap{min-height:38px;padding:0 14px;font-size:12.5px}
+  #sjExpOv .sj-btns button,#sjPrintDlg .pr-ft button{min-height:44px}
+  #sjPrintDlg .pr-step{height:44px}
+  #sjPrintDlg .pr-step .pr-sb{width:44px}
+  #sjPrintDlg .pr-rng{min-height:44px}
+  /* 좁은 휴대폰(360px~)에서도 탭·본문이 가로로 삐져나가지 않게 */
+  #view-account #sjAcct .sj-tabs button{font-size:14px;padding:0 4px}
+  #view-hub .bookshelf>.lang>.lang-head .work-lang{display:none!important}
+}
+@media (max-width:560px){
+  .sj-pro-band button{min-height:38px}
+}
+</style>
 </body>
 </html>
