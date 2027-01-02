@@ -27638,7 +27638,7 @@ footer.site-footer[data-ver]::after{content:attr(data-ver);display:block;margin-
    백업 칸(#sjAcctStore)은 #sjAcct 안에 넣지 않는다 — 결제·동의 단계가 그 안을 비울 때 같이 지워지기 때문 */
 (function () {
   // 앱 버전(2026-12-31 운영자). 버전은 여기 한 곳에서만 올린다. 내 계정 화면 맨 아래에 작게 보인다
-  window.SJ_VERSION = '1.0.0';
+  window.SJ_VERSION = '1.1.0';
   var foot = document.querySelector('footer.site-footer'); if (foot) foot.setAttribute('data-ver', 'v' + window.SJ_VERSION);
   function T(k) { return window.SJ_t ? SJ_t(k) : k; }
   function F(k, n) { return window.SJ_f ? SJ_f(k, n) : k.replace('{0}', n); }
