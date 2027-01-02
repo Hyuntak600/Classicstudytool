@@ -11243,8 +11243,10 @@ function getGalleryEntry(v) {
   if (!c || !c.img) return (_coverBgCache[v] = null);
   const T = x => (window.SJ_t ? SJ_t(x) : x);
   const E = x => String(x == null ? '' : x).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
-  const t = T(c.title || ''), by = [c.artist, c.year].filter(Boolean).map(T).join(' · ');
-  const cap = '<b>' + E(t) + '</b>' + (by ? E(by) : '') + (c.holder ? '<small>' + E(T(c.holder)) + '</small>' : '');
+  const t = T(c.title || ''), meta = [c.artist, c.year, c.holder].filter(Boolean).map(T).join(' · ');
+  const srcOk = /^https?:\/\//.test(c.source || '');
+  const lic = [c.license ? E(c.license) : '', srcOk ? '<a href="' + E(c.source) + '" target="_blank" rel="noopener noreferrer">' + E(T('출처')) + '</a>' : ''].filter(Boolean).join(' · ');
+  const cap = '<b>' + E(t) + '</b>' + (meta ? E(meta) : '') + (lic ? '<small>' + lic + '</small>' : '');
   return (_coverBgCache[v] = { img: c.img, cap, cover: true });
 }
 function toggleGalleryBg() {
@@ -11483,7 +11485,8 @@ window.addEventListener('resize', updateBgArt);
     Object.keys(BASE).concat(Object.keys(ch), Object.keys(sc)).forEach(v => {
       const a = ch[v] && artOf(ch[v]);
       const list = (sc[v] || []).map(q => {
-        const t = q.art === 'base' ? (BASE[v] && BASE[v].img ? { src: BASE[v].img, cap: BASE[v].cap } : null) : artOf(q.art);
+        const bEntry = BASE[v] || (typeof getGalleryEntry === 'function' ? getGalleryEntry(v) : null);
+        const t = q.art === 'base' ? (bEntry && bEntry.img ? { src: bEntry.img, cap: bEntry.cap } : null) : artOf(q.art);
         return t ? { id: q.id, from: q.from, to: q.to, img: t.src, cap: t.cap } : null;
       }).filter(Boolean).sort((p, q) => p.from - q.from);
       if (list.length) GALLERY[v] = { img: list[0].img, cap: list[0].cap, sections: list, user: true };   // 구간 그림이 있으면 권 전체 그림보다 우선
@@ -11529,8 +11532,10 @@ window.addEventListener('resize', updateBgArt);
     if (String(id).indexOf('p:') === 0) { const p = PRESETS.find(x => 'p:' + x.id === id); return p && { id, src: p.img, title: p.title, cap: p.cap, preset: true }; }
     if (String(id).indexOf('c:') === 0) {   // 책 표지(covers.js) — 'c:shelfIliad'
       const c = (window.__COVERS || {})[String(id).slice(2)]; if (!c || !c.img) return null;
-      const t = SJ_t(c.title || ''), by = [c.artist, c.year].filter(Boolean).map(x => SJ_t(x)).join(' · ');
-      return { id, src: c.img, title: t || SJ_t('표지'), cap: '<b>' + esc(t) + '</b>' + (by ? esc(by) : '') + (c.holder ? '<small>' + esc(SJ_t(c.holder)) + '</small>' : ''), preset: true };
+      const t = SJ_t(c.title || ''), meta = [c.artist, c.year, c.holder].filter(Boolean).map(x => SJ_t(x)).join(' · ');
+      const srcOk = /^https?:\/\//.test(c.source || '');
+      const lic = [c.license ? esc(c.license) : '', srcOk ? '<a href="' + esc(c.source) + '" target="_blank" rel="noopener noreferrer">' + esc(SJ_t('출처')) + '</a>' : ''].filter(Boolean).join(' · ');
+      return { id, src: c.img, title: t || SJ_t('표지'), cap: '<b>' + esc(t) + '</b>' + (meta ? esc(meta) : '') + (lic ? '<small>' + lic + '</small>' : ''), preset: true };
     }
     const x = lib.find(y => y.id === id); return x && { id, src: urlOf(x), title: x.title || '제목 없음', cap: capOf(x) };
   }
