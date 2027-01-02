@@ -16372,12 +16372,12 @@ async function ankiDownload(scopes, kind, st) {
   var ah = [TT('앞면'), TT('뒷면'), 'Tags'];
   if (tsv) out = '#separator:tab\n#html:true\n#columns:' + ah.join('\t') + '\n#tags column:3\n' + rows.map(function (r) { return r.map(function (c) { return flat(c, true); }).join('\t'); }).join('\n') + '\n';
   else out = '\ufeff' + [ah].concat(rows).map(function (r) { return r.map(function (c) { return '"' + flat(c, false).replace(/"/g, '""') + '"'; }).join(','); }).join('\r\n') + '\r\n';
-  download('seojae_anki_' + new Date().toISOString().slice(0, 10) + '.' + kind, tsv ? 'text/tab-separated-values;charset=utf-8' : 'text/csv;charset=utf-8', out);
-  st(rows.length + '개 단어를 내려받았어요. Anki에서 가져올 때 "HTML 허용"을 켜 주세요.');
+  download('unstolen_vocab_' + new Date().toISOString().slice(0, 10) + '.' + kind, tsv ? 'text/tab-separated-values;charset=utf-8' : 'text/csv;charset=utf-8', out);
+  st(rows.length + '개 단어를 내려받았어요. 플래시카드 앱에서 가져올 때 "HTML 허용"을 켜 주세요.');
 }
 function addAnki(anchor, getScopes) {
   var wrap = document.createElement('span'); wrap.className = 'sj-anki';
-  wrap.innerHTML = '<button type="button" class="vocab-backup-btn" data-k="tsv">Anki .tsv</button> <button type="button" class="vocab-backup-btn" data-k="csv">Anki .csv</button> <span class="sj-st" role="status"></span>';
+  wrap.innerHTML = '<button type="button" class="vocab-backup-btn" data-k="tsv">.tsv</button> <button type="button" class="vocab-backup-btn" data-k="csv">.csv</button> <span class="sj-st" role="status"></span>';
   var st = function (t) { wrap.querySelector('.sj-st').textContent = t; };
   wrap.addEventListener('click', function (e) { var k = e.target.getAttribute && e.target.getAttribute('data-k'); if (k) ankiDownload(getScopes(), k, st).catch(function (er) { st('실패: ' + er.message); }); });
   anchor.insertAdjacentElement('afterend', wrap);
@@ -18727,7 +18727,8 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
 .sj-scanned .sy .sd[data-d=""]:hover::before{opacity:.55}
 /* 라틴어 모음 탈락(엘리시온): 떨어지는 음절은 옅게, 빈 장단 칸엔 ‿ */
 .sj-scanned .sy.el{color:var(--text-faint)}
-.sj-scanned .sy.el .sm[data-m=""]::before{content:"‿";font-size:.7em;opacity:.85}
+.sj-scanned .sy.el .sm[data-m=""]::before{content:"‿";font-size:.7em;font-weight:600;opacity:.88}
+.sj-scanned .sy .sm[data-m="‿"]::before{content:"‿";font-size:.72em;font-weight:600;opacity:.92;color:var(--text-main)}
 @media (pointer:coarse){
   .sj-scanned .greek-word[data-scan-txt]{padding-top:1.92em}
   .sj-scanned .sy .sm{height:1.16em}
@@ -19011,7 +19012,7 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
       } catch (e) {}
       btn.classList.toggle('has', hasAny());
     }
-    var CYC = ['', '—', '⏑', '×'], DCYC = ['', '|', '‖'];
+    var CYC = ['', '—', '⏑', '×', '‿'], DCYC = ['', '|', '‖'];
     function build() {
       built = true;
       var n = 0, wEls = Array.prototype.slice.call(lineEl.querySelectorAll('.greek-word'));
@@ -19023,14 +19024,14 @@ html[data-ui="ko"] .mac-tiles.sj-titled .mac-tile small.sj-gloss{display:block;m
         if (!parts) return;
         wEl.dataset.scanTxt = txt; wEl.textContent = '';
         parts.forEach(function (p) {
-          var i = n++, sy = document.createElement('span'); sy.className = el[i] ? 'sy el' : 'sy';
+          var i = n++, sy = document.createElement('span'); sy.className = (el[i] || st.m[i] === '‿') ? 'sy el' : 'sy';
           var sm = document.createElement('span'); sm.className = 'sm'; sm.dataset.m = st.m[i] || '';
           sm.setAttribute('aria-hidden', 'true');
           sm.addEventListener('click', function (e) {
             e.stopPropagation(); e.preventDefault();
             var v = CYC[(CYC.indexOf(sm.dataset.m) + 1) % CYC.length];
             sm.classList.remove('flash'); void sm.offsetWidth; sm.classList.add('flash');
-            sm.dataset.m = v; if (v) st.m[i] = v; else delete st.m[i]; save();
+            sm.dataset.m = v; sy.classList.toggle('el', v === '‿' || (v === '' && !!el[i])); if (v) st.m[i] = v; else delete st.m[i]; save();
           });
           var sd = document.createElement('span'); sd.className = 'sd'; sd.dataset.d = st.d[i] || '';
           sd.setAttribute('aria-hidden', 'true');
