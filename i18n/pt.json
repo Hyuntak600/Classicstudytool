@@ -2936,5 +2936,9 @@
   "종료": "Sair",
   "개 단어를 내려받았어요. 플래시카드 앱에서 가져올 때 \"HTML 허용\"을 켜 주세요.": " palavras baixadas. Ao importar em um app de flashcards, ative “Permitir HTML”.",
   "표기 언어": "Idioma",
-  "기본": "Padrão"
+  "기본": "Padrão",
+  "Chicago 18 (각주)": "Chicago 18 (nota)",
+  "Harvard (저자-연도)": "Harvard (autor-data)",
+  "Turabian 9 (저자-연도)": "Turabian 9 (autor-data)",
+  "BibTeX (@misc)": "BibTeX (@misc)"
 }

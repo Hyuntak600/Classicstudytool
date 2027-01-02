@@ -2936,5 +2936,9 @@
   "종료": "Salir",
   "개 단어를 내려받았어요. 플래시카드 앱에서 가져올 때 \"HTML 허용\"을 켜 주세요.": " palabras descargadas. Al importar en una app de tarjetas, activa «Permitir HTML».",
   "표기 언어": "Idioma",
-  "기본": "Predeterminado"
+  "기본": "Predeterminado",
+  "Chicago 18 (각주)": "Chicago 18 (nota)",
+  "Harvard (저자-연도)": "Harvard (autor-fecha)",
+  "Turabian 9 (저자-연도)": "Turabian 9 (autor-fecha)",
+  "BibTeX (@misc)": "BibTeX (@misc)"
 }

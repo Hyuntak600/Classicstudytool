@@ -16096,7 +16096,7 @@ function docxBlob(S, rows, cite, hasTr) {
    만든 인용문은 양식의 언어로 쓰므로 화면 번역기가 건드리지 않게 data-noi18n. 판본은 작품 note(카탈로그) 또는 about.html 출처 표의 판본만 쓴다(지어내지 않음). */
 var S = null, SITE = 'https://unstolenclassics.com', DOCFOOT = '';
 var TT = function (k) { return window.SJ_t ? window.SJ_t(k) : k; };
-var CITE_STYLES = [['classics', '고전학 (Oxford·OCD 약어)'], ['chicago', 'Chicago 17 (각주)'], ['sbl', 'SBL 2 (성경)'], ['apa', 'APA 7'], ['mla', 'MLA 9'], ['ko', '한국 학술 (각주)'], ['gbt', 'GB/T 7714 (중국)'], ['iso', 'ISO 690 · ГОСТ (유럽어)']];
+var CITE_STYLES = [['classics', '고전학 (Oxford·OCD 약어)'], ['chicago', 'Chicago 18 (각주)'], ['sbl', 'SBL 2 (성경)'], ['apa', 'APA 7'], ['mla', 'MLA 9'], ['harvard', 'Harvard (저자-연도)'], ['turabian', 'Turabian 9 (저자-연도)'], ['bibtex', 'BibTeX (@misc)'], ['ko', '한국 학술 (각주)'], ['gbt', 'GB/T 7714 (중국)'], ['iso', 'ISO 690 · ГОСТ (유럽어)']];
 var ISO_L = { en: 1, fr: 1, de: 1, es: 1, pt: 1, it: 1, ru: 1 };
 function uiL() { return window.UI_LANG || 'ko'; }
 function styleLang(st) { return st === 'ko' ? 'ko' : st === 'gbt' ? 'zh-Hans' : st === 'iso' ? (ISO_L[uiL()] ? uiL() : 'en') : 'en'; }
@@ -16185,6 +16185,9 @@ function buildCite(rows) {
     case 'apa': inText = quote + ' (' + (m.bible ? (edName ? I(edName) : Tb) + (l === 'ko' ? ', 연도 미상, ' : ', n.d., ') + esc(T) + ' ' : (A ? esc(A) : I(T)) + (l === 'ko' ? ', 연도 미상, ' : ', n.d., ')) + esc(L) + (w ? '; ' + w : '') + ')'; break;
     case 'mla': inText = quote + ' (' + (m.bible ? (edName ? I(edName) + ', ' : '') + esc(AB || T) : (A ? esc(A) + ', ' : '') + I(T)) + ' ' + esc(L) + (w ? '; ' + w : '') + ')'; break;
     case 'gbt': inText = quote + '（' + (A ? esc(A) : '') + (m.bible ? esc(T) : '《' + esc(T) + '》') + esc(L) + (w ? '，' + w : '') + '）'; break;
+    case 'harvard': inText = quote + ' (' + (A ? esc(A) : Tb) + (l === 'ko' ? ', 연도 미상, ' : ', n.d., ') + esc(L) + (w ? '; ' + w : '') + ')'; break;
+    case 'turabian': inText = quote + ' (' + (A ? esc(A) : Tb) + (l === 'ko' ? ' 연도 미상, ' : ' n.d., ') + esc(L) + (w ? '; ' + w : '') + ')'; break;
+    case 'bibtex': inText = esc('\\cite{' + S.workKey + '_' + S.book + '}'); break;
     case 'iso': inText = quote + ' (' + (A ? esc(A) + ', ' : '') + Tb + ' ' + esc(L) + (w ? ', ' + w : '') + ')'; break;
     default: {   // 각주식: Chicago·한국 학술
       var dot = /\.$/.test(who) ? '' : '.';   // 'trans. 이름.' 처럼 이미 점으로 끝나면 또 찍지 않는다
@@ -16204,6 +16207,24 @@ function buildCite(rows) {
       if (l === 'ko') { bib = (A ? esc(A) + '. ' : '') + '『' + esc(T) + '』. ' + (E ? E + ', ' : '') + 'Unstolen, ' + esc(url.replace(/^https?:\/\//, '')) + '. ' + Y + '년 ' + (M + 1) + '월 ' + D + '일 접속.'; break; }
       bib = (A ? esc(invName(A, m, 'full')) + '. ' : '') + I(T) + '. ' + (E ? E + ', ' : '') + 'Unstolen, ' + esc(url.replace(/^https?:\/\//, '')) + '. Accessed ' + D + ' ' + MLA_MON[M] + ' ' + Y + '.'; break;
     case 'ko': bib = (A ? esc(A) + '. ' : '') + (m.bible ? esc(T) : '『' + esc(T) + '』') + orig + '. ' + (E ? E + '. ' : '') + 'Unstolen. ' + U + ' (' + Y + '년 ' + (M + 1) + '월 ' + D + '일 접속).'; break;
+    case 'harvard':
+      if (l === 'ko') { bib = (A ? esc(A) + ' (연도 미상) ' : '') + '『' + esc(T) + '』. ' + (E ? E + '. ' : '') + 'Unstolen. ' + U + ' (' + Y + '년 ' + (M + 1) + '월 ' + D + '일 접속).'; break; }
+      bib = (A ? esc(invName(A, m, 'init')) + ' (n.d.) ' : '') + I(T) + '. ' + (E ? E + '. ' : '') + 'Unstolen. Available at: ' + U + ' (Accessed: ' + D + ' ' + EN_MON[M] + ' ' + Y + ').'; break;
+    case 'turabian':
+      if (l === 'ko') { bib = (A ? esc(A) + '. 연도 미상. ' : '') + '『' + esc(T) + '』. ' + (E ? E + '. ' : '') + 'Unstolen. ' + Y + '년 ' + (M + 1) + '월 ' + D + '일 접속. ' + U + '.'; break; }
+      bib = (A ? esc(invName(A, m, 'full')) + '. n.d. ' : '') + I(T) + orig + '. ' + (E ? E + '. ' : '') + 'Unstolen. Accessed ' + EN_MON[M] + ' ' + D + ', ' + Y + '. ' + U + '.'; break;
+    case 'bibtex': {
+      var btKey = S.workKey + '_' + S.book, btIso = Y + '-' + p2(M + 1) + '-' + p2(D);
+      var btLines = ['@misc{' + btKey + ','];
+      if (A) btLines.push('  author = {' + (l === 'ko' ? A : invName(A, m, 'full')) + '},');
+      btLines.push('  title = {{' + T + '}},');
+      btLines.push('  howpublished = {Unstolen},');
+      btLines.push('  url = {' + url + '},');
+      btLines.push('  note = {' + (ED ? ED + '; ' : '') + (l === 'ko' ? btIso + ' 접속' : 'Accessed ' + btIso) + '}');
+      btLines.push('}');
+      bib = btLines.map(esc).join('<br>');
+      break;
+    }
     case 'gbt': bib = (A ? esc(A) + '. ' : '') + esc(T) + '[EB/OL]. ' + (E ? E + '. ' : '') + 'Unstolen. [' + Y + '-' + p2(M + 1) + '-' + p2(D) + ']. ' + U + '.'; break;
     case 'iso':
       if (l === 'ru') { bib = (A ? esc(A) + '. ' : '') + esc(T) + ' [Электронный ресурс]. ' + (E ? E + '. ' : '') + 'Unstolen. URL: ' + U + ' (дата обращения: ' + p2(D) + '.' + p2(M + 1) + '.' + Y + ').'; break; }

@@ -2936,5 +2936,9 @@
   "종료": "Close",
   "개 단어를 내려받았어요. 플래시카드 앱에서 가져올 때 \"HTML 허용\"을 켜 주세요.": " words downloaded. When importing into a flashcard app, turn on “Allow HTML”.",
   "표기 언어": "Language",
-  "기본": "Default"
+  "기본": "Default",
+  "Chicago 18 (각주)": "Chicago 18 (notes)",
+  "Harvard (저자-연도)": "Harvard (author-date)",
+  "Turabian 9 (저자-연도)": "Turabian 9 (author-date)",
+  "BibTeX (@misc)": "BibTeX (@misc)"
 }
