@@ -28614,7 +28614,7 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
 
 /* --- 워크시트 인쇄 창 (#sjPrintDlg): 인용(Cite)과 동일한 히어로 프리뷰 중심 + 더 넓은 기본 크기 --- */
 #sjPrintDlg{backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);background:rgba(16,13,9,.48)}
-#sjPrintDlg .box{width:min(680px,100%);max-height:calc(100vh - 28px);padding:0;border:1px solid var(--border);border-radius:10px;background:var(--card-bg);box-shadow:0 28px 64px -22px rgba(0,0,0,.5);overflow:hidden auto}
+#sjPrintDlg .box{width:min(560px,100%);max-height:calc(100vh - 24px);padding:0;border:1px solid var(--border);border-radius:10px;background:var(--card-bg);box-shadow:0 28px 64px -22px rgba(0,0,0,.5);overflow:hidden auto}
 #sjPrintDlg .pr-hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;padding:10px 8px 10px 22px;background:#141311;color:#f3efe6;border-bottom:1px solid rgba(255,255,255,.08)}
 #sjPrintDlg .pr-hd-t{display:flex;align-items:baseline;gap:10px;min-width:0;flex-wrap:wrap}
 #sjPrintDlg .pr-hd h2{margin:0;font:500 18px/1.2 var(--serif);letter-spacing:.01em;color:#f3efe6;flex:none}
@@ -28626,7 +28626,7 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
 #sjPrintDlg .pr-hero-top{display:flex;align-items:center;justify-content:space-between}
 #sjPrintDlg .pr-hero-top b{font:600 11.5px/1 var(--sans);letter-spacing:.05em;color:var(--text-sub)}
 #sjPrintDlg .pr-tray{margin:0;padding:14px;border:1px solid var(--border);border-radius:8px;background:color-mix(in srgb,var(--text-main) 5%,var(--bg))}
-#sjPrintDlg .pr-pv{margin:0;padding:22px 26px;border:0;border-radius:4px;background:#fff;color:#181614;height:300px;overflow:auto;box-shadow:0 3px 14px -5px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)}
+#sjPrintDlg .pr-pv{margin:0;padding:24px 26px;border:0;border-radius:4px;background:#fff;color:#181614;height:clamp(420px,56vh,620px);overflow:auto;box-shadow:0 3px 14px -5px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06)}
 #sjPrintDlg .pr-pv .ln{margin:0 0 16px}
 #sjPrintDlg .pr-pv .ln:last-of-type{margin:0}
 #sjPrintDlg .pr-pv .ref{font:600 10.5px var(--sans);letter-spacing:.04em;color:#7a7368;margin-bottom:3px}
@@ -28637,8 +28637,8 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
 /* 설정 섹션: 미리보기 아래 컴팩트하게 */
 #sjPrintDlg .pr-cfg{position:relative;margin:16px 0 0;padding-top:16px;border-top:1px solid var(--border-soft,var(--border))}
 #sjPrintDlg .pr-cfg-row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
-#sjPrintDlg .pr-cfg-row>.pr-rng-wrap{flex:0 1 240px;min-width:180px}
-#sjPrintDlg .pr-cfg-row>.pr-num{margin-left:auto}
+#sjPrintDlg .pr-cfg-row>.pr-rng-wrap{flex:1 1 170px;min-width:140px}
+#sjPrintDlg .pr-cfg-row>.pr-num{margin-left:auto;align-items:flex-start;flex:none}
 #sjPrintDlg label.pr-rng-wrap,#sjPrintDlg label.pr-num{display:flex;flex-direction:column;gap:5px;margin:0;font:600 11px/1.2 var(--sans);letter-spacing:.03em;color:var(--text-sub)}
 #sjPrintDlg .pr-rng{min-height:40px;padding:0 12px;border:1px solid var(--border);border-radius:6px;background:var(--bg);font:400 13.5px var(--sans);font-variant-numeric:tabular-nums;transition:border-color .15s,box-shadow .15s}
 #sjPrintDlg .pr-rng:hover,#sjPrintDlg .pr-rng[aria-expanded="true"]{border-color:var(--text-main);box-shadow:0 0 0 3px color-mix(in srgb,var(--text-main) 8%,transparent)}
@@ -28651,7 +28651,7 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
 #sjPrintDlg label.pr-ck:hover{border-color:var(--text-main)}
 #sjPrintDlg .pr-ck i{width:18px;height:18px;border-radius:4px}
 #sjPrintDlg .pr-ck input:checked+i::after{left:5px;top:1px;width:5px;height:10px}
-#sjPrintDlg .pr-step{display:inline-flex;width:auto;align-items:stretch;height:40px;border:1px solid var(--border);border-radius:6px;background:var(--bg);overflow:hidden;transition:border-color .15s}
+#sjPrintDlg .pr-step{display:inline-flex;width:max-content;align-items:stretch;height:40px;border:1px solid var(--border);border-radius:6px;background:var(--bg);overflow:hidden;transition:border-color .15s}
 #sjPrintDlg .pr-step:focus-within{border-color:var(--text-main);box-shadow:0 0 0 3px color-mix(in srgb,var(--text-main) 8%,transparent)}
 #sjPrintDlg .pr-step .pr-sb{flex:none;width:36px;border:0;background:transparent;color:var(--text-main);font:400 18px/1 var(--sans);cursor:pointer;transition:background .15s}
 #sjPrintDlg .pr-step .pr-sb:hover{background:color-mix(in srgb,var(--text-main) 8%,transparent)}
@@ -28668,7 +28668,7 @@ html:not(.is-embed) #view-hub.active{box-sizing:border-box;min-height:calc(100vh
 @media(max-width:540px){
   #sjPrintDlg .pr-hd{padding-left:16px}
   #sjPrintDlg .pr-bd{padding:16px 14px 14px}
-  #sjPrintDlg .pr-pv{height:200px;padding:16px}
+  #sjPrintDlg .pr-pv{height:42vh;min-height:240px;max-height:360px;padding:16px}
   #sjPrintDlg .pr-pv .tx{font-size:17px}
   #sjPrintDlg .pr-cfg-row{flex-direction:column;align-items:stretch}
   #sjPrintDlg .pr-cfg-row>.pr-rng-wrap{flex:none;width:100%}
