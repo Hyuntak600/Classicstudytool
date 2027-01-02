@@ -28283,13 +28283,13 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       var fr = first.getBoundingClientRect();
       var fixed = !!first.closest('.site-header, .word-sheet');
       var short = vh < 560;
-      if (!fixed && s.key !== 'lang' && (short || fr.top < sb + 12 || fr.bottom > vh - 190)) window.scrollBy({ top: fr.top - Math.max(sb + 12, short ? Math.min(170, vh - fr.height - 20) : Math.max(80, (vh - fr.height) / 3)), left: 0, behavior: 'instant' });
+      if (!fixed && s.key !== 'lang' && s.key !== 'check' && s.key !== 'try' && s.key !== 'keep' && (short || fr.top < sb + 12 || fr.bottom > vh - 190)) window.scrollBy({ top: fr.top - Math.max(sb + 12, short ? Math.min(170, vh - fr.height - 20) : Math.max(80, (vh - fr.height) / 3)), left: 0, behavior: 'instant' });
     }
     if (settling(s, first)) { hole.hidden = ring.hidden = box.hidden = true; cells([]); return; }
     draw(s); box.hidden = false;
     var r = union(s.spot);
     var now = first.getBoundingClientRect();
-    lost = now.bottom < 60 || now.top > vh - 40 || (!pinned && s.key !== 'lang' && now.height < vh / 2 && now.top < sb - 2) ? lost + 1 : 0;
+    lost = now.bottom < 60 || now.top > vh - 40 || (!pinned && s.key !== 'lang' && s.key !== 'check' && s.key !== 'try' && s.key !== 'keep' && now.height < vh / 2 && now.top < sb - 2) ? lost + 1 : 0;
     if (lost > 6) { lost = 0; scrolled = null; }
     // 화면보다 큰 대상은 보이는 만큼만
     r = { left: Math.max(r.left, 4), top: Math.max(r.top, 4), right: Math.min(r.right, vw - 4), bottom: Math.min(r.bottom, vh - 4) };
