@@ -11120,7 +11120,7 @@ if ('IntersectionObserver' in window) Object.keys(EXTRA_WORKS).forEach(wk => {
     document.removeEventListener('keydown', onKey, true);
   }
   window.openArtView = function () {
-    const g0 = GALLERY[document.body.dataset.bg];
+    const g0 = typeof getGalleryEntry === 'function' ? getGalleryEntry(document.body.dataset.bg) : GALLERY[document.body.dataset.bg];
     if (!g0 || g0.missing || ov) return;
     const g = curArtEntry(g0);
     ov = document.createElement('div'); ov.id = 'artView'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', '명화 감상');
@@ -11234,8 +11234,21 @@ function loadGalleryOff() {
   return {};
 }
 let galleryOff = loadGalleryOff();
+const _coverBgCache = {};
+function getGalleryEntry(v) {
+  if (GALLERY[v]) return GALLERY[v];
+  if (!v || typeof SJ_shelfOfView !== 'function') return null;
+  if (Object.prototype.hasOwnProperty.call(_coverBgCache, v)) return _coverBgCache[v];
+  const sid = SJ_shelfOfView(v), c = sid && (window.__COVERS || {})[sid];
+  if (!c || !c.img) return (_coverBgCache[v] = null);
+  const T = x => (window.SJ_t ? SJ_t(x) : x);
+  const E = x => String(x == null ? '' : x).replace(/[&<>"]/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[m]));
+  const t = T(c.title || ''), by = [c.artist, c.year].filter(Boolean).map(T).join(' · ');
+  const cap = '<b>' + E(t) + '</b>' + (by ? E(by) : '') + (c.holder ? '<small>' + E(T(c.holder)) + '</small>' : '');
+  return (_coverBgCache[v] = { img: c.img, cap, cover: true });
+}
 function toggleGalleryBg() {
-  const v = document.body.dataset.bg; if (!GALLERY[v]) return;
+  const v = document.body.dataset.bg; if (!getGalleryEntry(v)) return;
   if (galleryOff[v]) delete galleryOff[v]; else galleryOff[v] = 1;
   try { localStorage.setItem('galleryBg', JSON.stringify(galleryOff)); } catch (e) {}
   updateBgArt();
@@ -11404,7 +11417,7 @@ function artFadeIn(g, v) {
 })();
 function updateBgArt() {
   bgTick = false;
-  const v = document.body.dataset.bg, g = GALLERY[v];
+  const v = document.body.dataset.bg, g = getGalleryEntry(v);
   if (!g || g.missing) {   // 그림이 없는 권(또는 파일이 없을 때)
     delete document.body.dataset.art;
     bgKey = ''; clearSecLayers(); resetArtFade();

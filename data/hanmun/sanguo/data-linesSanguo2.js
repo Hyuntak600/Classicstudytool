@@ -1242,7 +1242,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "붉을 주, 뛰어날 준",
     "syntax": "[VP 投 [OBJ 朱雋]] 投의 목적어다.",
     "meaning": "주준",
-    "background": "황건 토벌의 장수다.",
+    "background": "주준(朱儁, ?~195)은 우중랑장으로 황건적 토벌의 핵심 사령관이었다. 동탁의 오만함을 참지 못해 떠난 유비 삼형제가 그날 밤 주준 진영으로 합류하며 전선이 본격적으로 이어진다.",
     "etymology": "朱는 나무 줄기 가운데 점을 찍은 지사자로 붉은 심재를 뜻하며, 雋은 隹와 弓의 회의자로 《說文解字》(설문해자)에 '살찐 고기·뛰어남'이라 풀이된다.",
     "simplified": "朱隽"
    }
@@ -1260,7 +1260,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "뛰어날 준",
     "syntax": "[S [SUBJ 雋]] 주어다.",
     "meaning": "주준",
-    "background": "이름만 들었다.",
+    "background": "동탁과 달리 유비 일행을 정중히 예우하고 병력을 합친 주준이다. 조정 장수 가운데서도 인재를 알아보는 식견을 지닌 인물로 대비되어 그려진다.",
     "etymology": "雋은 隹와 弓의 회의자이다.",
     "simplified": "隽"
    },
@@ -1368,7 +1368,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "베풀 장, 보배 보",
     "syntax": "[VP 討 [OBJ 張寶]] 討의 목적어다.",
     "meaning": "장보",
-    "background": "황건의 지공장군이다.",
+    "background": "황건적의 지공장군 장보(張寶)이다. 형 장각이 병사한 뒤에도 거대한 병력을 거느리고 저항하던 핵심 세력으로, 주준·유비 연합군의 다음 표적이 된다.",
     "etymology": "寶는 宀(집)·玉(옥)·貝(조개)·缶(소리)가 결합해 《說文解字》(설문해자)에 '진귀한 보물(珍)'이라 풀이된다.",
     "simplified": "张宝"
    }
@@ -1398,7 +1398,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "무리 조, 잡을 조",
     "syntax": "[S [SUBJ 曹操]] 주어다.",
     "meaning": "조조",
-    "background": "당시 기도위였다.",
+    "background": "훗날 위(魏)나라의 기틀을 세우는 조조(曹操, 155~220)이다. 184년 황건의 난 때는 기도위(騎都尉)로 출정하여 황보숭·주준을 도와 영천 일대에서 전공을 세웠다. 소설은 동시대의 다른 전선으로 시선을 넓혀 거대한 시대 구도를 잡는다.",
     "etymology": "曹와 操의 고유명사이다.",
     "simplified": "曹操"
    },
@@ -1434,7 +1434,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "임금 황, 클 보, 높을 숭",
     "syntax": "[VP 跟 [OBJ 皇甫嵩]] 跟의 목적어다.",
     "meaning": "황보숭",
-    "background": "후한의 명장이다.",
+    "background": "황보숭(皇甫嵩, ?~195)은 안정 조나 출신의 후한 최고 명장이다. 좌중랑장으로 출정해 장각·장량·장보를 연이어 평정했으며, 청렴하고 공정한 성품으로 정사 『후한서』에도 높이 평가된다.",
     "etymology": "皇甫는 고대 복성(複姓)이고, 嵩은 山과 高(소리)의 형성자로 중악 숭산처럼 높음을 뜻한다.",
     "simplified": "皇甫嵩"
    },
@@ -1458,7 +1458,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "베풀 장, 들보 량",
     "syntax": "[VP 討 [OBJ 張梁]] 討의 목적어다.",
     "meaning": "장량",
-    "background": "황건의 인공장군이다.",
+    "background": "황건적의 인공장군 장량(張梁)이다. 곡양(광종) 전투에서 황보숭의 기습 공격을 받아 전사함으로써 황건적 주력군의 붕괴를 초래했다.",
     "etymology": "梁은 氵(물)·刃(칼)·木(나무)의 회의자로 물 위에 나무를 다듬어 놓은 다리·들보를 뜻하며 《說文解字》(설문해자)에 '물다리(水橋)'라 풀이된다.",
     "simplified": "张梁"
    },
@@ -1506,7 +1506,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "굽을 곡, 볕 양",
     "syntax": "[PP 於 [NP 曲陽]] 전치사 於의 목적어다.",
     "meaning": "곡양",
-    "background": "지명이다.",
+    "background": "기주 거록군의 하곡양(下曲陽, 지금의 하북성 진저우시 인근) 또는 광종(廣宗) 일대를 가리킨다. 정사 기록상 장량은 광종에서, 장보는 하곡양에서 황보숭에게 패해 죽었으며, 『삼국지연의』는 전선을 두 갈래로 재구성해 극적 긴장을 높인다.",
     "etymology": "曲: 굽은 모양을 본뜬 글자다. 陽: 阜와 昜의 결합으로 언덕의 볕 드는 쪽이다.",
     "simplified": "曲阳"
    }
@@ -1602,7 +1602,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "도적 적, 무리 중",
     "syntax": "[VP 引 [OBJ 賊眾]] 引의 목적어다.",
     "meaning": "도적의 무리",
-    "background": "황건군이다.",
+    "background": "장보 휘하에 모인 팔구만 규모의 황건적 병력이다. 실제 한나라 관군에 비해 수적으로 우세했으나 훈련과 보급이 열세였기에 험준한 산지 방어에 의존했다.",
     "etymology": "賊은 戈와 則의 형성·회의자이고 眾은 目(눈) 아래 세 사람(乑)의 회의자이다. 《說文解字》(설문해자)에 眾은 많음(多也)으로 풀이된다.",
     "simplified": "贼众"
    },
@@ -1650,7 +1650,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "뫼 산, 뒤 후",
     "syntax": "[PP 於 [NP 山後]] 전치사 於의 목적어다.",
     "meaning": "산 뒤",
-    "background": "지형을 이용하였다.",
+    "background": "산 뒤편에 진을 친 지형 활용 전술이다. 장보는 유리한 고지를 점해 관군을 내려다보며 맞서려 했으나, 곧 이어지는 유비·주준의 기습과 요술 파훼 장면의 무대가 된다.",
     "etymology": "山과 後의 결합이다.",
     "simplified": "山后"
    }
@@ -1692,7 +1692,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "검을 현, 큰 덕",
     "syntax": "[VP 令 [OBJ 玄德]] 令의 목적어다.",
     "meaning": "현덕",
-    "background": "겸어다.",
+    "background": "주준이 선봉장으로 발탁한 유비(현덕)이다. 출신이 낮아 동탁에게 천대받았던 직전 장면과 대비되어, 주준 아래서 즉각 실력을 인정받음을 부각한다.",
     "etymology": "玄과 德의 결합 자(字)이다.",
     "simplified": "玄德"
    },
@@ -1728,7 +1728,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "먼저 선, 칼날 봉",
     "syntax": "[VP 為 [OBJ 先鋒]] 為의 목적어다.",
     "meaning": "선봉",
-    "background": "앞장서는 부대다.",
+    "background": "전군의 맨 앞에서 적진과 가장 먼저 맞붙는 선봉(先鋒) 부대이다. 위험 부담이 크지만 공적을 세우기에도 가장 유리한 자리로, 의병장 유비에게 주어진 첫 공식 시험대이다.",
     "etymology": "先은 발과 사람의 회의자이고 鋒은 金(쇠)과 夆(성부)의 형성자로 병기의 날카로운 끝을 뜻한다. 《說文解字》(설문해자)는 鋒을 兵耑也로 풀이한다.",
     "simplified": "先锋"
    },
@@ -1806,7 +1806,7 @@ window.__RAW_CHAPTER_DATA['data-linesSanguo2'] = [
     "kr_reading": "버금 부, 장수 장",
     "syntax": "[NP [MOD 副將] 高昇] 高昇를 꾸미는 관형어다.",
     "meaning": "부장",
-    "background": "직함 동격이다.",
+    "background": "장보가 싸움을 걸기 위해 먼저 내보낸 부장 고승(高昇)이다. 정사에는 보이지 않는 가공 인물로, 고전 장회소설 특유의 장수 간 일기토(一騎討) 서사를 여는 역할을 맡는다.",
     "etymology": "副는 刀와 畐의 형성자이고 將은 장수이다. 《說文解字》(설문해자)에 副는 가름(判也)에서 버금·보좌로 확장되었다.",
     "simplified": "副将"
    },
