@@ -28080,7 +28080,7 @@ html[data-motion="off"] .tr-cell.on{animation:none}
   var CODE = { langHe: 'he', langGrc: 'grc', langLa: 'la', langEs: 'es', langPt: 'pt', langZh: 'zh' };
   var BOOKS6 = [['א', 42, 160, '#3b342a', '217,203,174'], ['Ω', 46, 186, '#2c4d3d', '133,211,171'], ['L', 38, 170, '#66221d', '239,138,127'],
     ['Ñ', 44, 150, '#543b29', '227,173,116'], ['Ã', 40, 178, '#344f7c', '143,176,245'], ['文', 44, 164, '#413c4e', '191,176,240']];
-  var N = 11, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0, ready = '', lastAt = '', waited = 0, again = false;
+  var N = 12, tried = false, who = '', returning = false, waiting = 0, root = null, hole, ring, box, timer = 0, step = 0, lang = '', missing = 0, shown = '', scrolled = null, lost = 0, ready = '', lastAt = '', waited = 0, again = false;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function visible(n) { if (!n || !n.isConnected) return false; var r = n.getBoundingClientRect(); return r.width > 2 && r.height > 2 && getComputedStyle(n).visibility !== 'hidden'; }
@@ -28225,20 +28225,28 @@ html[data-motion="off"] .tr-cell.on{animation:none}
       return { key: 'keep', spot: [save], ring: save, title: T('단어장에 저장하세요'), lines: '' };
     }
     var act = $('.view.active'), inAcct = !!(act && act.id === 'view-account');
+    var inVocab = !!(act && act.id === 'view-vocab');
     if (step === 8) {
-      if (act && /^view-(vocab|account)/.test(act.id)) { step = 9; return look(); }
+      if (inVocab) { step = 9; return look(); }
+      if (inAcct) { step = 11; return look(); }
       var vb = $('.site-header [onclick="openVocabHome()"]');
-      return { key: 'done', spot: [visible(vb) ? vb : null], btn: T('다음'), onBtn: function () { step = 9; }, title: T('단어장에 모여요'), lines: '' };
+      return { key: 'done', spot: [visible(vb) ? vb : null], ring: visible(vb) ? vb : null, btn: T('다음'), onBtn: function () { if (typeof openVocabHome === 'function') openVocabHome(); step = 9; }, title: T('단어장을 열어 보세요'), lines: '' };
     }
     if (step === 9) {
-      if (inAcct) { step = 10; return look(); }
-      var more = pick('#navMoreBtn'), to = pick('#sjAcctBtn') || pick('#sjProPill') || more;
-      return { key: 'acct' + (to && to.id), spot: [to], ring: to, title: T('내 계정을 열어 보세요'), lines: to === more ? '⋯ → 내 계정' : '' };
+      if (inAcct) { step = 11; return look(); }
+      if (!inVocab) { step = 8; return look(); }
+      var vSpot = pick('#vFull .v12-today') || pick('#vFull') || pick('#vEmpty') || act;
+      return { key: 'vocab', spot: [vSpot], ring: vSpot, btn: T('다음'), onBtn: function () { step = 10; }, title: T('여기서 복습해요'), lines: '' };
     }
-    if (!inAcct) { step = 9; return look(); }
+    if (step === 10) {
+      if (inAcct) { step = 11; return look(); }
+      var more = pick('#navMoreBtn'), to = pick('#sjAcctBtn') || pick('#sjProPill') || more;
+      return { key: 'acct' + (to && to.id), spot: [to], ring: to, title: T('내 계정을 열어 보세요'), lines: to === more ? T('⋯ → 내 계정') : '' };
+    }
+    if (!inAcct) { step = 10; return look(); }
     if (window.SJ_acctTab) SJ_acctTab(2);   // 내 저장 공간은 둘째 탭에 있다
     var store = document.getElementById('sjStoreSec');
-    if (step === 10) return { key: 'store', spot: [store], ring: store, btn: T('다음'), onBtn: function () { step = 11; }, title: T('내 저장 공간'), lines: '' };
+    if (step === 11) return { key: 'store', spot: [store], ring: store, btn: T('다음'), onBtn: function () { step = 12; }, title: T('내 저장 공간'), lines: '' };
     var pl = plan(), title = T('Pro · 모든 기기 동기화'), lines = '';
     if (pl === 'pro') return { key: 'pro-has', spot: [store], end: true, title: title, lines: lines, note: T('지금 Pro를 쓰고 있어요') };
     if (pl === 'free') return { key: 'pro-buy' + priceLine(), spot: [store], btn: T('구독 보기'), primary: true, title: title, lines: lines, note: [priceLine(), T('구독하면 해지할 때까지 자동 갱신돼요')].filter(Boolean).join('\n'),
